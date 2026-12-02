@@ -1,0 +1,1660 @@
+﻿ano,complexo_id,complexo_nome,municipio_id,municipio,uf,perfil,sentido,produto_id,produto,tu
+2023,almeirim,Almeirim,almeirim_pa,Almeirim,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,6641.679
+2023,almeirim,Almeirim,almeirim_pa,Almeirim,PA,GL,Desembarcando,304,Óleo Bruto,2201.06
+2023,almeirim,Almeirim,almeirim_pa,Almeirim,PA,OGSM,Embarcando,602,Outros granéis sólidos minerais,64259.949
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,CGC,Desembarcando,114,Obras de ferro fundido,7928.826
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",400.0
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,CGC,Embarcando,114,Obras de ferro fundido,12386.962
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,CGNC,Desembarcando,203,Outros CGNC,785076.27
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Desembarcando,302,Combustíveis derivados do petróleo,1044061.591
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Desembarcando,304,Óleo Bruto,34837888.622
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Embarcando,302,Combustíveis derivados do petróleo,948465.149
+2023,angra_dos_reis,Angra dos Reis,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Embarcando,304,Óleo Bruto,26930138.126
+2023,aracaju,Aracajú,aracaju_se,Aracaju,SE,GL,Embarcando,304,Óleo Bruto,293189.155
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,CGC,Embarcando,105,Cimento,209483.549
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,CGC,Embarcando,121,Ração animal,149167.331
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSA,Embarcando,403,Farelo de Soja,30571.162
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSA,Embarcando,404,Milho,152290.897
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSA,Embarcando,405,Soja,161097.562
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSM,Embarcando,501,Minério de Ferro,62599.454
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,OGSM,Desembarcando,601,Adubos e Fertilizantes,112803.92
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,OGSM,Desembarcando,603,Petroquímicos Sólidos,191263.635
+2023,aracaju,Aracajú,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,OGSM,Embarcando,602,Outros granéis sólidos minerais,124473.7
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Desembarcando,105,Cimento,21173.39
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Desembarcando,115,Outros CGC,95150.207
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Desembarcando,117,Plásticos e suas obras,7976.484
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Desembarcando,120,Produtos químicos,806244.134
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Embarcando,105,Cimento,11393.208
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Embarcando,117,Plásticos e suas obras,206.907
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Embarcando,119,Produtos de higiene e limpeza,7690.578
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGC,Embarcando,120,Produtos químicos,1435819.304
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,CGNC,Desembarcando,202,Cargas Especiais,762.97
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,GL,Desembarcando,301,Biocombustíveis,63527.423
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,GL,Desembarcando,302,Combustíveis derivados do petróleo,2942108.5289999996
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,GL,Embarcando,302,Combustíveis derivados do petróleo,15639.896
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,OGSM,Desembarcando,601,Adubos e Fertilizantes,1251356.8530000001
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,OGSM,Desembarcando,602,Outros granéis sólidos minerais,381033.559
+2023,aratu_salvador,Aratu - Salvador,candeias_ba,Candeias,BA,OGSM,Embarcando,602,Outros granéis sólidos minerais,121208.113
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Desembarcando,302,Combustíveis derivados do petróleo,996080.622
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Desembarcando,303,GLP,8461.909
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Desembarcando,304,Óleo Bruto,12303750.866
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Embarcando,302,Combustíveis derivados do petróleo,7149933.645
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Embarcando,303,GLP,8842.053
+2023,aratu_salvador,Aratu - Salvador,madre_de_deus_ba,Madre de Deus,BA,GL,Embarcando,304,Óleo Bruto,470163.33
+2023,aratu_salvador,Aratu - Salvador,maragogipe_ba,Maragogipe,BA,GSM,Embarcando,501,Minério de Ferro,679706.784
+2023,aratu_salvador,Aratu - Salvador,maragogipe_ba,Maragogipe,BA,OGSM,Desembarcando,603,Petroquímicos Sólidos,65132.565
+2023,aratu_salvador,Aratu - Salvador,maragogipe_ba,Maragogipe,BA,OGSM,Embarcando,602,Outros granéis sólidos minerais,8261.62
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,101,Alimentos industrializados,491037.837
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,102,Bebidas,55834.83
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,103,"Café, chá, mate e especiarias",103.2
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,104,Carnes,16963.54
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,105,Cimento,7908.709999999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,106,Eletrônicos,1070.217
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",29958.495
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,108,Frutas e verduras,12439.189999999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",557.52
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,110,Laticínios,3738.65
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,111,Madeira e Carvão,15576.25
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",98674.178
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,113,Medicamentos,977.51
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,114,Obras de ferro fundido,43310.99599999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,115,Outros CGC,98362.12
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,116,Papel e celulose,77997.73999999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,117,Plásticos e suas obras,190094.714
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",9014.57
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,119,Produtos de higiene e limpeza,19797.78
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,120,Produtos químicos,171504.512
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,121,Ração animal,2425.9399999999996
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Desembarcando,122,Vestuário,555.65
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,101,Alimentos industrializados,58219.86
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,102,Bebidas,25108.11
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,103,"Café, chá, mate e especiarias",12669.74
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,104,Carnes,8733.550000000001
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,105,Cimento,6729.63
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,106,Eletrônicos,0.95
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",9333.58
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,108,Frutas e verduras,83498.70999999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",25.21
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,111,Madeira e Carvão,76.78999999999999
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",2119.99
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,113,Medicamentos,188.26999999999998
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,114,Obras de ferro fundido,9701.79
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,115,Outros CGC,93918.76
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,116,Papel e celulose,368210.738
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,117,Plásticos e suas obras,115540.187
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",34699.36
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,119,Produtos de higiene e limpeza,24227.28
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,120,Produtos químicos,126682.81
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,121,Ração animal,1104.71
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGC,Embarcando,122,Vestuário,5300.370000000001
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Desembarcando,202,Cargas Especiais,64440.258
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Desembarcando,203,Outros CGNC,17667.78
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Desembarcando,204,Produtos Siderúrgicos,21381.7
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Desembarcando,205,Veículos automotivos,241.9
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Embarcando,202,Cargas Especiais,1754.74
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Embarcando,203,Outros CGNC,57214.869999999995
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,CGNC,Embarcando,204,Produtos Siderúrgicos,105935.92000000001
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GL,Desembarcando,301,Biocombustíveis,28.980000000000004
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GL,Desembarcando,302,Combustíveis derivados do petróleo,19865.26
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GL,Desembarcando,303,GLP,307606.103
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GL,Embarcando,302,Combustíveis derivados do petróleo,1262.0
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Desembarcando,401,Açúcar,2072.77
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Desembarcando,402,Arroz,181783.89
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Desembarcando,406,Trigo,325748.932
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Embarcando,401,Açúcar,11052.179999999998
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Embarcando,402,Arroz,755.18
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Embarcando,403,Farelo de Soja,1184092.434
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Embarcando,404,Milho,209727.968
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSA,Embarcando,405,Soja,4055257.426
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,GSM,Desembarcando,501,Minério de Ferro,20313.92
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Desembarcando,601,Adubos e Fertilizantes,652769.423
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Desembarcando,602,Outros granéis sólidos minerais,15832.49
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Desembarcando,603,Petroquímicos Sólidos,45817.01
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Desembarcando,604,Sal,215.84
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Embarcando,601,Adubos e Fertilizantes,12309.65
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Embarcando,602,Outros granéis sólidos minerais,68797.65
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Embarcando,603,Petroquímicos Sólidos,1135.77
+2023,aratu_salvador,Aratu - Salvador,salvador_ba,Salvador,BA,OGSM,Embarcando,604,Sal,70.65
+2023,areia_branca,Areia Branca,areia_branca_rn,Areia Branca,RN,OGSM,Desembarcando,604,Sal,1917780.23
+2023,areia_branca,Areia Branca,areia_branca_rn,Areia Branca,RN,OGSM,Embarcando,604,Sal,1897667.4
+2023,areia_branca,Areia Branca,macau_rn,Macau,RN,OGSM,Embarcando,604,Sal,820848.2
+2023,areia_branca,Areia Branca,mossoro_rn,Mossoró,RN,OGSM,Embarcando,604,Sal,797255.6
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGC,Desembarcando,116,Papel e celulose,1026756.0
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",676.77
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGC,Embarcando,114,Obras de ferro fundido,7213.32
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGC,Embarcando,116,Papel e celulose,6204593.706
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGNC,Desembarcando,202,Cargas Especiais,208.0
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGNC,Embarcando,202,Cargas Especiais,626.881
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,CGNC,Embarcando,204,Produtos Siderúrgicos,104789.047
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,GL,Desembarcando,303,GLP,44500.422
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,GL,Embarcando,302,Combustíveis derivados do petróleo,4031.07
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,GL,Embarcando,303,GLP,39069.824
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,OGSM,Desembarcando,604,Sal,105085.97
+2023,barra_do_riacho,Barra do Riacho,aracruz_es,Aracruz,ES,OGSM,Embarcando,602,Outros granéis sólidos minerais,200726.791
+2023,barra_do_riacho,Barra do Riacho,sao_mateus_es,São Mateus,ES,GL,Embarcando,304,Óleo Bruto,438246.495
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,CGC,Desembarcando,101,Alimentos industrializados,290477.775
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,CGC,Desembarcando,105,Cimento,33960.287
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,GL,Desembarcando,302,Combustíveis derivados do petróleo,440888.532
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,GSA,Desembarcando,406,Trigo,27019.908
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,GSA,Embarcando,401,Açúcar,10000.0
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,OGSM,Desembarcando,603,Petroquímicos Sólidos,408105.557
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,OGSM,Embarcando,602,Outros granéis sólidos minerais,20026.326
+2023,cabedelo_instalacao_isolada,Cabedelo (Instalação Isolada),cabedelo_pb,Cabedelo,PB,OGSM,Embarcando,603,Petroquímicos Sólidos,106518.046
+2023,coari_instalacao_isolada,Coari (Instalação Isolada),coari_am,Coari,AM,CGC,Embarcando,120,Produtos químicos,971841.941
+2023,corumba,Corumbá,corumba_ms,Corumbá,MS,CGNC,Embarcando,204,Produtos Siderúrgicos,72724.0
+2023,corumba,Corumbá,corumba_ms,Corumbá,MS,GSM,Embarcando,501,Minério de Ferro,3916332.49
+2023,corumba,Corumbá,corumba_ms,Corumbá,MS,OGSM,Embarcando,602,Outros granéis sólidos minerais,10744.0
+2023,corumba,Corumbá,ladario_ms,Ladário,MS,GSM,Embarcando,501,Minério de Ferro,2138762.0
+2023,corumba,Corumbá,ladario_ms,Ladário,MS,OGSM,Embarcando,602,Outros granéis sólidos minerais,151564.0
+2023,ilheus,Ilhéus,belmonte_ba,Belmonte,BA,CGC,Embarcando,116,Papel e celulose,1128100.0
+2023,ilheus,Ilhéus,ilheus_ba,Ilhéus,BA,CGC,Desembarcando,101,Alimentos industrializados,37393.34
+2023,ilheus,Ilhéus,ilheus_ba,Ilhéus,BA,GSA,Embarcando,405,Soja,238592.296
+2023,ilheus,Ilhéus,ilheus_ba,Ilhéus,BA,OGSM,Embarcando,602,Outros granéis sólidos minerais,229636.228
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,101,Alimentos industrializados,73034.03
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,102,Bebidas,3397.95
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,103,"Café, chá, mate e especiarias",29.15
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,104,Carnes,883.81
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,105,Cimento,797.99
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,106,Eletrônicos,348.26
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",588.07
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,108,Frutas e verduras,345.9
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",22.66
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,110,Laticínios,7.21
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,111,Madeira e Carvão,220.84
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",4402.3
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,113,Medicamentos,154.15
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,114,Obras de ferro fundido,3317.52
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,115,Outros CGC,121117.325
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,116,Papel e celulose,1273.15
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,117,Plásticos e suas obras,50952.28
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",3385.81
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,119,Produtos de higiene e limpeza,624.42
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,120,Produtos químicos,221322.043
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,121,Ração animal,154.63
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Desembarcando,122,Vestuário,444.13
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,101,Alimentos industrializados,102653.85
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,102,Bebidas,16168.89
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,104,Carnes,3646.29
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,105,Cimento,498.25
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",3093.78
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,108,Frutas e verduras,130.25
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",28.56
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,111,Madeira e Carvão,258941.36
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",10134.795
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,114,Obras de ferro fundido,260.11
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,115,Outros CGC,83539.46
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,116,Papel e celulose,747.51
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,117,Plásticos e suas obras,3549.41
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",411.83
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,119,Produtos de higiene e limpeza,55.78
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,120,Produtos químicos,584.69
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,121,Ração animal,664739.63
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGC,Embarcando,122,Vestuário,39.51
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Desembarcando,202,Cargas Especiais,3911.452
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Desembarcando,203,Outros CGNC,15023.31
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Desembarcando,204,Produtos Siderúrgicos,4949.02
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Desembarcando,205,Veículos automotivos,16.73
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Embarcando,201,Animais Vivos,2747.4
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Embarcando,202,Cargas Especiais,1234.54
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Embarcando,203,Outros CGNC,39283.86
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,CGNC,Embarcando,204,Produtos Siderúrgicos,56766.5
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GL,Desembarcando,302,Combustíveis derivados do petróleo,449.45
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GL,Embarcando,302,Combustíveis derivados do petróleo,107.01
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Desembarcando,402,Arroz,3966.61
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,401,Açúcar,17899.75
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,402,Arroz,277186.48
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,403,Farelo de Soja,757084.21
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,404,Milho,528545.47
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,405,Soja,479945.47
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,GSA,Embarcando,406,Trigo,36297.76
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Desembarcando,601,Adubos e Fertilizantes,149565.01
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Desembarcando,602,Outros granéis sólidos minerais,31895.63
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Desembarcando,603,Petroquímicos Sólidos,1305369.872
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Desembarcando,604,Sal,779579.41
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Embarcando,601,Adubos e Fertilizantes,522.99
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Embarcando,602,Outros granéis sólidos minerais,3208.59
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Embarcando,603,Petroquímicos Sólidos,1132267.46
+2023,imbituba,Imbituba,imbituba_sc,Imbituba,SC,OGSM,Embarcando,604,Sal,221.23
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,101,Alimentos industrializados,3681.51
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,102,Bebidas,326.23
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,103,"Café, chá, mate e especiarias",242.22
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,104,Carnes,3419.82
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,105,Cimento,1004.93
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,106,Eletrônicos,681.04
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",2110.11
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,108,Frutas e verduras,1832.2
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",181.48
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,110,Laticínios,40.09
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,111,Madeira e Carvão,10150.484
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",6294.315
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,113,Medicamentos,90.2
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,114,Obras de ferro fundido,221499.989
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,115,Outros CGC,7346.48
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,116,Papel e celulose,2327.01
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,117,Plásticos e suas obras,108092.43
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",3325.69
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,119,Produtos de higiene e limpeza,1620.34
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,120,Produtos químicos,42835.139
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,121,Ração animal,142.4
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,122,Vestuário,115.27
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,101,Alimentos industrializados,4397.01
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,102,Bebidas,4098.66
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,103,"Café, chá, mate e especiarias",20764.47
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,104,Carnes,4424.78
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,105,Cimento,1340.96
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,106,Eletrônicos,97.78
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",11001.38
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,108,Frutas e verduras,971.99
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",84.02
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,110,Laticínios,147.01
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,111,Madeira e Carvão,24203.366
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",38365.006
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,113,Medicamentos,90.8
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,114,Obras de ferro fundido,28807.325
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,115,Outros CGC,9660.35
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,116,Papel e celulose,2104.07
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,117,Plásticos e suas obras,6509.75
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",2218.87
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,119,Produtos de higiene e limpeza,2551.27
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,120,Produtos químicos,59290.35
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,121,Ração animal,2134.59
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,122,Vestuário,129.85
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Desembarcando,202,Cargas Especiais,12661.361
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Desembarcando,203,Outros CGNC,6379.09
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Desembarcando,204,Produtos Siderúrgicos,438424.264
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Desembarcando,205,Veículos automotivos,19.2
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Embarcando,202,Cargas Especiais,1243.54
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Embarcando,203,Outros CGNC,16510.72
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Embarcando,204,Produtos Siderúrgicos,530588.463
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,CGNC,Embarcando,205,Veículos automotivos,11.95
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Desembarcando,301,Biocombustíveis,52.39
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Desembarcando,302,Combustíveis derivados do petróleo,2158.3
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Desembarcando,304,Óleo Bruto,339636.077
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Embarcando,301,Biocombustíveis,52.39
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Embarcando,302,Combustíveis derivados do petróleo,98876.45199999999
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GL,Embarcando,304,Óleo Bruto,365065.793
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSA,Desembarcando,401,Açúcar,42.98
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSA,Desembarcando,402,Arroz,1308.95
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSA,Embarcando,401,Açúcar,149.16
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSA,Embarcando,402,Arroz,74.3
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSA,Embarcando,405,Soja,24.01
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSM,Desembarcando,501,Minério de Ferro,336737.0
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,GSM,Embarcando,501,Minério de Ferro,76436057.55
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Desembarcando,601,Adubos e Fertilizantes,204.61
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Desembarcando,602,Outros granéis sólidos minerais,270412.538
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Desembarcando,603,Petroquímicos Sólidos,2759304.857
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Desembarcando,604,Sal,11598.39
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Embarcando,601,Adubos e Fertilizantes,409.77
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Embarcando,602,Outros granéis sólidos minerais,231129.58000000002
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Embarcando,603,Petroquímicos Sólidos,69369.0
+2023,itaguai,Itaguaí,itaguai_rj,Itaguaí,RJ,OGSM,Embarcando,604,Sal,134.02
+2023,itaguai,Itaguaí,mangaratiba_rj,Mangaratiba,RJ,GSM,Embarcando,501,Minério de Ferro,29523094.0
+2023,itaguai,Itaguaí,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,204,Produtos Siderúrgicos,3873434.343
+2023,itaguai,Itaguaí,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSM,Desembarcando,501,Minério de Ferro,410028.0
+2023,itaguai,Itaguaí,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,602,Outros granéis sólidos minerais,877464.721
+2023,itaguai,Itaguaí,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,603,Petroquímicos Sólidos,3299528.637
+2023,itaguai,Itaguaí,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,604,Sal,16000.94
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,CGC,Embarcando,115,Outros CGC,13207.623
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,CGC,Embarcando,121,Ração animal,113166.28
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,765115.192
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,GL,Embarcando,302,Combustíveis derivados do petróleo,111225.906
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,GSA,Embarcando,404,Milho,7494855.296
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,GSA,Embarcando,405,Soja,6798247.1559999995
+2023,itaituba,Itaituba,itaituba_pa,Itaituba,PA,OGSM,Desembarcando,601,Adubos e Fertilizantes,250636.129
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Desembarcando,120,Produtos químicos,23616.537
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,101,Alimentos industrializados,2339.357
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,104,Carnes,45321.572
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,111,Madeira e Carvão,1076.976
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",1380.86
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,114,Obras de ferro fundido,404.403
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,115,Outros CGC,4.296
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGC,Embarcando,116,Papel e celulose,176546.0
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Desembarcando,202,Cargas Especiais,570.275
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Desembarcando,203,Outros CGNC,296.227
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Desembarcando,204,Produtos Siderúrgicos,86901.69799999999
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Desembarcando,205,Veículos automotivos,22118.17
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Embarcando,202,Cargas Especiais,415.94
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Embarcando,204,Produtos Siderúrgicos,122250.596
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,CGNC,Embarcando,205,Veículos automotivos,1.143
+2023,itajai,Itajaí,itajai_sc,Itajaí,SC,GSA,Embarcando,401,Açúcar,83201.5
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,101,Alimentos industrializados,120690.7
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,102,Bebidas,210663.97
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,103,"Café, chá, mate e especiarias",4437.95
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,104,Carnes,66561.71
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,105,Cimento,49888.35
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,106,Eletrônicos,24974.43
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",29136.66
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,108,Frutas e verduras,56748.42
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",2624.67
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,110,Laticínios,18925.25
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,111,Madeira e Carvão,36855.9
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",308087.97
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,113,Medicamentos,5363.47
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,114,Obras de ferro fundido,165114.12
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,115,Outros CGC,512588.27
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,116,Papel e celulose,128401.93
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,117,Plásticos e suas obras,1415321.8
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",258738.7
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,119,Produtos de higiene e limpeza,44788.38
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,120,Produtos químicos,481851.88
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,121,Ração animal,19060.16
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Desembarcando,122,Vestuário,42663.14
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,101,Alimentos industrializados,168642.5
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,102,Bebidas,22400.77
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,103,"Café, chá, mate e especiarias",2330.57
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,104,Carnes,1542951.56
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,105,Cimento,6120.66
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,106,Eletrônicos,979.17
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",17019.91
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,108,Frutas e verduras,61898.31
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",2398.13
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,110,Laticínios,17461.74
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,111,Madeira e Carvão,1760697.47
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",101986.91
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,113,Medicamentos,1237.4
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,114,Obras de ferro fundido,28818.21
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,115,Outros CGC,307835.37
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,116,Papel e celulose,377833.64
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,117,Plásticos e suas obras,84844.87
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",36132.96
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,119,Produtos de higiene e limpeza,16032.72
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,120,Produtos químicos,196816.26
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,121,Ração animal,77432.38
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGC,Embarcando,122,Vestuário,3609.74
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,201,Animais Vivos,56.29
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,202,Cargas Especiais,272957.85
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,203,Outros CGNC,79850.34
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,204,Produtos Siderúrgicos,199724.69
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,205,Veículos automotivos,6547.68
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Embarcando,202,Cargas Especiais,240905.25
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Embarcando,203,Outros CGNC,287112.22
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Embarcando,204,Produtos Siderúrgicos,152987.2
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,CGNC,Embarcando,205,Veículos automotivos,1759.33
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Desembarcando,301,Biocombustíveis,156.09
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Desembarcando,302,Combustíveis derivados do petróleo,18979.23
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Desembarcando,303,GLP,642.48
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Desembarcando,304,Óleo Bruto,18.46
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Embarcando,301,Biocombustíveis,44.89
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Embarcando,302,Combustíveis derivados do petróleo,2806.13
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Embarcando,303,GLP,9.71
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GL,Embarcando,304,Óleo Bruto,18.46
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,401,Açúcar,695.67
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,402,Arroz,8313.42
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,403,Farelo de Soja,23.32
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,404,Milho,6756.22
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,405,Soja,48.06
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Desembarcando,406,Trigo,2.73
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,401,Açúcar,1756.38
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,402,Arroz,49751.98
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,403,Farelo de Soja,101.92
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,404,Milho,6897.13
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,405,Soja,24.03
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,GSA,Embarcando,406,Trigo,1162.45
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Desembarcando,601,Adubos e Fertilizantes,55122.32
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Desembarcando,602,Outros granéis sólidos minerais,64599.71
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Desembarcando,603,Petroquímicos Sólidos,7644.0
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Desembarcando,604,Sal,64459.65
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Embarcando,601,Adubos e Fertilizantes,3964.6
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Embarcando,602,Outros granéis sólidos minerais,11410.91
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Embarcando,603,Petroquímicos Sólidos,4214.87
+2023,itajai,Itajaí,navegantes_sc,Navegantes,SC,OGSM,Embarcando,604,Sal,391.67
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Desembarcando,105,Cimento,240050.1
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Desembarcando,111,Madeira e Carvão,46348.747
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Desembarcando,114,Obras de ferro fundido,46832.548
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Desembarcando,120,Produtos químicos,764534.373
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Embarcando,115,Outros CGC,134221.388
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Embarcando,116,Papel e celulose,1630958.0
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGC,Embarcando,120,Produtos químicos,2892017.0
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGNC,Desembarcando,202,Cargas Especiais,2290.988
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,CGNC,Embarcando,204,Produtos Siderúrgicos,690325.0
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GL,Desembarcando,301,Biocombustíveis,6287.98
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GL,Desembarcando,302,Combustíveis derivados do petróleo,6689286.612000001
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GL,Desembarcando,303,GLP,176439.1
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GL,Embarcando,302,Combustíveis derivados do petróleo,1663168.043
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Desembarcando,402,Arroz,50629.4
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Desembarcando,404,Milho,4628.67
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Desembarcando,405,Soja,4521.11
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Desembarcando,406,Trigo,52146.93
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Embarcando,404,Milho,7155328.465
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSA,Embarcando,405,Soja,13064950.562
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,GSM,Embarcando,501,Minério de Ferro,166334877.546
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,OGSM,Desembarcando,601,Adubos e Fertilizantes,3557034.366
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,OGSM,Desembarcando,602,Outros granéis sólidos minerais,9110822.363
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,OGSM,Desembarcando,603,Petroquímicos Sólidos,718064.218
+2023,itaqui,Itaqui,sao_luis_ma,São Luís,MA,OGSM,Embarcando,602,Outros granéis sólidos minerais,1004542.77
+2023,ldc_pederneiras_instalacao_isolada,LDC Pederneiras (Instalação Isolada),pederneiras_sp,Pederneiras,SP,CGC,Desembarcando,115,Outros CGC,543192.716
+2023,ldc_pederneiras_instalacao_isolada,LDC Pederneiras (Instalação Isolada),pederneiras_sp,Pederneiras,SP,GSA,Desembarcando,405,Soja,433123.574
+2023,macapa,Macapá,santana_ap,Santana,AP,CGC,Desembarcando,115,Outros CGC,2752.976
+2023,macapa,Macapá,santana_ap,Santana,AP,CGC,Embarcando,111,Madeira e Carvão,958510.2
+2023,macapa,Macapá,santana_ap,Santana,AP,CGC,Embarcando,115,Outros CGC,3781.136
+2023,macapa,Macapá,santana_ap,Santana,AP,GL,Desembarcando,301,Biocombustíveis,8509.884
+2023,macapa,Macapá,santana_ap,Santana,AP,GL,Desembarcando,302,Combustíveis derivados do petróleo,125316.07
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Desembarcando,401,Açúcar,9610.134
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Desembarcando,403,Farelo de Soja,111512.848
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Desembarcando,404,Milho,489689.082
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Desembarcando,405,Soja,382235.839
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Embarcando,401,Açúcar,9627.92
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Embarcando,403,Farelo de Soja,111819.602
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Embarcando,404,Milho,514303.439
+2023,macapa,Macapá,santana_ap,Santana,AP,GSA,Embarcando,405,Soja,408226.819
+2023,macapa,Macapá,santana_ap,Santana,AP,GSM,Embarcando,501,Minério de Ferro,194645.817
+2023,macapa,Macapá,santana_ap,Santana,AP,OGSM,Embarcando,602,Outros granéis sólidos minerais,426023.361
+2023,maceio,Maceió,maceio_al,Maceió,AL,CGC,Desembarcando,105,Cimento,39002.92
+2023,maceio,Maceió,maceio_al,Maceió,AL,CGC,Desembarcando,120,Produtos químicos,45792.532
+2023,maceio,Maceió,maceio_al,Maceió,AL,CGC,Embarcando,120,Produtos químicos,638751.584
+2023,maceio,Maceió,maceio_al,Maceió,AL,CGNC,Desembarcando,202,Cargas Especiais,269.79
+2023,maceio,Maceió,maceio_al,Maceió,AL,CGNC,Embarcando,204,Produtos Siderúrgicos,11818.082
+2023,maceio,Maceió,maceio_al,Maceió,AL,GL,Desembarcando,302,Combustíveis derivados do petróleo,261017.199
+2023,maceio,Maceió,maceio_al,Maceió,AL,GL,Embarcando,304,Óleo Bruto,127099.392
+2023,maceio,Maceió,maceio_al,Maceió,AL,GSA,Desembarcando,406,Trigo,10453.06
+2023,maceio,Maceió,maceio_al,Maceió,AL,GSA,Embarcando,401,Açúcar,1329022.0210000002
+2023,maceio,Maceió,maceio_al,Maceió,AL,OGSM,Desembarcando,601,Adubos e Fertilizantes,158284.88
+2023,maceio,Maceió,maceio_al,Maceió,AL,OGSM,Desembarcando,603,Petroquímicos Sólidos,30449.840000000004
+2023,maceio,Maceió,maceio_al,Maceió,AL,OGSM,Desembarcando,604,Sal,548537.0
+2023,maceio,Maceió,maceio_al,Maceió,AL,OGSM,Embarcando,602,Outros granéis sólidos minerais,104336.071
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,CGC,Embarcando,115,Outros CGC,126153.625
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GL,Desembarcando,302,Combustíveis derivados do petróleo,1214709.312
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GL,Embarcando,302,Combustíveis derivados do petróleo,1493732.222
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GL,Embarcando,304,Óleo Bruto,2940.153
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GSA,Desembarcando,404,Milho,1862867.121
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GSA,Desembarcando,405,Soja,4431867.333
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GSA,Embarcando,403,Farelo de Soja,363815.948
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GSA,Embarcando,404,Milho,1933967.811
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,GSA,Embarcando,405,Soja,4070138.3109999998
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,OGSM,Desembarcando,601,Adubos e Fertilizantes,649011.91
+2023,manaus,Manaus,itacoatiara_am,Itacoatiara,AM,OGSM,Desembarcando,603,Petroquímicos Sólidos,17398.752
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,101,Alimentos industrializados,131029.742
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,102,Bebidas,24427.400999999998
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,103,"Café, chá, mate e especiarias",1162.3799999999999
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,104,Carnes,44021.3
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,105,Cimento,486097.40299999993
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,106,Eletrônicos,8194.19
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",16361.37
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,108,Frutas e verduras,12325.92
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",580.845
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,110,Laticínios,5885.37
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,111,Madeira e Carvão,29138.224
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",685427.6549999999
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,113,Medicamentos,1531.0600000000002
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,114,Obras de ferro fundido,73649.304
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,115,Outros CGC,101521.98000000001
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,116,Papel e celulose,86606.76000000001
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,117,Plásticos e suas obras,229992.962
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",461793.493
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,119,Produtos de higiene e limpeza,29543.48
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,120,Produtos químicos,112417.413
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,121,Ração animal,16986.11
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Desembarcando,122,Vestuário,1404.5300000000002
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,101,Alimentos industrializados,9827.02
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,102,Bebidas,2487.595
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,103,"Café, chá, mate e especiarias",19.4
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,104,Carnes,486.31
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,105,Cimento,1294.87
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,106,Eletrônicos,1723.46
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",266013.31999999995
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,108,Frutas e verduras,2427.6499999999996
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",482.04
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,111,Madeira e Carvão,72868.72
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",198373.62
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,113,Medicamentos,27.08
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,114,Obras de ferro fundido,30736.988
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,115,Outros CGC,3203.8599999999997
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,116,Papel e celulose,32840.01
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,117,Plásticos e suas obras,186717.05000000002
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",135074.27
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,119,Produtos de higiene e limpeza,7793.48
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,120,Produtos químicos,5921.14
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,121,Ração animal,38.07
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGC,Embarcando,122,Vestuário,133.79
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Desembarcando,201,Animais Vivos,230.21
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Desembarcando,202,Cargas Especiais,53655.296
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Desembarcando,203,Outros CGNC,234319.91200000004
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Desembarcando,204,Produtos Siderúrgicos,557986.068
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Desembarcando,205,Veículos automotivos,308051.466
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Embarcando,202,Cargas Especiais,36473.865000000005
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Embarcando,203,Outros CGNC,17060.628
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Embarcando,204,Produtos Siderúrgicos,112491.04999999999
+2023,manaus,Manaus,manaus_am,Manaus,AM,CGNC,Embarcando,205,Veículos automotivos,328855.41500000004
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Desembarcando,301,Biocombustíveis,139556.869
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Desembarcando,302,Combustíveis derivados do petróleo,3142803.43
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Desembarcando,303,GLP,56856.041999999994
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Desembarcando,304,Óleo Bruto,357357.04600000003
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Embarcando,301,Biocombustíveis,940.867
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Embarcando,302,Combustíveis derivados do petróleo,713655.05
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Embarcando,303,GLP,1.17
+2023,manaus,Manaus,manaus_am,Manaus,AM,GL,Embarcando,304,Óleo Bruto,138734.73200000002
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,401,Açúcar,121217.743
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,402,Arroz,23497.75
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,403,Farelo de Soja,5238.15
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,404,Milho,7917.65
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,405,Soja,0.09
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Desembarcando,406,Trigo,93885.017
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Embarcando,401,Açúcar,672.0
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Embarcando,402,Arroz,36.65
+2023,manaus,Manaus,manaus_am,Manaus,AM,GSA,Embarcando,405,Soja,268210.332
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Desembarcando,601,Adubos e Fertilizantes,22326.91
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Desembarcando,602,Outros granéis sólidos minerais,36371.89
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Desembarcando,603,Petroquímicos Sólidos,1119.74
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Desembarcando,604,Sal,13847.470000000001
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Embarcando,602,Outros granéis sólidos minerais,32447.61
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Embarcando,603,Petroquímicos Sólidos,12558.912
+2023,manaus,Manaus,manaus_am,Manaus,AM,OGSM,Embarcando,604,Sal,1797.59
+2023,natal,Natal,guamare_rn,Guamaré,RN,GL,Desembarcando,302,Combustíveis derivados do petróleo,416832.874
+2023,natal,Natal,guamare_rn,Guamaré,RN,GL,Desembarcando,304,Óleo Bruto,23290.446
+2023,natal,Natal,guamare_rn,Guamaré,RN,GL,Embarcando,302,Combustíveis derivados do petróleo,30694.306
+2023,natal,Natal,guamare_rn,Guamaré,RN,GL,Embarcando,304,Óleo Bruto,1471226.418
+2023,natal,Natal,natal_rn,Natal,RN,CGC,Desembarcando,116,Papel e celulose,3040.359
+2023,natal,Natal,natal_rn,Natal,RN,CGC,Embarcando,101,Alimentos industrializados,159.15
+2023,natal,Natal,natal_rn,Natal,RN,CGC,Embarcando,108,Frutas e verduras,141228.704
+2023,natal,Natal,natal_rn,Natal,RN,CGC,Embarcando,114,Obras de ferro fundido,18.73
+2023,natal,Natal,natal_rn,Natal,RN,CGNC,Desembarcando,202,Cargas Especiais,68.94
+2023,natal,Natal,natal_rn,Natal,RN,CGNC,Embarcando,202,Cargas Especiais,25.55
+2023,natal,Natal,natal_rn,Natal,RN,CGNC,Embarcando,203,Outros CGNC,1212.58
+2023,natal,Natal,natal_rn,Natal,RN,GSA,Desembarcando,406,Trigo,230774.575
+2023,natal,Natal,natal_rn,Natal,RN,GSA,Embarcando,401,Açúcar,15049.822
+2023,natal,Natal,natal_rn,Natal,RN,OGSM,Embarcando,602,Outros granéis sólidos minerais,115.33
+2023,natal,Natal,natal_rn,Natal,RN,OGSM,Embarcando,604,Sal,6046.0
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,CGC,Desembarcando,101,Alimentos industrializados,68191.17
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,CGC,Desembarcando,120,Produtos químicos,5968.15
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,CGC,Embarcando,101,Alimentos industrializados,19038.84
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,CGC,Embarcando,111,Madeira e Carvão,103332.15
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,CGC,Embarcando,115,Outros CGC,1297.02
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,GSA,Embarcando,401,Açúcar,210095.883
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,GSA,Embarcando,406,Trigo,133327.91
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,OGSM,Desembarcando,601,Adubos e Fertilizantes,772422.34
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,OGSM,Desembarcando,602,Outros granéis sólidos minerais,40018.21
+2023,paranagua_antonina,Paranaguá - Antonina,antonina_pr,Antonina,PR,OGSM,Embarcando,602,Outros granéis sólidos minerais,1431.56
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,101,Alimentos industrializados,291166.94
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,102,Bebidas,14626.26
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,103,"Café, chá, mate e especiarias",1519.5
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,104,Carnes,15767.16
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,105,Cimento,32704.334
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,106,Eletrônicos,13071.5
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",31845.03
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,108,Frutas e verduras,18866.39
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",108600.7
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,110,Laticínios,2350.48
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,111,Madeira e Carvão,13941.38
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",122552.946
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,113,Medicamentos,1915.13
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,114,Obras de ferro fundido,116798.786
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,115,Outros CGC,607510.566
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,116,Papel e celulose,95789.70999999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,117,Plásticos e suas obras,326732.138
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",145126.04400000002
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,119,Produtos de higiene e limpeza,23454.21
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,120,Produtos químicos,1950228.5529999998
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,121,Ração animal,22048.87
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,122,Vestuário,9071.970000000001
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,101,Alimentos industrializados,102066.219
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,102,Bebidas,5048.322999999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,103,"Café, chá, mate e especiarias",3120.68
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,104,Carnes,2416956.81
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,105,Cimento,3835.667
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,106,Eletrônicos,917.831
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",32781.520000000004
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,108,Frutas e verduras,57762.42
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",6096.2789999999995
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,110,Laticínios,1852.8500000000001
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,111,Madeira e Carvão,630401.385
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",30835.352000000003
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,113,Medicamentos,860.2059999999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,114,Obras de ferro fundido,22822.91
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,115,Outros CGC,1627177.8490000002
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,116,Papel e celulose,1210746.811
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,117,Plásticos e suas obras,57874.748
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",50506.837999999996
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,119,Produtos de higiene e limpeza,7970.6
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,120,Produtos químicos,100934.46
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,121,Ração animal,40929.310000000005
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGC,Embarcando,122,Vestuário,2484.95
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Desembarcando,202,Cargas Especiais,220028.145
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Desembarcando,203,Outros CGNC,44759.78
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Desembarcando,204,Produtos Siderúrgicos,85292.222
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Desembarcando,205,Veículos automotivos,96747.88799999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Embarcando,202,Cargas Especiais,79928.627
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Embarcando,203,Outros CGNC,142538.75
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Embarcando,204,Produtos Siderúrgicos,71844.563
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,CGNC,Embarcando,205,Veículos automotivos,80994.65299999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Desembarcando,301,Biocombustíveis,182.04
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Desembarcando,302,Combustíveis derivados do petróleo,4516075.515000001
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Desembarcando,303,GLP,86989.066
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Desembarcando,304,Óleo Bruto,27198.168
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Embarcando,301,Biocombustíveis,261146.215
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Embarcando,302,Combustíveis derivados do petróleo,812922.6670000001
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GL,Embarcando,303,GLP,102.71
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,401,Açúcar,1249.07
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,402,Arroz,2951.54
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,403,Farelo de Soja,140.23
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,404,Milho,1549.73
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,405,Soja,373.74
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,406,Trigo,139573.56
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,401,Açúcar,5868160.698999999
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,402,Arroz,1929.11
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,403,Farelo de Soja,6268423.841000001
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,404,Milho,4186157.806
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,405,Soja,14663286.405999998
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSA,Embarcando,406,Trigo,30640.0
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSM,Desembarcando,501,Minério de Ferro,35.69
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,GSM,Embarcando,501,Minério de Ferro,35.69
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Desembarcando,601,Adubos e Fertilizantes,8778183.211
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Desembarcando,602,Outros granéis sólidos minerais,511408.66199999995
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Desembarcando,603,Petroquímicos Sólidos,23120.18
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Desembarcando,604,Sal,94678.76
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Embarcando,601,Adubos e Fertilizantes,3850.2090000000003
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Embarcando,602,Outros granéis sólidos minerais,28341.35
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Embarcando,603,Petroquímicos Sólidos,2458.83
+2023,paranagua_antonina,Paranaguá - Antonina,paranagua_pr,Paranaguá,PR,OGSM,Embarcando,604,Sal,665.19
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,101,Alimentos industrializados,381.93
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,102,Bebidas,2.36
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,103,"Café, chá, mate e especiarias",290.74
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,104,Carnes,383.66
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,105,Cimento,778.01
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,106,Eletrônicos,183.96
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",140.07
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,108,Frutas e verduras,5289.58
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",14.9
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,111,Madeira e Carvão,1770.66
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",3875.425
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,114,Obras de ferro fundido,28875.571
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,115,Outros CGC,88551.377
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,116,Papel e celulose,1381.038
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,117,Plásticos e suas obras,4347.4
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",686.99
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,119,Produtos de higiene e limpeza,134.62
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,120,Produtos químicos,226.96
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,121,Ração animal,2.57
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,122,Vestuário,62.12
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,101,Alimentos industrializados,1180.88
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,102,Bebidas,285.23
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,103,"Café, chá, mate e especiarias",228.91
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,104,Carnes,2559.6
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,105,Cimento,306956.665
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,106,Eletrônicos,146.57
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",43.47
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,108,Frutas e verduras,172239.844
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,111,Madeira e Carvão,198.0
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",3494.812
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,114,Obras de ferro fundido,518.89
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,115,Outros CGC,6066.56
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,116,Papel e celulose,274.48
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,117,Plásticos e suas obras,2483.29
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",569.3
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,119,Produtos de higiene e limpeza,58.11
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,120,Produtos químicos,88.98
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,121,Ração animal,2.57
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,122,Vestuário,4634.2
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Desembarcando,202,Cargas Especiais,839.69
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Desembarcando,203,Outros CGNC,587.19
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Desembarcando,204,Produtos Siderúrgicos,2707.39
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Desembarcando,205,Veículos automotivos,3.68
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Embarcando,202,Cargas Especiais,426.71
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Embarcando,203,Outros CGNC,4471.73
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Embarcando,204,Produtos Siderúrgicos,5143.79
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,CGNC,Embarcando,205,Veículos automotivos,3.32
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Desembarcando,301,Biocombustíveis,7164.267
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Desembarcando,302,Combustíveis derivados do petróleo,1273770.417
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Desembarcando,303,GLP,226126.841
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Desembarcando,304,Óleo Bruto,398485.729
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Embarcando,302,Combustíveis derivados do petróleo,157459.544
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GL,Embarcando,303,GLP,2373.163
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GSA,Desembarcando,406,Trigo,1031138.179
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,GSM,Embarcando,501,Minério de Ferro,10000.0
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,OGSM,Desembarcando,601,Adubos e Fertilizantes,1.08
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,OGSM,Desembarcando,602,Outros granéis sólidos minerais,4010.4750000000004
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,OGSM,Desembarcando,603,Petroquímicos Sólidos,212570.117
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,OGSM,Embarcando,602,Outros granéis sólidos minerais,84422.35299999999
+2023,pecem_fortaleza,Pecém - Fortaleza,fortaleza_ce,Fortaleza,CE,OGSM,Embarcando,603,Petroquímicos Sólidos,3.22
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,101,Alimentos industrializados,75092.75
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,102,Bebidas,29123.05
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,103,"Café, chá, mate e especiarias",1374.19
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,104,Carnes,45730.38
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,105,Cimento,12600.79
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,106,Eletrônicos,7674.45
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",37965.3
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,108,Frutas e verduras,8457.31
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",2266.44
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,110,Laticínios,2598.94
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,111,Madeira e Carvão,66156.07
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",40375.44
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,113,Medicamentos,7212.65
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,114,Obras de ferro fundido,30484.646
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,115,Outros CGC,104178.1
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,116,Papel e celulose,156179.91
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,117,Plásticos e suas obras,154701.05
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",24758.18
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,119,Produtos de higiene e limpeza,38227.81
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,120,Produtos químicos,89679.92
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,121,Ração animal,19280.65
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,122,Vestuário,1136.07
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,101,Alimentos industrializados,178824.23
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,102,Bebidas,42603.45
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,103,"Café, chá, mate e especiarias",1293.72
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,104,Carnes,39083.78
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,105,Cimento,34573.29
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,106,Eletrônicos,342.39
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",26561.43
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,108,Frutas e verduras,190611.35
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",11441.34
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,110,Laticínios,1562.55
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,111,Madeira e Carvão,24861.11
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",11448.358
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,113,Medicamentos,35276.69
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,114,Obras de ferro fundido,26520.578
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,115,Outros CGC,55012.56
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,116,Papel e celulose,35226.79
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,117,Plásticos e suas obras,114210.48
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",30203.38
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,119,Produtos de higiene e limpeza,13518.88
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,120,Produtos químicos,45501.66
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,121,Ração animal,15018.2
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,122,Vestuário,15259.75
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Desembarcando,202,Cargas Especiais,60099.554
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Desembarcando,203,Outros CGNC,42640.28
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Desembarcando,204,Produtos Siderúrgicos,658241.229
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Desembarcando,205,Veículos automotivos,417.93
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Embarcando,202,Cargas Especiais,25098.491
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Embarcando,203,Outros CGNC,74748.625
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Embarcando,204,Produtos Siderúrgicos,3031820.602
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Embarcando,205,Veículos automotivos,181.22
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Desembarcando,301,Biocombustíveis,365.57
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Desembarcando,302,Combustíveis derivados do petróleo,19250.37
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Desembarcando,303,GLP,101324.527
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Embarcando,301,Biocombustíveis,138.07
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Embarcando,302,Combustíveis derivados do petróleo,12069.11
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Embarcando,303,GLP,22461.499
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Desembarcando,401,Açúcar,2620.11
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Desembarcando,402,Arroz,144344.43
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Desembarcando,404,Milho,10.44
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Desembarcando,406,Trigo,15689.35
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Embarcando,401,Açúcar,2624.71
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Embarcando,402,Arroz,38369.35
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Embarcando,404,Milho,355.03
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Embarcando,406,Trigo,31.87
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSM,Desembarcando,501,Minério de Ferro,4790660.922
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSM,Embarcando,501,Minério de Ferro,25.0
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Desembarcando,601,Adubos e Fertilizantes,54944.312
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Desembarcando,602,Outros granéis sólidos minerais,12413.98
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Desembarcando,603,Petroquímicos Sólidos,2349025.57
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Desembarcando,604,Sal,993.07
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Embarcando,601,Adubos e Fertilizantes,2623.23
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Embarcando,602,Outros granéis sólidos minerais,216293.561
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Embarcando,603,Petroquímicos Sólidos,42011.902
+2023,pecem_fortaleza,Pecém - Fortaleza,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Embarcando,604,Sal,266915.57
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,CGC,Desembarcando,115,Outros CGC,6899.0
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,CGC,Embarcando,115,Outros CGC,663227.0
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GL,Desembarcando,302,Combustíveis derivados do petróleo,3510.943
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GL,Desembarcando,303,GLP,100878.083
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GSA,Desembarcando,406,Trigo,13022.376
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GSA,Embarcando,403,Farelo de Soja,87978.63
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GSA,Embarcando,405,Soja,304316.984
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,GSA,Embarcando,406,Trigo,13013.822
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,OGSM,Desembarcando,603,Petroquímicos Sólidos,1199.701
+2023,porto_alegre,Porto Alegre,canoas_rs,Canoas,RS,OGSM,Embarcando,603,Petroquímicos Sólidos,157062.787
+2023,porto_alegre,Porto Alegre,charqueadas_rs,Charqueadas,RS,OGSM,Embarcando,603,Petroquímicos Sólidos,115001.982
+2023,porto_alegre,Porto Alegre,guaiba_rs,Guaíba,RS,CGC,Desembarcando,111,Madeira e Carvão,1152340.482
+2023,porto_alegre,Porto Alegre,guaiba_rs,Guaíba,RS,CGC,Embarcando,116,Papel e celulose,1660644.966
+2023,porto_alegre,Porto Alegre,osorio_rs,Osório,RS,GL,Desembarcando,302,Combustíveis derivados do petróleo,2875133.934
+2023,porto_alegre,Porto Alegre,osorio_rs,Osório,RS,GL,Desembarcando,304,Óleo Bruto,7152617.13
+2023,porto_alegre,Porto Alegre,osorio_rs,Osório,RS,GL,Embarcando,302,Combustíveis derivados do petróleo,652417.647
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Desembarcando,105,Cimento,15256.91
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Desembarcando,115,Outros CGC,115817.826
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Desembarcando,120,Produtos químicos,3302.21
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Desembarcando,121,Ração animal,1974.007
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",280.13
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",1255.8
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGC,Embarcando,115,Outros CGC,81298.496
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,CGNC,Embarcando,202,Cargas Especiais,77.0
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,GSA,Desembarcando,406,Trigo,40216.063
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,OGSM,Desembarcando,601,Adubos e Fertilizantes,982446.833
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,OGSM,Desembarcando,602,Outros granéis sólidos minerais,23774.09
+2023,porto_alegre,Porto Alegre,porto_alegre_rs,Porto Alegre,RS,OGSM,Desembarcando,604,Sal,34700.18
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",3826.15
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Desembarcando,115,Outros CGC,14329.96
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Desembarcando,116,Papel e celulose,42.17
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Desembarcando,117,Plásticos e suas obras,53.7
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Desembarcando,120,Produtos químicos,37839.221
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,101,Alimentos industrializados,1789.09
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,102,Bebidas,277.88
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,104,Carnes,23716.52
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,110,Laticínios,48.52
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,111,Madeira e Carvão,6815.25
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,114,Obras de ferro fundido,1918.09
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,115,Outros CGC,13994.79
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,116,Papel e celulose,159.43
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,117,Plásticos e suas obras,39311.02
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",13.6
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGC,Embarcando,120,Produtos químicos,271368.664
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,CGNC,Embarcando,204,Produtos Siderúrgicos,21153.73
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,GL,Desembarcando,301,Biocombustíveis,19429.093
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,GL,Desembarcando,302,Combustíveis derivados do petróleo,3696.012
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,GL,Embarcando,302,Combustíveis derivados do petróleo,28874.309
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,GSA,Embarcando,402,Arroz,48.26
+2023,porto_alegre,Porto Alegre,triunfo_rs,Triunfo,RS,OGSM,Desembarcando,603,Petroquímicos Sólidos,113800.0
+2023,porto_murtinho,Porto Murtinho,porto_murtinho_ms,Porto Murtinho,MS,GSA,Embarcando,405,Soja,1628340.013
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Desembarcando,105,Cimento,2646.0
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Desembarcando,111,Madeira e Carvão,980.0
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Desembarcando,115,Outros CGC,14.0
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",260.4
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,101,Alimentos industrializados,6119.4619999999995
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,102,Bebidas,348.95
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,103,"Café, chá, mate e especiarias",57.4
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,105,Cimento,2789.872
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,108,Frutas e verduras,248.095
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",28.725
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,110,Laticínios,773.1909999999999
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,111,Madeira e Carvão,24617.332000000002
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",193.579
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,113,Medicamentos,0.171
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,114,Obras de ferro fundido,74.61399999999999
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,115,Outros CGC,15741.766
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,116,Papel e celulose,19.197
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,117,Plásticos e suas obras,41.236
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",337.0
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,120,Produtos químicos,31323.327
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,121,Ração animal,17626.108
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Desembarcando,202,Cargas Especiais,37.39
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Desembarcando,203,Outros CGNC,3290.1099999999997
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Desembarcando,204,Produtos Siderúrgicos,256.998
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Desembarcando,205,Veículos automotivos,31813.908000000003
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Embarcando,202,Cargas Especiais,108.82300000000001
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Embarcando,203,Outros CGNC,114434.01999999999
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Embarcando,204,Produtos Siderúrgicos,261.66499999999996
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,CGNC,Embarcando,205,Veículos automotivos,151933.53800000003
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Desembarcando,301,Biocombustíveis,10.12
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Desembarcando,302,Combustíveis derivados do petróleo,1192991.447
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Desembarcando,303,GLP,103460.88399999999
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Desembarcando,304,Óleo Bruto,621.687
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Embarcando,301,Biocombustíveis,10120.383
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GL,Embarcando,302,Combustíveis derivados do petróleo,43215.835
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,401,Açúcar,117442.059
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,402,Arroz,1188.4
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,403,Farelo de Soja,8345.152
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,404,Milho,2685756.687
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,405,Soja,5388140.196
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,406,Trigo,1895.05
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Desembarcando,601,Adubos e Fertilizantes,26612.31
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Desembarcando,602,Outros granéis sólidos minerais,1647.113
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Desembarcando,603,Petroquímicos Sólidos,8973.779
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Embarcando,601,Adubos e Fertilizantes,536.88
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Embarcando,602,Outros granéis sólidos minerais,11279.59
+2023,porto_velho,Porto Velho,porto_velho_ro,Porto Velho,RO,OGSM,Embarcando,604,Sal,203.05
+2023,rio_grande,Rio Grande,pelotas_rs,Pelotas,RS,CGC,Embarcando,105,Cimento,198400.0
+2023,rio_grande,Rio Grande,pelotas_rs,Pelotas,RS,CGC,Embarcando,111,Madeira e Carvão,1031492.33
+2023,rio_grande,Rio Grande,pelotas_rs,Pelotas,RS,GSA,Embarcando,405,Soja,25602.124
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,101,Alimentos industrializados,16919.05
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,102,Bebidas,4357.81
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,103,"Café, chá, mate e especiarias",344.01
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,104,Carnes,54422.45
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,105,Cimento,22380.272
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,106,Eletrônicos,993.93
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",14602.47
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,108,Frutas e verduras,5343.86
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",1193.67
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,110,Laticínios,3540.41
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,111,Madeira e Carvão,47097.05
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",15035.535
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,113,Medicamentos,1006.87
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,114,Obras de ferro fundido,29296.262000000002
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,115,Outros CGC,227971.535
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,116,Papel e celulose,1653220.778
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,117,Plásticos e suas obras,259219.79
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",20922.89
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,119,Produtos de higiene e limpeza,7254.29
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,120,Produtos químicos,569635.039
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,121,Ração animal,6896.316
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,122,Vestuário,1182.11
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,101,Alimentos industrializados,130977.14
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,102,Bebidas,18634.48
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,103,"Café, chá, mate e especiarias",2070.28
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,104,Carnes,523032.19
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,105,Cimento,52569.53200000001
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,106,Eletrônicos,343.31
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",32094.63
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,108,Frutas e verduras,3587.63
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",782.64
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,110,Laticínios,24122.26
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,111,Madeira e Carvão,1814660.9950000003
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",9797.35
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,113,Medicamentos,970.96
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,114,Obras de ferro fundido,18196.48
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,115,Outros CGC,2463429.769
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,116,Papel e celulose,1622918.286
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,117,Plásticos e suas obras,367277.82
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",34035.8
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,119,Produtos de higiene e limpeza,7005.41
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,120,Produtos químicos,271161.159
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,121,Ração animal,134523.47
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,122,Vestuário,12134.88
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Desembarcando,202,Cargas Especiais,44356.62
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Desembarcando,203,Outros CGNC,11360.31
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Desembarcando,204,Produtos Siderúrgicos,73242.81
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Desembarcando,205,Veículos automotivos,6890.858
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,201,Animais Vivos,53044.57
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,202,Cargas Especiais,39827.546
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,203,Outros CGNC,62459.96
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,204,Produtos Siderúrgicos,103463.317
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,205,Veículos automotivos,19283.136
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Desembarcando,301,Biocombustíveis,30433.633
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Desembarcando,302,Combustíveis derivados do petróleo,664405.936
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Desembarcando,303,GLP,51369.827
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Desembarcando,304,Óleo Bruto,629277.623
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Embarcando,301,Biocombustíveis,44233.975000000006
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Embarcando,302,Combustíveis derivados do petróleo,469340.059
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GL,Embarcando,303,GLP,42939.994
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,401,Açúcar,148.24
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,402,Arroz,11542.23
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,403,Farelo de Soja,713444.608
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,404,Milho,978.96
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,405,Soja,338356.97699999996
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,406,Trigo,107296.509
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,401,Açúcar,12823.42
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,402,Arroz,1724131.479
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,403,Farelo de Soja,3082961.6659999997
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,404,Milho,600857.949
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,405,Soja,10207663.966
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,406,Trigo,1743805.9379999998
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Desembarcando,601,Adubos e Fertilizantes,6205202.367
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Desembarcando,602,Outros granéis sólidos minerais,133802.51
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Desembarcando,603,Petroquímicos Sólidos,1406.21
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Desembarcando,604,Sal,5662.12
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Embarcando,601,Adubos e Fertilizantes,686154.576
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Embarcando,602,Outros granéis sólidos minerais,26868.28
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Embarcando,603,Petroquímicos Sólidos,749.31
+2023,rio_grande,Rio Grande,rio_grande_rs,Rio Grande,RS,OGSM,Embarcando,604,Sal,2080.44
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Desembarcando,106,Eletrônicos,183.485
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",170.152
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Desembarcando,114,Obras de ferro fundido,633.151
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Desembarcando,120,Produtos químicos,75.0
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Embarcando,114,Obras de ferro fundido,593.77
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGNC,Desembarcando,202,Cargas Especiais,620.839
+2023,rio_grande,Rio Grande,sao_jose_do_norte_rs,São José do Norte,RS,CGNC,Embarcando,202,Cargas Especiais,8494.45
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,duque_de_caxias_rj,Duque de Caxias,RJ,CGC,Desembarcando,120,Produtos químicos,161338.994
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Desembarcando,106,Eletrônicos,0.5
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",3.2
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Desembarcando,114,Obras de ferro fundido,19.5
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Desembarcando,119,Produtos de higiene e limpeza,4.292
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",8.86
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Embarcando,114,Obras de ferro fundido,22.24
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Embarcando,115,Outros CGC,3.5
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGC,Embarcando,120,Produtos químicos,13.329
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGNC,Desembarcando,202,Cargas Especiais,11.206
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,CGNC,Embarcando,202,Cargas Especiais,8.482
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,niteroi_rj,Niterói,RJ,GL,Embarcando,302,Combustíveis derivados do petróleo,441.113
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,101,Alimentos industrializados,63678.47
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,102,Bebidas,39915.83
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,103,"Café, chá, mate e especiarias",65839.28
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,104,Carnes,26269.7
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,105,Cimento,27531.751
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,106,Eletrônicos,12443.948999999999
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",52901.53
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,108,Frutas e verduras,30933.379999999997
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",1302.1699999999998
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,110,Laticínios,2738.0299999999997
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,111,Madeira e Carvão,23001.564
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",101992.41699999999
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,113,Medicamentos,15647.21
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,114,Obras de ferro fundido,174653.77000000002
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,115,Outros CGC,146227.83200000002
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,116,Papel e celulose,47471.723
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,117,Plásticos e suas obras,393674.13499999995
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",96310.015
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,119,Produtos de higiene e limpeza,30595.654
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,120,Produtos químicos,176598.87
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,121,Ração animal,3212.65
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,122,Vestuário,9432.36
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,101,Alimentos industrializados,48523.719999999994
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,102,Bebidas,65783.11
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,103,"Café, chá, mate e especiarias",431422.05000000005
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,104,Carnes,17666.79
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,105,Cimento,24281.32
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,106,Eletrônicos,5341.868
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",22731.376
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,108,Frutas e verduras,11103.140000000001
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",993.3
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,110,Laticínios,3703.77
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,111,Madeira e Carvão,16467.42
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",46592.935
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,113,Medicamentos,4074.2
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,114,Obras de ferro fundido,432313.864
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,115,Outros CGC,112200.559
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,116,Papel e celulose,45785.240000000005
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,117,Plásticos e suas obras,154929.39299999998
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",88229.68000000001
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,119,Produtos de higiene e limpeza,33588.18000000001
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,120,Produtos químicos,583292.856
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,121,Ração animal,6465.58
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,122,Vestuário,4042.85
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,201,Animais Vivos,3.15
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,202,Cargas Especiais,169942.63799999998
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,203,Outros CGNC,629444.3369999999
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,204,Produtos Siderúrgicos,159522.56799999997
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,205,Veículos automotivos,155269.478
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,202,Cargas Especiais,118149.85500000001
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,203,Outros CGNC,894853.18
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,204,Produtos Siderúrgicos,1639966.702
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,205,Veículos automotivos,23646.196000000004
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Desembarcando,301,Biocombustíveis,2686.5
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Desembarcando,302,Combustíveis derivados do petróleo,1104307.4
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Desembarcando,303,GLP,134975.516
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Desembarcando,304,Óleo Bruto,9755307.100000001
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Embarcando,301,Biocombustíveis,4550.86
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Embarcando,302,Combustíveis derivados do petróleo,6677791.301
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Embarcando,303,GLP,213341.794
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,401,Açúcar,59.42
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,402,Arroz,2822.21
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,403,Farelo de Soja,3.06
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,404,Milho,277.4
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,405,Soja,0.8
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,406,Trigo,353671.41000000003
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Embarcando,401,Açúcar,209.31
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Embarcando,402,Arroz,3616.4
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Embarcando,404,Milho,397.97
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSM,Desembarcando,501,Minério de Ferro,2085.56
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSM,Embarcando,501,Minério de Ferro,46.88
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,601,Adubos e Fertilizantes,15745.1
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,602,Outros granéis sólidos minerais,61354.94
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,603,Petroquímicos Sólidos,23334.43
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,604,Sal,1053.06
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Embarcando,601,Adubos e Fertilizantes,7962.11
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Embarcando,602,Outros granéis sólidos minerais,43382.74
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Embarcando,603,Petroquímicos Sólidos,2945.94
+2023,rio_de_janeiro_niteroi,Rio de Janeiro -  Niterói,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Embarcando,604,Sal,298.18
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",1962.7359999999999
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Desembarcando,108,Frutas e verduras,25617.93
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Desembarcando,115,Outros CGC,1720.76
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Desembarcando,120,Produtos químicos,209750.05
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Desembarcando,121,Ração animal,1379.0
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,102,Bebidas,1.56
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,105,Cimento,6756.3
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,106,Eletrônicos,0.01
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,108,Frutas e verduras,2321.01
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",2.24
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,115,Outros CGC,0.04
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGC,Embarcando,120,Produtos químicos,2999.04
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGNC,Desembarcando,202,Cargas Especiais,0.83
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGNC,Desembarcando,205,Veículos automotivos,240.0
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGNC,Embarcando,202,Cargas Especiais,2924.93
+2023,santarem,Santarém,santarem_pa,Santarém,PA,CGNC,Embarcando,205,Veículos automotivos,286.0
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GL,Desembarcando,301,Biocombustíveis,1497.963
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,249043.82699999996
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GL,Desembarcando,303,GLP,8124.846
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GL,Embarcando,302,Combustíveis derivados do petróleo,79238.195
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GL,Embarcando,303,GLP,1930.67
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GSA,Desembarcando,404,Milho,3067753.7019999996
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GSA,Desembarcando,405,Soja,2711767.0599999996
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GSA,Embarcando,404,Milho,4527872.377
+2023,santarem,Santarém,santarem_pa,Santarém,PA,GSA,Embarcando,405,Soja,3113159.22
+2023,santarem,Santarém,santarem_pa,Santarém,PA,OGSM,Desembarcando,601,Adubos e Fertilizantes,1307474.636
+2023,santarem,Santarém,santarem_pa,Santarém,PA,OGSM,Embarcando,601,Adubos e Fertilizantes,881358.2039999999
+2023,santos,Santos,cubatao_sp,Cubatão,SP,CGNC,Desembarcando,204,Produtos Siderúrgicos,873914.391
+2023,santos,Santos,cubatao_sp,Cubatão,SP,CGNC,Embarcando,204,Produtos Siderúrgicos,147132.0
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,101,Alimentos industrializados,133696.71
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,102,Bebidas,36257.61
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,103,"Café, chá, mate e especiarias",45020.73
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,104,Carnes,33487.16
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,105,Cimento,45450.06
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,106,Eletrônicos,39196.49
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",79851.501
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,108,Frutas e verduras,125845.98
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",86156.86
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,110,Laticínios,29493.82
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,111,Madeira e Carvão,35688.86
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",295261.51
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,113,Medicamentos,21150.12
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,114,Obras de ferro fundido,181750.919
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,115,Outros CGC,370734.24
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,116,Papel e celulose,195373.43
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,117,Plásticos e suas obras,620429.15
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",146090.546
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,119,Produtos de higiene e limpeza,71114.58
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,120,Produtos químicos,907233.36
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,121,Ração animal,31802.1
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Desembarcando,122,Vestuário,31611.1
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,101,Alimentos industrializados,1200562.99
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,102,Bebidas,40452.67
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,103,"Café, chá, mate e especiarias",215245.55
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,104,Carnes,214737.54
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,105,Cimento,18175.18
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,106,Eletrônicos,9561.25
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",49568.671
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,108,Frutas e verduras,160479.94
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",5836.93
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,110,Laticínios,12335.85
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,111,Madeira e Carvão,113785.19
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",87780.411
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,113,Medicamentos,6595.57
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,114,Obras de ferro fundido,66368.971
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,115,Outros CGC,464478.7
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,116,Papel e celulose,388020.23
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,117,Plásticos e suas obras,246860.17
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",120819.674
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,119,Produtos de higiene e limpeza,81665.67
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,120,Produtos químicos,858671.29
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,121,Ração animal,219333.805
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGC,Embarcando,122,Vestuário,8426.04
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,201,Animais Vivos,5.38
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,202,Cargas Especiais,419789.036
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,203,Outros CGNC,124701.454
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,204,Produtos Siderúrgicos,165906.24
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,205,Veículos automotivos,31801.289
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Embarcando,201,Animais Vivos,52.65
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Embarcando,202,Cargas Especiais,267879.125
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Embarcando,203,Outros CGNC,174625.54
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Embarcando,204,Produtos Siderúrgicos,118937.83
+2023,santos,Santos,guaruja_sp,Guarujá,SP,CGNC,Embarcando,205,Veículos automotivos,270837.34
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Desembarcando,301,Biocombustíveis,4368.68
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Desembarcando,302,Combustíveis derivados do petróleo,34905.78
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Desembarcando,303,GLP,196.87
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Embarcando,301,Biocombustíveis,15088.41
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Embarcando,302,Combustíveis derivados do petróleo,12193.74
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Embarcando,303,GLP,0.45
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GL,Embarcando,304,Óleo Bruto,5.83
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,401,Açúcar,303.36
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,402,Arroz,5215.56
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,403,Farelo de Soja,13.83
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,404,Milho,1172.22
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,405,Soja,2.71
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Desembarcando,406,Trigo,1194.18
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,401,Açúcar,1988910.026
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,402,Arroz,4746.28
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,403,Farelo de Soja,466364.19
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,404,Milho,9126482.870000001
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,405,Soja,11196847.4
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSA,Embarcando,406,Trigo,1071.65
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSM,Desembarcando,501,Minério de Ferro,52.84
+2023,santos,Santos,guaruja_sp,Guarujá,SP,GSM,Embarcando,501,Minério de Ferro,52.22
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Desembarcando,601,Adubos e Fertilizantes,3139485.099
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Desembarcando,602,Outros granéis sólidos minerais,375931.194
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Desembarcando,603,Petroquímicos Sólidos,13040.56
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Desembarcando,604,Sal,28230.92
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Embarcando,601,Adubos e Fertilizantes,18633.29
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Embarcando,602,Outros granéis sólidos minerais,63385.8
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Embarcando,603,Petroquímicos Sólidos,7443.87
+2023,santos,Santos,guaruja_sp,Guarujá,SP,OGSM,Embarcando,604,Sal,3890.49
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,101,Alimentos industrializados,140924.52
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,102,Bebidas,56426.28
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,103,"Café, chá, mate e especiarias",25067.780000000002
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,104,Carnes,94458.89
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,105,Cimento,109722.744
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,106,Eletrônicos,42262.083
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",77693.661
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,108,Frutas e verduras,181103.56
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",154121.91
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,110,Laticínios,20857.36
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,111,Madeira e Carvão,25065.190000000002
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",398334.111
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,113,Medicamentos,46964.02
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,114,Obras de ferro fundido,250898.14899999998
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,115,Outros CGC,539109.203
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,116,Papel e celulose,201804.25000000003
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,117,Plásticos e suas obras,958118.071
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",217143.352
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,119,Produtos de higiene e limpeza,93717.949
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,120,Produtos químicos,3620503.1700000004
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,121,Ração animal,33023.0
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Desembarcando,122,Vestuário,28211.510000000002
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,101,Alimentos industrializados,1816485.4559999998
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,102,Bebidas,114894.68000000001
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,103,"Café, chá, mate e especiarias",645768.3799999999
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,104,Carnes,1313155.946
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,105,Cimento,29550.72
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,106,Eletrônicos,7789.215
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",68175.375
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,108,Frutas e verduras,46720.35
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",16974.789999999997
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,110,Laticínios,18394.98
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,111,Madeira e Carvão,242348.902
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",99621.76099999998
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,113,Medicamentos,26064.25
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,114,Obras de ferro fundido,89603.87500000001
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,115,Outros CGC,1330300.2149999999
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,116,Papel e celulose,7278532.322
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,117,Plásticos e suas obras,366870.66
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",169945.409
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,119,Produtos de higiene e limpeza,165035.2
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,120,Produtos químicos,1339623.538
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,121,Ração animal,190655.27999999997
+2023,santos,Santos,santos_sp,Santos,SP,CGC,Embarcando,122,Vestuário,10912.73
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Desembarcando,201,Animais Vivos,150.09
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Desembarcando,202,Cargas Especiais,568824.4929999999
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Desembarcando,203,Outros CGNC,233433.59800000003
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Desembarcando,204,Produtos Siderúrgicos,316105.518
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Desembarcando,205,Veículos automotivos,84220.29
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Embarcando,201,Animais Vivos,86.67
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Embarcando,202,Cargas Especiais,469498.65099999995
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Embarcando,203,Outros CGNC,626702.787
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Embarcando,204,Produtos Siderúrgicos,503969.85000000003
+2023,santos,Santos,santos_sp,Santos,SP,CGNC,Embarcando,205,Veículos automotivos,184025.33699999997
+2023,santos,Santos,santos_sp,Santos,SP,GL,Desembarcando,301,Biocombustíveis,1685.776
+2023,santos,Santos,santos_sp,Santos,SP,GL,Desembarcando,302,Combustíveis derivados do petróleo,3298722.514
+2023,santos,Santos,santos_sp,Santos,SP,GL,Desembarcando,303,GLP,226720.77899999998
+2023,santos,Santos,santos_sp,Santos,SP,GL,Desembarcando,304,Óleo Bruto,143305.80599999998
+2023,santos,Santos,santos_sp,Santos,SP,GL,Embarcando,301,Biocombustíveis,1921426.814
+2023,santos,Santos,santos_sp,Santos,SP,GL,Embarcando,302,Combustíveis derivados do petróleo,6382960.305000001
+2023,santos,Santos,santos_sp,Santos,SP,GL,Embarcando,303,GLP,360.33
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,401,Açúcar,4038.0699999999997
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,402,Arroz,26889.760000000002
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,403,Farelo de Soja,32344.899999999998
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,404,Milho,16788.870000000003
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,405,Soja,4385.839999999999
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Desembarcando,406,Trigo,900603.4480000001
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,401,Açúcar,18983424.116
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,402,Arroz,31586.45
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,403,Farelo de Soja,9054040.97
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,404,Milho,12271285.712
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,405,Soja,19444178.563
+2023,santos,Santos,santos_sp,Santos,SP,GSA,Embarcando,406,Trigo,693.44
+2023,santos,Santos,santos_sp,Santos,SP,GSM,Desembarcando,501,Minério de Ferro,411.84
+2023,santos,Santos,santos_sp,Santos,SP,GSM,Embarcando,501,Minério de Ferro,9974.06
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Desembarcando,601,Adubos e Fertilizantes,5482706.684
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Desembarcando,602,Outros granéis sólidos minerais,2041329.9
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Desembarcando,603,Petroquímicos Sólidos,26017.91
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Desembarcando,604,Sal,1060953.4400000002
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Embarcando,601,Adubos e Fertilizantes,15298.369999999999
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Embarcando,602,Outros granéis sólidos minerais,245038.22999999998
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Embarcando,603,Petroquímicos Sólidos,9943.58
+2023,santos,Santos,santos_sp,Santos,SP,OGSM,Embarcando,604,Sal,5142.67
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,101,Alimentos industrializados,139462.32
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,102,Bebidas,137750.85
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,103,"Café, chá, mate e especiarias",3484.62
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,104,Carnes,94395.62
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,105,Cimento,370095.571
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,106,Eletrônicos,1483.618
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",45463.61
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,108,Frutas e verduras,36484.7
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",3853.03
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,110,Laticínios,33500.119999999995
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,111,Madeira e Carvão,95127.04999999999
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",94023.059
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,113,Medicamentos,1583.02
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,114,Obras de ferro fundido,85157.552
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,115,Outros CGC,164828.604
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,116,Papel e celulose,167207.85
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,117,Plásticos e suas obras,318549.55
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",91688.42
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,119,Produtos de higiene e limpeza,145250.59
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,120,Produtos químicos,707015.713
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,121,Ração animal,53485.15
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,122,Vestuário,1128.06
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,101,Alimentos industrializados,48870.479999999996
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,102,Bebidas,66243.93
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,103,"Café, chá, mate e especiarias",2466.73
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,104,Carnes,14060.05
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,105,Cimento,23948.47
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,106,Eletrônicos,98.35
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",25965.719999999998
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,108,Frutas e verduras,3767.68
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",973.27
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,110,Laticínios,7068.93
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,111,Madeira e Carvão,4798.32
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",40558.055
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,113,Medicamentos,1017.31
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,114,Obras de ferro fundido,28061.006
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,115,Outros CGC,82847.644
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,116,Papel e celulose,41757.21
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,117,Plásticos e suas obras,241296.23
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",4328.37
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,119,Produtos de higiene e limpeza,37212.56
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,120,Produtos químicos,83114.79500000001
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,121,Ração animal,13746.76
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,122,Vestuário,1639.6599999999999
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,201,Animais Vivos,87.5
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,202,Cargas Especiais,113505.553
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,203,Outros CGNC,67407.12700000001
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,204,Produtos Siderúrgicos,239700.854
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,205,Veículos automotivos,37248.414
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Embarcando,202,Cargas Especiais,33507.822
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Embarcando,203,Outros CGNC,48705.549
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Embarcando,204,Produtos Siderúrgicos,120835.019
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,CGNC,Embarcando,205,Veículos automotivos,84193.612
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Desembarcando,301,Biocombustíveis,452491.329
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Desembarcando,302,Combustíveis derivados do petróleo,4898578.786
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Desembarcando,303,GLP,1209409.337
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Desembarcando,304,Óleo Bruto,4672179.755
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Embarcando,301,Biocombustíveis,18787.642
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Embarcando,302,Combustíveis derivados do petróleo,4396954.539
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Embarcando,303,GLP,465077.489
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GL,Embarcando,304,Óleo Bruto,483400.899
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Desembarcando,401,Açúcar,18867.870000000003
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Desembarcando,402,Arroz,293637.45999999996
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Desembarcando,404,Milho,24.82
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Desembarcando,406,Trigo,503988.592
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Embarcando,401,Açúcar,222117.325
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Embarcando,402,Arroz,30108.68
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Embarcando,404,Milho,177.47
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,GSA,Embarcando,406,Trigo,2486.9
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Desembarcando,601,Adubos e Fertilizantes,7530.28
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Desembarcando,602,Outros granéis sólidos minerais,19194.239999999998
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Desembarcando,603,Petroquímicos Sólidos,2348.17
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Desembarcando,604,Sal,722.62
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Embarcando,601,Adubos e Fertilizantes,3558.64
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Embarcando,602,Outros granéis sólidos minerais,24322.28
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Embarcando,603,Petroquímicos Sólidos,280356.92
+2023,suape_recife,Suape - Recife,ipojuca_pe,Ipojuca,PE,OGSM,Embarcando,604,Sal,1208.33
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGC,Desembarcando,101,Alimentos industrializados,198052.542
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGC,Desembarcando,120,Produtos químicos,215858.734
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGC,Desembarcando,121,Ração animal,3783.78
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGC,Embarcando,120,Produtos químicos,1361.0
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGNC,Desembarcando,202,Cargas Especiais,210.632
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGNC,Desembarcando,203,Outros CGNC,52.185
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGNC,Desembarcando,204,Produtos Siderúrgicos,87807.359
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,CGNC,Embarcando,203,Outros CGNC,33551.886
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,GL,Embarcando,301,Biocombustíveis,7383.529
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,GL,Embarcando,302,Combustíveis derivados do petróleo,10810.422
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,GSA,Desembarcando,406,Trigo,138442.44
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,GSA,Embarcando,401,Açúcar,537902.996
+2023,suape_recife,Suape - Recife,recife_pe,Recife,PE,OGSM,Desembarcando,601,Adubos e Fertilizantes,191800.332
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,101,Alimentos industrializados,77236.04
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,102,Bebidas,68443.56
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,103,"Café, chá, mate e especiarias",8181.25
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,104,Carnes,36627.26
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,105,Cimento,22139.26
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,106,Eletrônicos,11034.85
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",21710.02
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,108,Frutas e verduras,39335.47
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",12833.4
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,110,Laticínios,1743.47
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,111,Madeira e Carvão,23568.44
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",191913.86
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,113,Medicamentos,1712.85
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,114,Obras de ferro fundido,86776.27
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,115,Outros CGC,301651.49
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,116,Papel e celulose,78593.54
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,117,Plásticos e suas obras,513654.97
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",150581.43
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,119,Produtos de higiene e limpeza,39008.31
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,120,Produtos químicos,456204.44
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,121,Ração animal,13117.73
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Desembarcando,122,Vestuário,33491.9
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,101,Alimentos industrializados,156108.9
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,102,Bebidas,41984.5
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,103,"Café, chá, mate e especiarias",7492.6
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,104,Carnes,1006608.47
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,105,Cimento,14860.49
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,106,Eletrônicos,1569.67
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",26939.14
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,108,Frutas e verduras,43190.94
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,109,"Inseticidas, fungicidas e herbicidas",6973.9
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,110,Laticínios,7411.85
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,111,Madeira e Carvão,739429.16
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",97641.08
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,113,Medicamentos,1024.7
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,114,Obras de ferro fundido,38723.5
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,115,Outros CGC,164861.92
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,116,Papel e celulose,417302.79
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,117,Plásticos e suas obras,144134.72
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",80124.1
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,119,Produtos de higiene e limpeza,18616.39
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,120,Produtos químicos,936932.16
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,121,Ração animal,49544.26
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGC,Embarcando,122,Vestuário,2536.78
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Desembarcando,202,Cargas Especiais,227127.53
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Desembarcando,203,Outros CGNC,52033.22
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Desembarcando,204,Produtos Siderúrgicos,243608.51
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Desembarcando,205,Veículos automotivos,11695.73
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Embarcando,201,Animais Vivos,102.91
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Embarcando,202,Cargas Especiais,119939.49
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Embarcando,203,Outros CGNC,137817.85
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Embarcando,204,Produtos Siderúrgicos,47029.5
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,CGNC,Embarcando,205,Veículos automotivos,6927.28
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GL,Desembarcando,302,Combustíveis derivados do petróleo,16935.96
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GL,Desembarcando,303,GLP,133.23
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GL,Embarcando,302,Combustíveis derivados do petróleo,7382.53
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Desembarcando,401,Açúcar,442.41
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Desembarcando,402,Arroz,9239.92
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Desembarcando,403,Farelo de Soja,10.9
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Desembarcando,404,Milho,2705.51
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Desembarcando,405,Soja,356.32
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Embarcando,401,Açúcar,654.56
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Embarcando,402,Arroz,57692.97
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Embarcando,403,Farelo de Soja,406.71
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Embarcando,404,Milho,2885.19
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSA,Embarcando,405,Soja,356.32
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,GSM,Desembarcando,501,Minério de Ferro,250.03
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Desembarcando,601,Adubos e Fertilizantes,43666.63
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Desembarcando,602,Outros granéis sólidos minerais,48173.25
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Desembarcando,603,Petroquímicos Sólidos,18803.42
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Desembarcando,604,Sal,23750.68
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Embarcando,601,Adubos e Fertilizantes,8272.71
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Embarcando,602,Outros granéis sólidos minerais,15121.0
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Embarcando,603,Petroquímicos Sólidos,5015.1
+2023,sao_francisco_do_sul,São Francisco do Sul,itapoa_sc,Itapoá,SC,OGSM,Embarcando,604,Sal,784.81
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",147.652
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,114,Obras de ferro fundido,3081.6110000000003
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,115,Outros CGC,15587.98
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,116,Papel e celulose,9260.665
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,120,Produtos químicos,423867.088
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Embarcando,111,Madeira e Carvão,182033.859
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Embarcando,115,Outros CGC,248384.815
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Embarcando,116,Papel e celulose,20350.0
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Desembarcando,202,Cargas Especiais,2329.6980000000003
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Desembarcando,204,Produtos Siderúrgicos,3540868.219
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Desembarcando,205,Veículos automotivos,994.364
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Embarcando,204,Produtos Siderúrgicos,90204.474
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GL,Desembarcando,302,Combustíveis derivados do petróleo,13897.43
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GL,Desembarcando,304,Óleo Bruto,10590115.838
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GL,Embarcando,302,Combustíveis derivados do petróleo,52615.39
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GSA,Embarcando,403,Farelo de Soja,15426.6
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GSA,Embarcando,404,Milho,4575526.109
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GSA,Embarcando,405,Soja,5031109.942
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,OGSM,Desembarcando,601,Adubos e Fertilizantes,2446671.14
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,OGSM,Desembarcando,602,Outros granéis sólidos minerais,221237.19
+2023,sao_francisco_do_sul,São Francisco do Sul,sao_francisco_do_sul_sc,São Francisco do Sul,SC,OGSM,Desembarcando,603,Petroquímicos Sólidos,793.65
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",6657.718
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGC,Desembarcando,114,Obras de ferro fundido,10401.126
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGC,Embarcando,114,Obras de ferro fundido,8816.444
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Desembarcando,202,Cargas Especiais,56168.087
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Embarcando,202,Cargas Especiais,210.0
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Embarcando,203,Outros CGNC,212.255
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Embarcando,204,Produtos Siderúrgicos,76989.96
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Desembarcando,303,GLP,18500.31
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Desembarcando,304,Óleo Bruto,28748619.043
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Embarcando,302,Combustíveis derivados do petróleo,275307.257
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Embarcando,304,Óleo Bruto,28629676.846
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GSA,Embarcando,404,Milho,58274.13
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GSA,Embarcando,405,Soja,97947.5
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,GSM,Embarcando,501,Minério de Ferro,24062845.0
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Desembarcando,601,Adubos e Fertilizantes,10712.0
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Desembarcando,602,Outros granéis sólidos minerais,90000.0
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Desembarcando,603,Petroquímicos Sólidos,1127322.173
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Desembarcando,604,Sal,93813.9
+2023,sao_joao_da_barra,São João da Barra,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Embarcando,602,Outros granéis sólidos minerais,560525.712
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGC,Desembarcando,101,Alimentos industrializados,81364.99
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGC,Desembarcando,114,Obras de ferro fundido,44534.11
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGC,Desembarcando,115,Outros CGC,129449.58
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGC,Desembarcando,120,Produtos químicos,413702.47
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGC,Embarcando,120,Produtos químicos,50851.6
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGNC,Embarcando,201,Animais Vivos,35323.42
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,CGNC,Embarcando,202,Cargas Especiais,46.0
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,GL,Desembarcando,302,Combustíveis derivados do petróleo,4016530.848
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,GL,Desembarcando,304,Óleo Bruto,45777930.521
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,GL,Embarcando,302,Combustíveis derivados do petróleo,4015919.597
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,GL,Embarcando,304,Óleo Bruto,3295103.354
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,GSA,Embarcando,401,Açúcar,173500.0
+2023,sao_sebastiao,São Sebastião,sao_sebastiao_sp,São Sebastião,SP,OGSM,Embarcando,603,Petroquímicos Sólidos,65104.42
+2023,sao_simao,São Simão,sao_simao_go,São Simão,GO,CGC,Embarcando,115,Outros CGC,543796.39
+2023,sao_simao,São Simão,sao_simao_go,São Simão,GO,GSA,Embarcando,403,Farelo de Soja,130314.452
+2023,sao_simao,São Simão,sao_simao_go,São Simão,GO,GSA,Embarcando,405,Soja,432873.574
+2023,tome_acu,Tomé Açu,tailandia_pa,Tailândia,PA,CGC,Embarcando,115,Outros CGC,52638.48
+2023,vila_do_conde_belem,Vila do Conde - Belém,ananindeua_pa,Ananindeua,PA,OGSM,Desembarcando,603,Petroquímicos Sólidos,63699.693
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,101,Alimentos industrializados,983.96
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,102,Bebidas,318.27
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,103,"Café, chá, mate e especiarias",73.41
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,104,Carnes,74.81
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,105,Cimento,1187.02
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,106,Eletrônicos,528.76
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",507.65
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,108,Frutas e verduras,55.0
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,109,"Inseticidas, fungicidas e herbicidas",414.11
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,111,Madeira e Carvão,1304.29
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",15536.59
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,113,Medicamentos,2077.88
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,114,Obras de ferro fundido,8597.21
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,115,Outros CGC,19838.376
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,116,Papel e celulose,1602.19
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,117,Plásticos e suas obras,11086.94
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",2568.52
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,119,Produtos de higiene e limpeza,375.58
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,120,Produtos químicos,1279260.75
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Desembarcando,122,Vestuário,902.42
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,101,Alimentos industrializados,586.94
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,102,Bebidas,44.2
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,103,"Café, chá, mate e especiarias",345.94
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,104,Carnes,196.21
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,105,Cimento,26.04
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,108,Frutas e verduras,114.91
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,111,Madeira e Carvão,3120.26
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",5.12
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,113,Medicamentos,0.36
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,114,Obras de ferro fundido,13.81
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,115,Outros CGC,374188.205
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,117,Plásticos e suas obras,18.47
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,120,Produtos químicos,5474325.18
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,121,Ração animal,1646.12
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGC,Embarcando,122,Vestuário,0.45
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Desembarcando,202,Cargas Especiais,24384.52
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Desembarcando,203,Outros CGNC,466.91
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Desembarcando,204,Produtos Siderúrgicos,1286.99
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Desembarcando,205,Veículos automotivos,3182.78
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Embarcando,201,Animais Vivos,144613.68
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Embarcando,202,Cargas Especiais,20.8
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Embarcando,203,Outros CGNC,156.58
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,CGNC,Embarcando,204,Produtos Siderúrgicos,33924.68
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GL,Desembarcando,301,Biocombustíveis,32492.82
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,924688.33
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GL,Desembarcando,303,GLP,104.34
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GL,Embarcando,301,Biocombustíveis,2339.73
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GL,Embarcando,302,Combustíveis derivados do petróleo,140112.88999999998
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GSA,Desembarcando,404,Milho,4203603.723
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GSA,Desembarcando,405,Soja,5069493.078
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GSA,Embarcando,404,Milho,8426807.729
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,GSA,Embarcando,405,Soja,9665469.3
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Desembarcando,601,Adubos e Fertilizantes,1181568.687
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Desembarcando,602,Outros granéis sólidos minerais,3940773.21
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Desembarcando,603,Petroquímicos Sólidos,741671.48
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Embarcando,601,Adubos e Fertilizantes,14411.92
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Embarcando,602,Outros granéis sólidos minerais,1202136.06
+2023,vila_do_conde_belem,Vila do Conde - Belém,barcarena_pa,Barcarena,PA,OGSM,Embarcando,603,Petroquímicos Sólidos,5147.459999999999
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,105,Cimento,100841.14
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",8.620000000000001
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",0.64
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,114,Obras de ferro fundido,588.38
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,115,Outros CGC,50513.67
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Desembarcando,117,Plásticos e suas obras,3.2600000000000002
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,101,Alimentos industrializados,0.02
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,102,Bebidas,1101.02
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,105,Cimento,98629.64
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",12.97
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,111,Madeira e Carvão,66619.26999999999
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",0.12100000000000001
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,114,Obras de ferro fundido,2145.123
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,115,Outros CGC,6507.48
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGC,Embarcando,120,Produtos químicos,3.6
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Desembarcando,202,Cargas Especiais,3207.955
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Desembarcando,203,Outros CGNC,9373.84
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Desembarcando,204,Produtos Siderúrgicos,226.304
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Desembarcando,205,Veículos automotivos,89215.019
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Embarcando,202,Cargas Especiais,2958.5879999999997
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Embarcando,203,Outros CGNC,46657.621999999996
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,CGNC,Embarcando,205,Veículos automotivos,165339.336
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GL,Desembarcando,301,Biocombustíveis,154087.6
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,1415931.14
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GL,Desembarcando,303,GLP,271740.92
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GL,Embarcando,301,Biocombustíveis,5165.94
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GL,Embarcando,302,Combustíveis derivados do petróleo,234080.88
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Desembarcando,404,Milho,35405.36
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Desembarcando,405,Soja,98432.54
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Desembarcando,406,Trigo,285633.641
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Embarcando,404,Milho,33000.0
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Embarcando,405,Soja,250114.78
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,GSA,Embarcando,406,Trigo,173956.33
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,OGSM,Desembarcando,603,Petroquímicos Sólidos,120055.63
+2023,vila_do_conde_belem,Vila do Conde - Belém,belem_pa,Belém,PA,OGSM,Embarcando,603,Petroquímicos Sólidos,78229.87
+2023,vitoria,Vitória,anchieta_es,Anchieta,ES,CGC,Embarcando,114,Obras de ferro fundido,18652.117
+2023,vitoria,Vitória,anchieta_es,Anchieta,ES,GSM,Embarcando,501,Minério de Ferro,9140967.0
+2023,vitoria,Vitória,anchieta_es,Anchieta,ES,OGSM,Desembarcando,602,Outros granéis sólidos minerais,49979.0
+2023,vitoria,Vitória,anchieta_es,Anchieta,ES,OGSM,Desembarcando,603,Petroquímicos Sólidos,101358.25
+2023,vitoria,Vitória,serra_es,Serra,ES,CGNC,Desembarcando,204,Produtos Siderúrgicos,42038.446
+2023,vitoria,Vitória,serra_es,Serra,ES,CGNC,Embarcando,204,Produtos Siderúrgicos,467219.234
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,101,Alimentos industrializados,349647.301
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,102,Bebidas,14514.78
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,103,"Café, chá, mate e especiarias",72.06
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,104,Carnes,479.04
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,105,Cimento,1946.64
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,106,Eletrônicos,6616.82
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",2286.75
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,108,Frutas e verduras,1973.73
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,110,Laticínios,7169.83
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,111,Madeira e Carvão,2629.57
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,112,"Máquinas, aparelhos e materiais elétricos",22640.735
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,113,Medicamentos,780.24
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,114,Obras de ferro fundido,59413.032999999996
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,115,Outros CGC,33349.372
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,116,Papel e celulose,2974.12
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,117,Plásticos e suas obras,17344.844
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",29177.984
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,119,Produtos de higiene e limpeza,5059.56
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,120,Produtos químicos,141887.367
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,122,Vestuário,8319.78
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,101,Alimentos industrializados,11183.61
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,102,Bebidas,219.25
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,103,"Café, chá, mate e especiarias",175247.35
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,104,Carnes,2192.03
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,106,Eletrônicos,151.45
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,107,"Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro",1052.815
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,108,Frutas e verduras,812.6
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,111,Madeira e Carvão,5538.51
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,112,"Máquinas, aparelhos e materiais elétricos",858.56
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,114,Obras de ferro fundido,32375.574
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,115,Outros CGC,3263.85
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,116,Papel e celulose,19862.94
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,117,Plásticos e suas obras,2009.688
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,118,"Pneus, componentes e acessórios de automóveis",76.37
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,119,Produtos de higiene e limpeza,869.67
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,120,Produtos químicos,99343.29
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,121,Ração animal,38.99
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGC,Embarcando,122,Vestuário,82.92
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Desembarcando,202,Cargas Especiais,102547.226
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Desembarcando,203,Outros CGNC,36781.82
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Desembarcando,204,Produtos Siderúrgicos,26501.998000000003
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Desembarcando,205,Veículos automotivos,167537.44
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Embarcando,202,Cargas Especiais,1151.517
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Embarcando,203,Outros CGNC,579079.79
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Embarcando,204,Produtos Siderúrgicos,581285.258
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,CGNC,Embarcando,205,Veículos automotivos,12.79
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GL,Desembarcando,302,Combustíveis derivados do petróleo,655774.979
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GL,Desembarcando,303,GLP,35.94
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GL,Embarcando,301,Biocombustíveis,14337.84
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GSA,Desembarcando,402,Arroz,76.63
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GSA,Desembarcando,406,Trigo,90967.602
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,GSA,Embarcando,402,Arroz,19.14
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Desembarcando,601,Adubos e Fertilizantes,950355.1100000001
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Desembarcando,602,Outros granéis sólidos minerais,57945.07
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Desembarcando,603,Petroquímicos Sólidos,211798.95
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Desembarcando,604,Sal,1255.43
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Embarcando,602,Outros granéis sólidos minerais,720979.08
+2023,vitoria,Vitória,vila_velha_es,Vila Velha,ES,OGSM,Embarcando,603,Petroquímicos Sólidos,27.37
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGC,Desembarcando,114,Obras de ferro fundido,3925.879
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGC,Desembarcando,118,"Pneus, componentes e acessórios de automóveis",0.9
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGC,Desembarcando,120,Produtos químicos,470261.0
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGC,Embarcando,114,Obras de ferro fundido,105496.445
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Desembarcando,202,Cargas Especiais,39623.604
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Desembarcando,204,Produtos Siderúrgicos,591546.486
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Desembarcando,205,Veículos automotivos,7352.557
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Embarcando,202,Cargas Especiais,22067.586
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Embarcando,203,Outros CGNC,13521.34
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,CGNC,Embarcando,204,Produtos Siderúrgicos,6465289.723
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GL,Desembarcando,302,Combustíveis derivados do petróleo,584117.318
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GL,Embarcando,304,Óleo Bruto,178125.13
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GSA,Embarcando,403,Farelo de Soja,317135.967
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GSA,Embarcando,404,Milho,468228.454
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GSA,Embarcando,405,Soja,4131904.901
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GSM,Desembarcando,501,Minério de Ferro,670704.0
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,GSM,Embarcando,501,Minério de Ferro,69084606.0
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,OGSM,Desembarcando,601,Adubos e Fertilizantes,762353.462
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,OGSM,Desembarcando,603,Petroquímicos Sólidos,9781569.841
+2023,vitoria,Vitória,vitoria_es,Vitória,ES,OGSM,Embarcando,602,Outros granéis sólidos minerais,420151.57
+2023,vitoria_do_xingu,Vitória do Xingu,vitoria_do_xingu_pa,Vitória do Xingu,PA,GL,Desembarcando,302,Combustíveis derivados do petróleo,23903.3
+2023,obidos,Óbidos,juruti_pa,Juruti,PA,OGSM,Embarcando,602,Outros granéis sólidos minerais,5689731.0
+2023,obidos,Óbidos,oriximina_pa,Oriximiná,PA,OGSM,Embarcando,602,Outros granéis sólidos minerais,12606492.001

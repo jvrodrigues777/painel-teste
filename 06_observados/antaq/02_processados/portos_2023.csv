@@ -1,0 +1,416 @@
+﻿ano,municipio_id,municipio,uf,perfil,sentido,complexos_portuarios,tu
+2023,almeirim_pa,Almeirim,PA,GL,Desembarcando,Almeirim,8842.739
+2023,almeirim_pa,Almeirim,PA,OGSM,Embarcando,Almeirim,64259.949
+2023,ananindeua_pa,Ananindeua,PA,OGSM,Desembarcando,Vila do Conde - Belém,63699.693
+2023,anchieta_es,Anchieta,ES,CGC,Embarcando,Vitória,18652.117
+2023,anchieta_es,Anchieta,ES,GSM,Embarcando,Vitória,9140967
+2023,anchieta_es,Anchieta,ES,OGSM,Desembarcando,Vitória,151337.25
+2023,angra_dos_reis_rj,Angra dos Reis,RJ,CGC,Embarcando,Angra dos Reis,12786.962
+2023,angra_dos_reis_rj,Angra dos Reis,RJ,CGC,Desembarcando,Angra dos Reis,7928.826
+2023,angra_dos_reis_rj,Angra dos Reis,RJ,CGNC,Desembarcando,Angra dos Reis,785076.27
+2023,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Embarcando,Angra dos Reis,27878603.275
+2023,angra_dos_reis_rj,Angra dos Reis,RJ,GL,Desembarcando,Angra dos Reis,35881950.213
+2023,antonina_pr,Antonina,PR,CGC,Embarcando,Paranaguá - Antonina,123668.01
+2023,antonina_pr,Antonina,PR,CGC,Desembarcando,Paranaguá - Antonina,74159.32
+2023,antonina_pr,Antonina,PR,GSA,Embarcando,Paranaguá - Antonina,343423.793
+2023,antonina_pr,Antonina,PR,OGSM,Embarcando,Paranaguá - Antonina,1431.56
+2023,antonina_pr,Antonina,PR,OGSM,Desembarcando,Paranaguá - Antonina,812440.55
+2023,aracaju_se,Aracaju,SE,GL,Embarcando,Aracajú,293189.155
+2023,aracruz_es,Aracruz,ES,CGC,Embarcando,Barra do Riacho,6212483.796
+2023,aracruz_es,Aracruz,ES,CGC,Desembarcando,Barra do Riacho,1026756
+2023,aracruz_es,Aracruz,ES,CGNC,Embarcando,Barra do Riacho,105415.928
+2023,aracruz_es,Aracruz,ES,CGNC,Desembarcando,Barra do Riacho,208
+2023,aracruz_es,Aracruz,ES,GL,Embarcando,Barra do Riacho,43100.894
+2023,aracruz_es,Aracruz,ES,GL,Desembarcando,Barra do Riacho,44500.422
+2023,aracruz_es,Aracruz,ES,OGSM,Embarcando,Barra do Riacho,200726.791
+2023,aracruz_es,Aracruz,ES,OGSM,Desembarcando,Barra do Riacho,105085.97
+2023,areia_branca_rn,Areia Branca,RN,OGSM,Embarcando,Areia Branca,1897667.4
+2023,areia_branca_rn,Areia Branca,RN,OGSM,Desembarcando,Areia Branca,1917780.23
+2023,barcarena_pa,Barcarena,PA,CGC,Embarcando,Vila do Conde - Belém,5854632.215
+2023,barcarena_pa,Barcarena,PA,CGC,Desembarcando,Vila do Conde - Belém,1347293.736
+2023,barcarena_pa,Barcarena,PA,CGNC,Embarcando,Vila do Conde - Belém,178715.74
+2023,barcarena_pa,Barcarena,PA,CGNC,Desembarcando,Vila do Conde - Belém,29321.2
+2023,barcarena_pa,Barcarena,PA,GL,Embarcando,Vila do Conde - Belém,142452.62
+2023,barcarena_pa,Barcarena,PA,GL,Desembarcando,Vila do Conde - Belém,957285.49
+2023,barcarena_pa,Barcarena,PA,GSA,Embarcando,Vila do Conde - Belém,18092277.029
+2023,barcarena_pa,Barcarena,PA,GSA,Desembarcando,Vila do Conde - Belém,9273096.801
+2023,barcarena_pa,Barcarena,PA,OGSM,Embarcando,Vila do Conde - Belém,1221695.44
+2023,barcarena_pa,Barcarena,PA,OGSM,Desembarcando,Vila do Conde - Belém,5864013.377
+2023,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,CGC,Embarcando,Aracajú,358650.88
+2023,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSA,Embarcando,Aracajú,343959.621
+2023,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,GSM,Embarcando,Aracajú,62599.454
+2023,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,OGSM,Embarcando,Aracajú,124473.7
+2023,barra_dos_coqueiros_se,Barra dos Coqueiros,SE,OGSM,Desembarcando,Aracajú,304067.555
+2023,belmonte_ba,Belmonte,BA,CGC,Embarcando,Ilhéus,1128100
+2023,belem_pa,Belém,PA,CGC,Embarcando,Vila do Conde - Belém,175019.244
+2023,belem_pa,Belém,PA,CGC,Desembarcando,Vila do Conde - Belém,151955.71
+2023,belem_pa,Belém,PA,CGNC,Embarcando,Vila do Conde - Belém,214955.546
+2023,belem_pa,Belém,PA,CGNC,Desembarcando,Vila do Conde - Belém,102023.118
+2023,belem_pa,Belém,PA,GL,Embarcando,Vila do Conde - Belém,239246.82
+2023,belem_pa,Belém,PA,GL,Desembarcando,Vila do Conde - Belém,1841759.66
+2023,belem_pa,Belém,PA,GSA,Embarcando,Vila do Conde - Belém,457071.11
+2023,belem_pa,Belém,PA,GSA,Desembarcando,Vila do Conde - Belém,419471.541
+2023,belem_pa,Belém,PA,OGSM,Embarcando,Vila do Conde - Belém,78229.87
+2023,belem_pa,Belém,PA,OGSM,Desembarcando,Vila do Conde - Belém,120055.63
+2023,cabedelo_pb,Cabedelo,PB,CGC,Desembarcando,Cabedelo (Instalação Isolada),324438.062
+2023,cabedelo_pb,Cabedelo,PB,GL,Desembarcando,Cabedelo (Instalação Isolada),440888.532
+2023,cabedelo_pb,Cabedelo,PB,GSA,Embarcando,Cabedelo (Instalação Isolada),10000
+2023,cabedelo_pb,Cabedelo,PB,GSA,Desembarcando,Cabedelo (Instalação Isolada),27019.908
+2023,cabedelo_pb,Cabedelo,PB,OGSM,Embarcando,Cabedelo (Instalação Isolada),126544.372
+2023,cabedelo_pb,Cabedelo,PB,OGSM,Desembarcando,Cabedelo (Instalação Isolada),408105.557
+2023,candeias_ba,Candeias,BA,CGC,Embarcando,Aratu - Salvador,1455109.997
+2023,candeias_ba,Candeias,BA,CGC,Desembarcando,Aratu - Salvador,930544.215
+2023,candeias_ba,Candeias,BA,CGNC,Desembarcando,Aratu - Salvador,762.97
+2023,candeias_ba,Candeias,BA,GL,Embarcando,Aratu - Salvador,15639.896
+2023,candeias_ba,Candeias,BA,GL,Desembarcando,Aratu - Salvador,3005635.952
+2023,candeias_ba,Candeias,BA,OGSM,Embarcando,Aratu - Salvador,121208.113
+2023,candeias_ba,Candeias,BA,OGSM,Desembarcando,Aratu - Salvador,1632390.412
+2023,canoas_rs,Canoas,RS,CGC,Embarcando,Porto Alegre,663227
+2023,canoas_rs,Canoas,RS,CGC,Desembarcando,Porto Alegre,6899
+2023,canoas_rs,Canoas,RS,GL,Desembarcando,Porto Alegre,104389.026
+2023,canoas_rs,Canoas,RS,GSA,Embarcando,Porto Alegre,405309.436
+2023,canoas_rs,Canoas,RS,GSA,Desembarcando,Porto Alegre,13022.376
+2023,canoas_rs,Canoas,RS,OGSM,Embarcando,Porto Alegre,157062.787
+2023,canoas_rs,Canoas,RS,OGSM,Desembarcando,Porto Alegre,1199.701
+2023,caracarai_rr,Caracaraí,RR,GL,Desembarcando,Sem complexo - Terminal Isolado,16179.634
+2023,charqueadas_rs,Charqueadas,RS,OGSM,Embarcando,Porto Alegre,115001.982
+2023,coari_am,Coari,AM,CGC,Embarcando,Coari (Instalação Isolada),971841.941
+2023,corumba_ms,Corumbá,MS,CGNC,Embarcando,Corumbá,72724
+2023,corumba_ms,Corumbá,MS,GSM,Embarcando,Corumbá,3916332.49
+2023,corumba_ms,Corumbá,MS,OGSM,Embarcando,Corumbá,10744
+2023,cubatao_sp,Cubatão,SP,CGNC,Embarcando,Santos,147132
+2023,cubatao_sp,Cubatão,SP,CGNC,Desembarcando,Santos,873914.391
+2023,duque_de_caxias_rj,Duque de Caxias,RJ,CGC,Desembarcando,Rio de Janeiro -  Niterói,161338.994
+2023,fortaleza_ce,Fortaleza,CE,CGC,Embarcando,Pecém - Fortaleza,502030.361
+2023,fortaleza_ce,Fortaleza,CE,CGC,Desembarcando,Pecém - Fortaleza,137379.941
+2023,fortaleza_ce,Fortaleza,CE,CGNC,Embarcando,Pecém - Fortaleza,10045.55
+2023,fortaleza_ce,Fortaleza,CE,CGNC,Desembarcando,Pecém - Fortaleza,4137.95
+2023,fortaleza_ce,Fortaleza,CE,GL,Embarcando,Pecém - Fortaleza,159832.707
+2023,fortaleza_ce,Fortaleza,CE,GL,Desembarcando,Pecém - Fortaleza,1905547.254
+2023,fortaleza_ce,Fortaleza,CE,GSA,Desembarcando,Pecém - Fortaleza,1031138.179
+2023,fortaleza_ce,Fortaleza,CE,GSM,Embarcando,Pecém - Fortaleza,10000
+2023,fortaleza_ce,Fortaleza,CE,OGSM,Embarcando,Pecém - Fortaleza,84425.573
+2023,fortaleza_ce,Fortaleza,CE,OGSM,Desembarcando,Pecém - Fortaleza,216581.672
+2023,guamare_rn,Guamaré,RN,GL,Embarcando,Natal,1501920.724
+2023,guamare_rn,Guamaré,RN,GL,Desembarcando,Natal,440123.32
+2023,guaruja_sp,Guarujá,SP,CGC,Embarcando,Santos,4589762.292
+2023,guaruja_sp,Guarujá,SP,CGC,Desembarcando,Santos,3562696.836
+2023,guaruja_sp,Guarujá,SP,CGNC,Embarcando,Santos,832332.485
+2023,guaruja_sp,Guarujá,SP,CGNC,Desembarcando,Santos,742203.399
+2023,guaruja_sp,Guarujá,SP,GL,Embarcando,Santos,27288.43
+2023,guaruja_sp,Guarujá,SP,GL,Desembarcando,Santos,39471.33
+2023,guaruja_sp,Guarujá,SP,GSA,Embarcando,Santos,22784422.416
+2023,guaruja_sp,Guarujá,SP,GSA,Desembarcando,Santos,7901.86
+2023,guaruja_sp,Guarujá,SP,GSM,Embarcando,Santos,52.22
+2023,guaruja_sp,Guarujá,SP,GSM,Desembarcando,Santos,52.84
+2023,guaruja_sp,Guarujá,SP,OGSM,Embarcando,Santos,93353.45
+2023,guaruja_sp,Guarujá,SP,OGSM,Desembarcando,Santos,3556687.773
+2023,guaiba_rs,Guaíba,RS,CGC,Embarcando,Porto Alegre,1660644.966
+2023,guaiba_rs,Guaíba,RS,CGC,Desembarcando,Porto Alegre,1152340.482
+2023,humaita_am,Humaitá,AM,GSA,Embarcando,Sem complexo - Terminal Isolado,417694.55
+2023,ilheus_ba,Ilhéus,BA,CGC,Desembarcando,Ilhéus,37393.34
+2023,ilheus_ba,Ilhéus,BA,GSA,Embarcando,Ilhéus,238592.296
+2023,ilheus_ba,Ilhéus,BA,OGSM,Embarcando,Ilhéus,229636.228
+2023,imbituba_sc,Imbituba,SC,CGC,Embarcando,Imbituba,1149223.955
+2023,imbituba_sc,Imbituba,SC,CGC,Desembarcando,Imbituba,486823.628
+2023,imbituba_sc,Imbituba,SC,CGNC,Embarcando,Imbituba,100032.3
+2023,imbituba_sc,Imbituba,SC,CGNC,Desembarcando,Imbituba,23900.512
+2023,imbituba_sc,Imbituba,SC,GL,Embarcando,Imbituba,107.01
+2023,imbituba_sc,Imbituba,SC,GL,Desembarcando,Imbituba,449.45
+2023,imbituba_sc,Imbituba,SC,GSA,Embarcando,Imbituba,2096959.14
+2023,imbituba_sc,Imbituba,SC,GSA,Desembarcando,Imbituba,3966.61
+2023,imbituba_sc,Imbituba,SC,OGSM,Embarcando,Imbituba,1136220.27
+2023,imbituba_sc,Imbituba,SC,OGSM,Desembarcando,Imbituba,2266409.922
+2023,ipojuca_pe,Ipojuca,PE,CGC,Embarcando,Suape - Recife,773841.53
+2023,ipojuca_pe,Ipojuca,PE,CGC,Desembarcando,Suape - Recife,2791018.677
+2023,ipojuca_pe,Ipojuca,PE,CGNC,Embarcando,Suape - Recife,287242.002
+2023,ipojuca_pe,Ipojuca,PE,CGNC,Desembarcando,Suape - Recife,457949.448
+2023,ipojuca_pe,Ipojuca,PE,GL,Embarcando,Suape - Recife,5364220.569
+2023,ipojuca_pe,Ipojuca,PE,GL,Desembarcando,Suape - Recife,11232659.207
+2023,ipojuca_pe,Ipojuca,PE,GSA,Embarcando,Suape - Recife,254890.375
+2023,ipojuca_pe,Ipojuca,PE,GSA,Desembarcando,Suape - Recife,816518.742
+2023,ipojuca_pe,Ipojuca,PE,OGSM,Embarcando,Suape - Recife,309446.17
+2023,ipojuca_pe,Ipojuca,PE,OGSM,Desembarcando,Suape - Recife,29795.31
+2023,itacoatiara_am,Itacoatiara,AM,CGC,Embarcando,Manaus,126153.625
+2023,itacoatiara_am,Itacoatiara,AM,GL,Embarcando,Manaus,1496672.375
+2023,itacoatiara_am,Itacoatiara,AM,GL,Desembarcando,Manaus,1214709.312
+2023,itacoatiara_am,Itacoatiara,AM,GSA,Embarcando,Manaus,6367922.07
+2023,itacoatiara_am,Itacoatiara,AM,GSA,Desembarcando,Manaus,6294734.454
+2023,itacoatiara_am,Itacoatiara,AM,OGSM,Desembarcando,Manaus,666410.662
+2023,itaguai_rj,Itaguaí,RJ,CGC,Embarcando,Itaguaí,223393.657
+2023,itaguai_rj,Itaguaí,RJ,CGC,Desembarcando,Itaguaí,417359.377
+2023,itaguai_rj,Itaguaí,RJ,CGNC,Embarcando,Itaguaí,548354.673
+2023,itaguai_rj,Itaguaí,RJ,CGNC,Desembarcando,Itaguaí,457483.915
+2023,itaguai_rj,Itaguaí,RJ,GL,Embarcando,Itaguaí,463994.635
+2023,itaguai_rj,Itaguaí,RJ,GL,Desembarcando,Itaguaí,341846.767
+2023,itaguai_rj,Itaguaí,RJ,GSA,Embarcando,Itaguaí,247.47
+2023,itaguai_rj,Itaguaí,RJ,GSA,Desembarcando,Itaguaí,1351.93
+2023,itaguai_rj,Itaguaí,RJ,GSM,Embarcando,Itaguaí,76436057.55
+2023,itaguai_rj,Itaguaí,RJ,GSM,Desembarcando,Itaguaí,336737
+2023,itaguai_rj,Itaguaí,RJ,OGSM,Embarcando,Itaguaí,301042.37
+2023,itaguai_rj,Itaguaí,RJ,OGSM,Desembarcando,Itaguaí,3041520.395
+2023,itaituba_pa,Itaituba,PA,CGC,Embarcando,Itaituba,126373.903
+2023,itaituba_pa,Itaituba,PA,GL,Embarcando,Itaituba,111225.906
+2023,itaituba_pa,Itaituba,PA,GL,Desembarcando,Itaituba,765115.192
+2023,itaituba_pa,Itaituba,PA,GSA,Embarcando,Itaituba,14293102.452
+2023,itaituba_pa,Itaituba,PA,OGSM,Desembarcando,Itaituba,250636.129
+2023,itajai_sc,Itajaí,SC,CGC,Embarcando,Itajaí,227073.464
+2023,itajai_sc,Itajaí,SC,CGC,Desembarcando,Itajaí,23616.537
+2023,itajai_sc,Itajaí,SC,CGNC,Embarcando,Itajaí,122667.679
+2023,itajai_sc,Itajaí,SC,CGNC,Desembarcando,Itajaí,109886.37
+2023,itajai_sc,Itajaí,SC,GSA,Embarcando,Itajaí,83201.5
+2023,itapoa_sc,Itapoá,SC,CGC,Embarcando,São Francisco do Sul,4004012.02
+2023,itapoa_sc,Itapoá,SC,CGC,Desembarcando,São Francisco do Sul,2189559.81
+2023,itapoa_sc,Itapoá,SC,CGNC,Embarcando,São Francisco do Sul,311817.03
+2023,itapoa_sc,Itapoá,SC,CGNC,Desembarcando,São Francisco do Sul,534464.99
+2023,itapoa_sc,Itapoá,SC,GL,Embarcando,São Francisco do Sul,7382.53
+2023,itapoa_sc,Itapoá,SC,GL,Desembarcando,São Francisco do Sul,17069.19
+2023,itapoa_sc,Itapoá,SC,GSA,Embarcando,São Francisco do Sul,61995.75
+2023,itapoa_sc,Itapoá,SC,GSA,Desembarcando,São Francisco do Sul,12755.06
+2023,itapoa_sc,Itapoá,SC,GSM,Desembarcando,São Francisco do Sul,250.03
+2023,itapoa_sc,Itapoá,SC,OGSM,Embarcando,São Francisco do Sul,29193.62
+2023,itapoa_sc,Itapoá,SC,OGSM,Desembarcando,São Francisco do Sul,134393.98
+2023,juruti_pa,Juruti,PA,OGSM,Embarcando,Óbidos,5689731
+2023,ladario_ms,Ladário,MS,GSM,Embarcando,Corumbá,2138762
+2023,ladario_ms,Ladário,MS,OGSM,Embarcando,Corumbá,151564
+2023,macau_rn,Macau,RN,OGSM,Embarcando,Areia Branca,820848.2
+2023,maceio_al,Maceió,AL,CGC,Embarcando,Maceió,638751.584
+2023,maceio_al,Maceió,AL,CGC,Desembarcando,Maceió,84795.452
+2023,maceio_al,Maceió,AL,CGNC,Embarcando,Maceió,11818.082
+2023,maceio_al,Maceió,AL,CGNC,Desembarcando,Maceió,269.79
+2023,maceio_al,Maceió,AL,GL,Embarcando,Maceió,127099.392
+2023,maceio_al,Maceió,AL,GL,Desembarcando,Maceió,261017.199
+2023,maceio_al,Maceió,AL,GSA,Embarcando,Maceió,1329022.021
+2023,maceio_al,Maceió,AL,GSA,Desembarcando,Maceió,10453.06
+2023,maceio_al,Maceió,AL,OGSM,Embarcando,Maceió,104336.071
+2023,maceio_al,Maceió,AL,OGSM,Desembarcando,Maceió,737271.72
+2023,madre_de_deus_ba,Madre de Deus,BA,GL,Embarcando,Aratu - Salvador,7628939.028
+2023,madre_de_deus_ba,Madre de Deus,BA,GL,Desembarcando,Aratu - Salvador,13308293.397
+2023,manaus_am,Manaus,AM,CGC,Embarcando,Manaus,958489.743
+2023,manaus_am,Manaus,AM,CGC,Desembarcando,Manaus,2560098.892
+2023,manaus_am,Manaus,AM,CGNC,Embarcando,Manaus,494880.958
+2023,manaus_am,Manaus,AM,CGNC,Desembarcando,Manaus,1154242.952
+2023,manaus_am,Manaus,AM,GL,Embarcando,Manaus,853331.819
+2023,manaus_am,Manaus,AM,GL,Desembarcando,Manaus,3696573.387
+2023,manaus_am,Manaus,AM,GSA,Embarcando,Manaus,268918.982
+2023,manaus_am,Manaus,AM,GSA,Desembarcando,Manaus,251756.4
+2023,manaus_am,Manaus,AM,OGSM,Embarcando,Manaus,46804.112
+2023,manaus_am,Manaus,AM,OGSM,Desembarcando,Manaus,73666.01
+2023,mangaratiba_rj,Mangaratiba,RJ,GSM,Embarcando,Itaguaí,29523094
+2023,maragogipe_ba,Maragogipe,BA,GSM,Embarcando,Aratu - Salvador,679706.784
+2023,maragogipe_ba,Maragogipe,BA,OGSM,Embarcando,Aratu - Salvador,8261.62
+2023,maragogipe_ba,Maragogipe,BA,OGSM,Desembarcando,Aratu - Salvador,65132.565
+2023,mossoro_rn,Mossoró,RN,OGSM,Embarcando,Areia Branca,797255.6
+2023,natal_rn,Natal,RN,CGC,Embarcando,Natal,141406.584
+2023,natal_rn,Natal,RN,CGC,Desembarcando,Natal,3040.359
+2023,natal_rn,Natal,RN,CGNC,Embarcando,Natal,1238.13
+2023,natal_rn,Natal,RN,CGNC,Desembarcando,Natal,68.94
+2023,natal_rn,Natal,RN,GSA,Embarcando,Natal,15049.822
+2023,natal_rn,Natal,RN,GSA,Desembarcando,Natal,230774.575
+2023,natal_rn,Natal,RN,OGSM,Embarcando,Natal,6161.33
+2023,navegantes_sc,Navegantes,SC,CGC,Embarcando,Itajaí,4835481.25
+2023,navegantes_sc,Navegantes,SC,CGC,Desembarcando,Itajaí,4003487.83
+2023,navegantes_sc,Navegantes,SC,CGNC,Embarcando,Itajaí,682764
+2023,navegantes_sc,Navegantes,SC,CGNC,Desembarcando,Itajaí,559136.85
+2023,navegantes_sc,Navegantes,SC,GL,Embarcando,Itajaí,2879.19
+2023,navegantes_sc,Navegantes,SC,GL,Desembarcando,Itajaí,19796.26
+2023,navegantes_sc,Navegantes,SC,GSA,Embarcando,Itajaí,59693.89
+2023,navegantes_sc,Navegantes,SC,GSA,Desembarcando,Itajaí,15839.42
+2023,navegantes_sc,Navegantes,SC,OGSM,Embarcando,Itajaí,19982.05
+2023,navegantes_sc,Navegantes,SC,OGSM,Desembarcando,Itajaí,191825.68
+2023,niteroi_rj,Niterói,RJ,CGC,Embarcando,Rio de Janeiro -  Niterói,47.929
+2023,niteroi_rj,Niterói,RJ,CGC,Desembarcando,Rio de Janeiro -  Niterói,27.492
+2023,niteroi_rj,Niterói,RJ,CGNC,Embarcando,Rio de Janeiro -  Niterói,8.482
+2023,niteroi_rj,Niterói,RJ,CGNC,Desembarcando,Rio de Janeiro -  Niterói,11.206
+2023,niteroi_rj,Niterói,RJ,GL,Embarcando,Rio de Janeiro -  Niterói,441.113
+2023,oriximina_pa,Oriximiná,PA,OGSM,Embarcando,Óbidos,12606492.001
+2023,osorio_rs,Osório,RS,GL,Embarcando,Porto Alegre,652417.647
+2023,osorio_rs,Osório,RS,GL,Desembarcando,Porto Alegre,10027751.064
+2023,paranagua_pr,Paranaguá,PR,CGC,Embarcando,Paranaguá - Antonina,6413984.018
+2023,paranagua_pr,Paranaguá,PR,CGC,Desembarcando,Paranaguá - Antonina,3965688.597
+2023,paranagua_pr,Paranaguá,PR,CGNC,Embarcando,Paranaguá - Antonina,375306.593
+2023,paranagua_pr,Paranaguá,PR,CGNC,Desembarcando,Paranaguá - Antonina,446828.035
+2023,paranagua_pr,Paranaguá,PR,GL,Embarcando,Paranaguá - Antonina,1074171.592
+2023,paranagua_pr,Paranaguá,PR,GL,Desembarcando,Paranaguá - Antonina,4630444.789
+2023,paranagua_pr,Paranaguá,PR,GSA,Embarcando,Paranaguá - Antonina,31018597.862
+2023,paranagua_pr,Paranaguá,PR,GSA,Desembarcando,Paranaguá - Antonina,145837.87
+2023,paranagua_pr,Paranaguá,PR,GSM,Embarcando,Paranaguá - Antonina,35.69
+2023,paranagua_pr,Paranaguá,PR,GSM,Desembarcando,Paranaguá - Antonina,35.69
+2023,paranagua_pr,Paranaguá,PR,OGSM,Embarcando,Paranaguá - Antonina,35315.579
+2023,paranagua_pr,Paranaguá,PR,OGSM,Desembarcando,Paranaguá - Antonina,9407390.813
+2023,pederneiras_sp,Pederneiras,SP,CGC,Desembarcando,LDC Pederneiras (Instalação Isolada),543192.716
+2023,pederneiras_sp,Pederneiras,SP,GSA,Desembarcando,LDC Pederneiras (Instalação Isolada),433123.574
+2023,pelotas_rs,Pelotas,RS,CGC,Embarcando,Rio Grande,1229892.33
+2023,pelotas_rs,Pelotas,RS,GSA,Embarcando,Rio Grande,25602.124
+2023,porto_alegre_rs,Porto Alegre,RS,CGC,Embarcando,Porto Alegre,82834.426
+2023,porto_alegre_rs,Porto Alegre,RS,CGC,Desembarcando,Porto Alegre,136350.953
+2023,porto_alegre_rs,Porto Alegre,RS,CGNC,Embarcando,Porto Alegre,77
+2023,porto_alegre_rs,Porto Alegre,RS,GSA,Desembarcando,Porto Alegre,40216.063
+2023,porto_alegre_rs,Porto Alegre,RS,OGSM,Desembarcando,Porto Alegre,1040921.103
+2023,porto_murtinho_ms,Porto Murtinho,MS,GSA,Embarcando,Porto Murtinho,1628340.013
+2023,porto_velho_ro,Porto Velho,RO,CGC,Embarcando,Porto Velho,100340.025
+2023,porto_velho_ro,Porto Velho,RO,CGC,Desembarcando,Porto Velho,3900.4
+2023,porto_velho_ro,Porto Velho,RO,CGNC,Embarcando,Porto Velho,266738.046
+2023,porto_velho_ro,Porto Velho,RO,CGNC,Desembarcando,Porto Velho,35398.406
+2023,porto_velho_ro,Porto Velho,RO,GL,Embarcando,Porto Velho,53336.218
+2023,porto_velho_ro,Porto Velho,RO,GL,Desembarcando,Porto Velho,1297084.138
+2023,porto_velho_ro,Porto Velho,RO,GSA,Embarcando,Porto Velho,8202767.544
+2023,porto_velho_ro,Porto Velho,RO,OGSM,Embarcando,Porto Velho,12019.52
+2023,porto_velho_ro,Porto Velho,RO,OGSM,Desembarcando,Porto Velho,37233.202
+2023,recife_pe,Recife,PE,CGC,Embarcando,Suape - Recife,1361
+2023,recife_pe,Recife,PE,CGC,Desembarcando,Suape - Recife,417695.056
+2023,recife_pe,Recife,PE,CGNC,Embarcando,Suape - Recife,33551.886
+2023,recife_pe,Recife,PE,CGNC,Desembarcando,Suape - Recife,88070.176
+2023,recife_pe,Recife,PE,GL,Embarcando,Suape - Recife,18193.951
+2023,recife_pe,Recife,PE,GSA,Embarcando,Suape - Recife,537902.996
+2023,recife_pe,Recife,PE,GSA,Desembarcando,Suape - Recife,138442.44
+2023,recife_pe,Recife,PE,OGSM,Desembarcando,Suape - Recife,191800.332
+2023,rio_grande_rs,Rio Grande,RS,CGC,Embarcando,Rio Grande,7544326.471
+2023,rio_grande_rs,Rio Grande,RS,CGC,Desembarcando,Rio Grande,2962836.397
+2023,rio_grande_rs,Rio Grande,RS,CGNC,Embarcando,Rio Grande,278078.529
+2023,rio_grande_rs,Rio Grande,RS,CGNC,Desembarcando,Rio Grande,135850.598
+2023,rio_grande_rs,Rio Grande,RS,GL,Embarcando,Rio Grande,556514.028
+2023,rio_grande_rs,Rio Grande,RS,GL,Desembarcando,Rio Grande,1375487.019
+2023,rio_grande_rs,Rio Grande,RS,GSA,Embarcando,Rio Grande,17372244.418
+2023,rio_grande_rs,Rio Grande,RS,GSA,Desembarcando,Rio Grande,1171767.524
+2023,rio_grande_rs,Rio Grande,RS,OGSM,Embarcando,Rio Grande,715852.606
+2023,rio_grande_rs,Rio Grande,RS,OGSM,Desembarcando,Rio Grande,6346073.207
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Embarcando,Rio de Janeiro -  Niterói,2159533.201
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGC,Desembarcando,Rio de Janeiro -  Niterói,1542372.29
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Embarcando,Itaguaí | Rio de Janeiro -  Niterói,6550050.276
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,CGNC,Desembarcando,Rio de Janeiro -  Niterói,1114182.171
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Embarcando,Rio de Janeiro -  Niterói,6895683.955
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GL,Desembarcando,Rio de Janeiro -  Niterói,10997276.516
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Embarcando,Rio de Janeiro -  Niterói,4223.68
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSA,Desembarcando,Rio de Janeiro -  Niterói,356834.3
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSM,Embarcando,Rio de Janeiro -  Niterói,46.88
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,GSM,Desembarcando,Itaguaí | Rio de Janeiro -  Niterói,412113.56
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Embarcando,Rio de Janeiro -  Niterói,54588.97
+2023,rio_de_janeiro_rj,Rio de Janeiro,RJ,OGSM,Desembarcando,Itaguaí | Rio de Janeiro -  Niterói,4294481.828
+2023,salvador_ba,Salvador,BA,CGC,Embarcando,Aratu - Salvador,986090.395
+2023,salvador_ba,Salvador,BA,CGC,Desembarcando,Aratu - Salvador,1347904.149
+2023,salvador_ba,Salvador,BA,CGNC,Embarcando,Aratu - Salvador,164905.53
+2023,salvador_ba,Salvador,BA,CGNC,Desembarcando,Aratu - Salvador,103731.638
+2023,salvador_ba,Salvador,BA,GL,Embarcando,Aratu - Salvador,1262
+2023,salvador_ba,Salvador,BA,GL,Desembarcando,Aratu - Salvador,327500.343
+2023,salvador_ba,Salvador,BA,GSA,Embarcando,Aratu - Salvador,5460885.188
+2023,salvador_ba,Salvador,BA,GSA,Desembarcando,Aratu - Salvador,509605.592
+2023,salvador_ba,Salvador,BA,GSM,Desembarcando,Aratu - Salvador,20313.92
+2023,salvador_ba,Salvador,BA,OGSM,Embarcando,Aratu - Salvador,82313.72
+2023,salvador_ba,Salvador,BA,OGSM,Desembarcando,Aratu - Salvador,714634.763
+2023,santana_ap,Santana,AP,CGC,Embarcando,Macapá,962291.336
+2023,santana_ap,Santana,AP,CGC,Desembarcando,Macapá,2752.976
+2023,santana_ap,Santana,AP,GL,Desembarcando,Macapá,133825.954
+2023,santana_ap,Santana,AP,GSA,Embarcando,Macapá,1043977.78
+2023,santana_ap,Santana,AP,GSA,Desembarcando,Macapá,993047.903
+2023,santana_ap,Santana,AP,GSM,Embarcando,Macapá,194645.817
+2023,santana_ap,Santana,AP,OGSM,Embarcando,Macapá,426023.361
+2023,santarem_pa,Santarém,PA,CGC,Embarcando,Santarém,12080.2
+2023,santarem_pa,Santarém,PA,CGC,Desembarcando,Santarém,240430.476
+2023,santarem_pa,Santarém,PA,CGNC,Embarcando,Santarém,3210.93
+2023,santarem_pa,Santarém,PA,CGNC,Desembarcando,Santarém,240.83
+2023,santarem_pa,Santarém,PA,GL,Embarcando,Santarém,81168.865
+2023,santarem_pa,Santarém,PA,GL,Desembarcando,Santarém,258666.636
+2023,santarem_pa,Santarém,PA,GSA,Embarcando,Santarém,7641031.597
+2023,santarem_pa,Santarém,PA,GSA,Desembarcando,Santarém,5779520.762
+2023,santarem_pa,Santarém,PA,OGSM,Embarcando,Santarém,881358.204
+2023,santarem_pa,Santarém,PA,OGSM,Desembarcando,Santarém,1307474.636
+2023,santos_sp,Santos,SP,CGC,Embarcando,Santos,15387424.034
+2023,santos_sp,Santos,SP,CGC,Desembarcando,Santos,7315530.763
+2023,santos_sp,Santos,SP,CGNC,Embarcando,Santos,1784283.295
+2023,santos_sp,Santos,SP,CGNC,Desembarcando,Santos,1202733.989
+2023,santos_sp,Santos,SP,GL,Embarcando,Santos,8304747.449
+2023,santos_sp,Santos,SP,GL,Desembarcando,Santos,3670434.875
+2023,santos_sp,Santos,SP,GSA,Embarcando,Santos,59785209.251
+2023,santos_sp,Santos,SP,GSA,Desembarcando,Santos,985050.888
+2023,santos_sp,Santos,SP,GSM,Embarcando,Santos,9974.06
+2023,santos_sp,Santos,SP,GSM,Desembarcando,Santos,411.84
+2023,santos_sp,Santos,SP,OGSM,Embarcando,Santos,275422.85
+2023,santos_sp,Santos,SP,OGSM,Desembarcando,Santos,8611007.934
+2023,serra_es,Serra,ES,CGNC,Embarcando,Vitória,467219.234
+2023,serra_es,Serra,ES,CGNC,Desembarcando,Vitória,42038.446
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Embarcando,São Francisco do Sul,450768.674
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGC,Desembarcando,São Francisco do Sul,451944.996
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Embarcando,São Francisco do Sul,90204.474
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,CGNC,Desembarcando,São Francisco do Sul,3544192.281
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GL,Embarcando,São Francisco do Sul,52615.39
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GL,Desembarcando,São Francisco do Sul,10604013.268
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,GSA,Embarcando,São Francisco do Sul,9622062.651
+2023,sao_francisco_do_sul_sc,São Francisco do Sul,SC,OGSM,Desembarcando,São Francisco do Sul,2668701.98
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Embarcando,Pecém - Fortaleza,948955.966
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGC,Desembarcando,Pecém - Fortaleza,955254.096
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Embarcando,Pecém - Fortaleza,3131848.938
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,CGNC,Desembarcando,Pecém - Fortaleza,761398.993
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Embarcando,Pecém - Fortaleza,34668.679
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GL,Desembarcando,Pecém - Fortaleza,120940.467
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Embarcando,Pecém - Fortaleza,41380.96
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSA,Desembarcando,Pecém - Fortaleza,162664.33
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSM,Embarcando,Pecém - Fortaleza,25
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,GSM,Desembarcando,Pecém - Fortaleza,4790660.922
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Embarcando,Pecém - Fortaleza,527844.263
+2023,sao_goncalo_do_amarante_ce,São Gonçalo do Amarante,CE,OGSM,Desembarcando,Pecém - Fortaleza,2417376.932
+2023,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Embarcando,Rio Grande,593.77
+2023,sao_jose_do_norte_rs,São José do Norte,RS,CGC,Desembarcando,Rio Grande,1061.788
+2023,sao_jose_do_norte_rs,São José do Norte,RS,CGNC,Embarcando,Rio Grande,8494.45
+2023,sao_jose_do_norte_rs,São José do Norte,RS,CGNC,Desembarcando,Rio Grande,620.839
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,CGC,Embarcando,São João da Barra,8816.444
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,CGC,Desembarcando,São João da Barra,17058.844
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Embarcando,São João da Barra,77412.215
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,CGNC,Desembarcando,São João da Barra,56168.087
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Embarcando,São João da Barra,28904984.103
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,GL,Desembarcando,São João da Barra,28767119.353
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,GSA,Embarcando,São João da Barra,156221.63
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,GSM,Embarcando,São João da Barra,24062845
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Embarcando,São João da Barra,560525.712
+2023,sao_joao_da_barra_rj,São João da Barra,RJ,OGSM,Desembarcando,São João da Barra,1321848.073
+2023,sao_luis_ma,São Luís,MA,CGC,Embarcando,Itaqui,4657196.388
+2023,sao_luis_ma,São Luís,MA,CGC,Desembarcando,Itaqui,1097765.768
+2023,sao_luis_ma,São Luís,MA,CGNC,Embarcando,Itaqui,690325
+2023,sao_luis_ma,São Luís,MA,CGNC,Desembarcando,Itaqui,2290.988
+2023,sao_luis_ma,São Luís,MA,GL,Embarcando,Itaqui,1663168.043
+2023,sao_luis_ma,São Luís,MA,GL,Desembarcando,Itaqui,6872013.692
+2023,sao_luis_ma,São Luís,MA,GSA,Embarcando,Itaqui,20220279.027
+2023,sao_luis_ma,São Luís,MA,GSA,Desembarcando,Itaqui,111926.11
+2023,sao_luis_ma,São Luís,MA,GSM,Embarcando,Itaqui,166334877.546
+2023,sao_luis_ma,São Luís,MA,OGSM,Embarcando,Itaqui,1004542.77
+2023,sao_luis_ma,São Luís,MA,OGSM,Desembarcando,Itaqui,13385920.947
+2023,sao_mateus_es,São Mateus,ES,GL,Embarcando,Barra do Riacho,438246.495
+2023,sao_sebastiao_sp,São Sebastião,SP,CGC,Embarcando,São Sebastião,50851.6
+2023,sao_sebastiao_sp,São Sebastião,SP,CGC,Desembarcando,São Sebastião,669051.15
+2023,sao_sebastiao_sp,São Sebastião,SP,CGNC,Embarcando,São Sebastião,35369.42
+2023,sao_sebastiao_sp,São Sebastião,SP,GL,Embarcando,São Sebastião,7311022.951
+2023,sao_sebastiao_sp,São Sebastião,SP,GL,Desembarcando,São Sebastião,49794461.369
+2023,sao_sebastiao_sp,São Sebastião,SP,GSA,Embarcando,São Sebastião,173500
+2023,sao_sebastiao_sp,São Sebastião,SP,OGSM,Embarcando,São Sebastião,65104.42
+2023,sao_simao_go,São Simão,GO,CGC,Embarcando,São Simão,543796.39
+2023,sao_simao_go,São Simão,GO,GSA,Embarcando,São Simão,563188.026
+2023,tailandia_pa,Tailândia,PA,CGC,Embarcando,Tomé Açu,52638.48
+2023,triunfo_rs,Triunfo,RS,CGC,Embarcando,Porto Alegre,359412.854
+2023,triunfo_rs,Triunfo,RS,CGC,Desembarcando,Porto Alegre,56091.201
+2023,triunfo_rs,Triunfo,RS,CGNC,Embarcando,Porto Alegre,21153.73
+2023,triunfo_rs,Triunfo,RS,GL,Embarcando,Porto Alegre,28874.309
+2023,triunfo_rs,Triunfo,RS,GL,Desembarcando,Porto Alegre,23125.105
+2023,triunfo_rs,Triunfo,RS,GSA,Embarcando,Porto Alegre,48.26
+2023,triunfo_rs,Triunfo,RS,OGSM,Desembarcando,Porto Alegre,113800
+2023,vila_velha_es,Vila Velha,ES,CGC,Embarcando,Vitória,355179.467
+2023,vila_velha_es,Vila Velha,ES,CGC,Desembarcando,Vitória,708283.556
+2023,vila_velha_es,Vila Velha,ES,CGNC,Embarcando,Vitória,1161529.355
+2023,vila_velha_es,Vila Velha,ES,CGNC,Desembarcando,Vitória,333368.484
+2023,vila_velha_es,Vila Velha,ES,GL,Embarcando,Vitória,14337.84
+2023,vila_velha_es,Vila Velha,ES,GL,Desembarcando,Vitória,655810.919
+2023,vila_velha_es,Vila Velha,ES,GSA,Embarcando,Vitória,19.14
+2023,vila_velha_es,Vila Velha,ES,GSA,Desembarcando,Vitória,91044.232
+2023,vila_velha_es,Vila Velha,ES,OGSM,Embarcando,Vitória,721006.45
+2023,vila_velha_es,Vila Velha,ES,OGSM,Desembarcando,Vitória,1221354.56
+2023,vitoria_es,Vitória,ES,CGC,Embarcando,Vitória,105496.445
+2023,vitoria_es,Vitória,ES,CGC,Desembarcando,Vitória,474187.779
+2023,vitoria_es,Vitória,ES,CGNC,Embarcando,Vitória,6500878.649
+2023,vitoria_es,Vitória,ES,CGNC,Desembarcando,Vitória,638522.647
+2023,vitoria_es,Vitória,ES,GL,Embarcando,Vitória,178125.13
+2023,vitoria_es,Vitória,ES,GL,Desembarcando,Vitória,584117.318
+2023,vitoria_es,Vitória,ES,GSA,Embarcando,Vitória,4917269.322
+2023,vitoria_es,Vitória,ES,GSM,Embarcando,Vitória,69084606
+2023,vitoria_es,Vitória,ES,GSM,Desembarcando,Vitória,670704
+2023,vitoria_es,Vitória,ES,OGSM,Embarcando,Vitória,420151.57
+2023,vitoria_es,Vitória,ES,OGSM,Desembarcando,Vitória,10543923.303
+2023,vitoria_do_xingu_pa,Vitória do Xingu,PA,GL,Desembarcando,Vitória do Xingu,23903.3
