@@ -1,0 +1,2 @@
+.ferro-hover{position:fixed;z-index:99999;pointer-events:none;background:#fff;color:#252c49;padding:12px 15px;border:1px solid #dfe5ed;border-radius:9px;box-shadow:0 8px 24px #192c4928;max-width:340px;max-height:calc(100vh - 20px);overflow:hidden;font:12px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+.ferro-hover b{font-size:13px;color:#233b51}

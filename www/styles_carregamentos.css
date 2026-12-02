@@ -1,0 +1,26 @@
+.carregamento-hover {
+  position: fixed; z-index: 9999; pointer-events: none; max-width: 400px;
+  padding: 12px 15px; border: 1px solid #d3dde6; border-radius: 10px;
+  background: #fff; color: #25354a; box-shadow: 0 8px 28px #172b4529;
+  font-size: 13px; line-height: 1.5;
+}
+#carregamento_mapas .port-map-card > h4 { margin: 5px 8px 0; }
+#carregamento_mapas .port-map-card > .sub { margin: 5px 8px 8px; font-size: 12px; }
+#carregamento_mapas .shiny-download-link { margin: 10px 8px; }
+#carregamento_mapas .port-map-grid.one { grid-template-columns: 1fr; }
+#carregamento_mapas .carregamento-imagem {
+  min-height: 340px; display: flex; align-items: flex-start; justify-content: center;
+}
+#carregamento_mapas .carregamento-png {
+  max-width: 100%; max-height: 510px; width: auto; height: auto; object-fit: contain;
+}
+#carregamento_mapas .carregamento-erro {
+  padding: 18px; margin: 12px 8px; border: 1px solid #e8b8b8; border-radius: 8px;
+  background: #fff5f5; color: #7d2f2f; overflow-wrap: anywhere;
+}
+#carregamento_mapas .carregamento-aviso {
+  margin: 16px 8px; padding: 18px; border-radius: 8px; color: #53647a;
+  background: #f2f5fb; border: 1px solid #dbe3ef;
+}
+#carregamento_mapas .carregamento-salvo { width: 100%; text-align: center; }
+#carregamento_mapas .carregamento-salvo .btn { margin: 10px 8px; }

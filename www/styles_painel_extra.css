@@ -1,0 +1,192 @@
+.map-scenario-selector {
+  background:#f7f8ff; border:1px solid #e5e8f5; border-radius:14px;
+  padding:11px 14px 2px; margin:8px 0 14px;
+}
+.map-scenario-selector .form-group { margin-bottom:9px; }
+.map-scenario-selector label {
+  font-size:11px; font-weight:800; color:#505a7c; letter-spacing:.02em;
+}
+.map-scenario-selector .selectize-input,
+.map-scenario-selector select.form-control { border-radius:9px; border-color:#dfe3f2; }
+
+/* Evita o efeito serrilhado/craquelado em linhas grossas do Plotly. */
+.js-plotly-plot .scatterlayer path.js-line {
+  stroke-linejoin: round !important;
+  stroke-linecap: round !important;
+}
+.inicio-shell { display:flex; flex-direction:column; gap:18px; }
+.inicio-intro {
+  display:grid; grid-template-columns:minmax(0,1.6fr) minmax(300px,.8fr);
+  gap:18px; align-items:stretch;
+}
+.inicio-intro-main {
+  background:linear-gradient(135deg,#ffffff 0%,#f7f7ff 55%,#f0f6ff 100%);
+  border:1px solid #e8eaf7; border-radius:20px; padding:24px 26px;
+  box-shadow:0 8px 28px rgba(44,52,100,.06);
+}
+.inicio-intro-main .eyebrow-home {
+  font-size:11px; font-weight:800; letter-spacing:.18em; color:#8279df;
+  margin-bottom:8px; text-transform:uppercase;
+}
+.inicio-intro-main h2 {
+  margin:0 0 8px; font-size:28px; font-weight:800; color:#202844;
+}
+.inicio-intro-main p {
+  margin:0; color:#76809d; font-size:14px; line-height:1.55;
+}
+.inicio-reference-card {
+  background:#ffffff; border:1px solid #e8eaf7; border-radius:20px;
+  padding:22px 24px; display:flex; flex-direction:column; justify-content:center;
+  box-shadow:0 8px 28px rgba(44,52,100,.05);
+}
+.inicio-reference-card .mini-label {
+  font-size:10px; text-transform:uppercase; letter-spacing:.14em; font-weight:800;
+  color:#9aa1b8; margin-bottom:8px;
+}
+.inicio-reference-card .ref-value {
+  font-size:22px; font-weight:800; color:#5751a8; margin-bottom:4px;
+}
+.inicio-reference-card .ref-detail { color:#8b92aa; font-size:12px; }
+.inicio-controls {
+  background:#fff; border:1px solid #e8eaf7; border-radius:18px;
+  padding:13px 20px 5px; box-shadow:0 6px 22px rgba(44,52,100,.04);
+}
+.inicio-controls-title {
+  display:flex; justify-content:space-between; align-items:flex-start;
+  gap:12px; margin-bottom:3px;
+}
+.inicio-controls-title h3 { margin:0; font-size:15px; color:#202844; }
+.inicio-controls-title p { margin:2px 0 0; font-size:11px; color:#9299ad; }
+.inicio-controls .form-group { margin-bottom:8px; }
+.inicio-update-wrap {
+  height:100%; min-height:58px; display:flex; align-items:flex-end;
+  padding-bottom:8px;
+}
+.inicio-update-wrap .btn {
+  min-width:108px; height:35px; border-radius:9px;
+}
+.inicio-kpi-grid {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px;
+  margin:0;
+}
+.inicio-kpi {
+  background:#fff; border:1px solid #e8eaf7; border-radius:16px;
+  padding:17px 18px; min-height:112px; position:relative; overflow:hidden;
+}
+.inicio-kpi:before {
+  content:''; position:absolute; left:0; top:0; bottom:0; width:4px;
+  background:#7a73dc;
+}
+.inicio-kpi.green:before { background:#16b39c; }
+.inicio-kpi.violet:before { background:#a177d3; }
+.inicio-kpi.blue:before { background:#5e8bd8; }
+.inicio-kpi .kpi-label {
+  font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+  font-weight:800; color:#969db2; margin-bottom:7px;
+}
+.inicio-kpi .kpi-value { font-size:22px; line-height:1.1; font-weight:800; color:#363d66; }
+.inicio-kpi .kpi-detail { font-size:11px; color:#8f96ab; margin-top:7px; line-height:1.35; }
+.inicio-section-title { margin:4px 0 -4px; }
+.inicio-section-title h3 { margin:0; color:#252d4b; font-size:18px; }
+.inicio-section-title p { margin:4px 0 0; color:#9097ab; font-size:12px; }
+.scenario-grid-home {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px;
+}
+.scenario-home-card {
+  background:#fff; border:1px solid #e7e9f5; border-radius:18px;
+  padding:17px 18px 15px; border-top:4px solid #7b75dc;
+  box-shadow:0 6px 20px rgba(44,52,100,.04);
+}
+.scenario-home-head {
+  display:flex; justify-content:space-between; align-items:flex-start;
+  gap:12px; padding-bottom:12px; border-bottom:1px solid #f0f1f7;
+}
+.scenario-home-head h4 { margin:0; font-size:17px; color:#252d4b; }
+.scenario-home-tag {
+  font-size:10px; font-weight:700; padding:4px 8px; border-radius:99px;
+  background:#f4f2ff; color:#7168d3; white-space:nowrap;
+}
+.scenario-home-desc { color:#737d9b; font-size:12px; line-height:1.45; margin:10px 0 11px; }
+.scenario-home-chips { display:flex; flex-wrap:wrap; gap:7px; }
+.scenario-home-chip {
+  background:#f7f8fc; color:#5d6684; border:1px solid #eceef6;
+  border-radius:99px; padding:5px 9px; font-size:10px; line-height:1.2;
+}
+.scenario-home-chip strong { color:#3e4767; }
+.inicio-bottom-grid {
+  display:grid; grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr); gap:14px;
+}
+.inicio-bottom-grid .panel-card {
+  padding:16px 18px;
+}
+.inicio-bottom-grid .panel-card h3 {
+  margin-bottom:2px;
+}
+.inicio-bottom-grid .panel-card .sub {
+  margin-bottom:10px;
+}
+.inicio-bottom-grid table.dataTable {
+  font-size:11px;
+}
+@media (max-width:1100px) {
+  .inicio-intro,.inicio-bottom-grid { grid-template-columns:1fr; }
+  .inicio-kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:720px) {
+  .inicio-kpi-grid,.scenario-grid-home { grid-template-columns:1fr; }
+}
+
+/* Limpeza visual: ocultar caixas técnicas de disponibilidade/status.
+   Erros reais dos gráficos/tabelas continuam aparecendo nos próprios outputs. */
+#tku_disponibilidade,
+#porto_disponibilidade,
+#porto_recursos_status,
+#porto_produto_status,
+#matriz_status,
+#carregamento_status,
+#emissoes_status,
+#emissoes_disponibilidade,
+#distancia_status,
+#custos_disponibilidade,
+#rede_ferro_status,
+#ferro_disponibilidade {
+  display: none !important;
+}
+
+/* Barra global de carregamento com percentual.
+   O percentual representa outputs Shiny concluídos no ciclo atual. */
+#pnl-global-loading {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  z-index: 99999;
+  display: none;
+  background: rgba(108, 99, 255, .12);
+  pointer-events: none;
+}
+#pnl-global-loading .pnl-loading-line {
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
+  width: 0%;
+  background: linear-gradient(90deg, #6f67d9, #16b39c);
+  transition: width .18s ease;
+}
+#pnl-global-loading .pnl-loading-label {
+  position: fixed;
+  top: 9px;
+  right: 18px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.97);
+  border: 1px solid #e4e6f2;
+  box-shadow: 0 4px 16px rgba(40,47,83,.08);
+  color: #6b7190;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  white-space: nowrap;
+}
+#pnl-global-loading .pnl-loading-percent {
+  color: #5149b8;
+  font-variant-numeric: tabular-nums;
+}
