@@ -1,0 +1,3 @@
+cenario_id;arquivo_rds;nome_matriz
+base_13a;02_cenarios/base_13a/01_brutos/01_matrizes/matriz.rds;Demanda Base-13A
+meta_v01;02_cenarios/meta_v01/01_brutos/01_matrizes/matriz.rds;Demanda Meta v01

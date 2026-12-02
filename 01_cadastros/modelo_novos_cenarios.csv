@@ -1,0 +1,4 @@
+﻿cenario_id;nome;ordem;ativo;referencia_padrao;cor;ano_matriz;data_rodada;descricao;empreendimentos;ajustes_rede;matriz;custos;observacoes
+meta_v02;Meta v02;2;SIM;NÃO;#EE9E70;;;Descrição a completar.;;;;;
+meta_v03;Meta v03;3;SIM;NÃO;#6BAADC;;;Descrição a completar.;;;;;
+meta_v06;Meta v06;6;SIM;NÃO;#BD7FC4;;;Descrição a completar.;;;;;

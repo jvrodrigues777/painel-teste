@@ -1,0 +1,6 @@
+﻿cenario_id;nome;ordem;ativo;referencia_padrao;cor;ano_matriz;data_rodada;descricao;empreendimentos;ajustes_rede;matriz;custos;observacoes
+base_13a;Base-13A;0;SIM;SIM;#929BD3;2023;;Cenário base utilizado como referência das comparações.;;;;;Resultados migrados da prévia existente (colunas Base 13A). Ano da matriz e data da rodada a confirmar.
+meta_v01;Meta v01;1;SIM;NÃO;#13B3A3;2023;;Empreendimentos hidroviários e ferroviários aplicados, além de alguns rodoviários, considerando o ajuste da rede.;Hidroviários e ferroviários, além de parte dos rodoviários.;"Ajuste da rede considerado nesta versão; detalhamento a completar.";Descrição e ano da matriz a completar.;Hipóteses de custos a completar.;"Nome atualizado conforme solicitado. Valores migrados da coluna V1 da prévia existente; o script fornecido exibia essa coluna como Meta - V0. Confirmar a identificação da rodada antes da apresentação."
+meta_v02;Meta v02;2;SIM;NÃO;#7A73DC;2050;;Modificações em andamento. Impedância com fator 0,85. ;;;;;
+meta_v03;Meta v03;3;SIM;NÃO;#D18A32;2050;;Modificações em andamento. Impedância com fator 0,75 ;;;;;
+meta_teste1;meta_teste1;4;SIM;NÃO;#2F5D7C;2050;;Teste_teste;;;;;

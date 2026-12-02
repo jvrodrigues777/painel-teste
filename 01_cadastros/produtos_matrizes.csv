@@ -1,0 +1,47 @@
+produto_original;produto;grupo_carga
+Algodão;Outros CGC;CGC
+Arroz;Arroz;GSA
+Açúcar;Açúcar;GSA
+Adubos e fertilizantes;Adubos e Fertilizantes;OGSM
+Alimentos industrializados;Alimentos Industrializados;CGC
+Alumínio;Outros CGC;CGC
+Animais vivos;Animais Vivos;CGNC
+Bebidas;Bebidas;CGC
+Café, chá, mate e especiarias;Café, Chá, Mate;CGC
+Cargas especiais;Cargas Especiais;CGNC
+Carnes;Carnes;CGC
+Carvão mineral;Madeira e Carvão;CGC
+Celulose e pastas de madeira;Papel e Celulose;CGC
+Cimento;Cimento;CGC
+Eletrônicos;Eletrônicos;CGC
+Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro;Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro;CGC
+Farelo de soja;Farelo de Soja;GSA
+Frutas e verduras;Frutas e Verduras;CGC
+Inseticidas, fungicidas e herbicidas;Inseticidas, Fungicidas e Herbicidas;CGC
+Laticínios;Laticínios;CGC
+Máquinas, aparelhos e materiais elétricos;Máquinas, Aparelhos e Materiais Elétricos;CGC
+Madeira e carvão;Madeira e Carvão;CGC
+Medicamentos;Medicamentos;CGC
+Minério de ferro;Minério de Ferro;GSM
+Obras de ferro fundido;Obras de Ferro Fundido;CGC
+Outras CGC;Outros CGC;CGC
+Outras CGNC;Outros CGNC;CGNC
+Outros GSM;Outros Granéis Sólidos Minerais;OGSM
+Papel e obras de pasta de celulose;Papel e Celulose;CGC
+Petroquímicos sólidos;Petroquímicos Sólidos;OGSM
+Plásticos e suas obras;Plásticos e Suas Obras;CGC
+Pneus, componentes e acessórios de automóveis;Pneus, Componentes e Acessórios de Automóveis;CGC
+Produtos de higiene e limpeza;Produtos de Higiene e Limpeza;CGC
+Produtos químicos;Produtos Químicos;CGC
+Produtos siderúrgicos;Produtos Siderúrgicos;CGNC
+Ração animal;Ração Animal;CGC
+Sal;Sal;OGSM
+Veículos automotivos;Veículos Automotivos;CGNC
+Vestuário;Vestuário;CGC
+Biocombustíveis;Biocombustíveis;GL
+Combustíveis derivados do petróleo;Combustíveis Derivados do Petróleo;GL
+GLP;GLP;GL
+Milho;Milho;GSA
+Óleo bruto;Óleo Bruto;GL
+Soja;Soja;GSA
+Trigo;Trigo;GSA

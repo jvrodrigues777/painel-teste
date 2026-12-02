@@ -1,0 +1,428 @@
+﻿medida;codigo_pnl;empreendimento;eixos_relacionados;modal
+2;2001;Ampliação da EFVM;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste;Ferroviário
+3;1001;Implantação do eixo Anchieta/Imigrantes (terceira pista);R012 São Paulo;Rodoviário
+4;1004;Implantação Contorno Rodoviário BR-101/408/PE em Recife/PE;R006 BR101_BR116_Nordeste;Rodoviário
+6;1006;Pavimentação BR-319/AM/RO (Porto Velho/RO -Manaus/AM);A004 Cabotagem / I004 Integração da Região Norte;Rodoviário
+7;1012;Requalificação BR-367/MG/BA (Jequitinhonha/MG - Itagimirim/BA);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+8;1013;Requalificação BR-349/AL (Coruripe/AL - Maceió/AL);A004 Cabotagem;Rodoviário
+9;1016;Requalificação BR-010/PA (Mãe do Rio/PA - Santa Maria do Pará/PA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+10;1017;Requalificação BR-010/MA/PA (Açailândia/MA -Mãe do Rio/PA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+11;1018;Requalificação BR-010/MA (Estreito/MA - Açailândia/MA);R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Rodoviário
+12;1019;Requalificação BR-020/CE/PI (Fortaleza/CE -BR-230/PI);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+13;1020;Requalificação BR-020 (Brasília/DF - Luís Eduardo Magalhães/BA);R009 BR_242_BA;Rodoviário
+14;1021;Requalificação BR-040/MG/RJ (Belo Horizonte/MG -Rio de Janeiro/RJ);R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+15;1022;Requalificação BR-040/GO/DF (Cristalina/GO - Brasília/DF);R002 Rodoviario_GO_DF_MG_RJ / R011 BR040_BR262_DF_MG_ES;Rodoviário
+16;1023;Requalificação BR-040/MG (Paracatu/MG -Belo Horizonte/MG);R002 Rodoviario_GO_DF_MG_RJ / R011 BR040_BR262_DF_MG_ES;Rodoviário
+17;1024;Requalificação BR-040/MG/GO (Paracatu/MG -Cristalina/GO);R002 Rodoviario_GO_DF_MG_RJ / R011 BR040_BR262_DF_MG_ES;Rodoviário
+18;1025;Requalificação BR-050/GO/MG (Cristalina/GO - Div. SP/MG);R012 São Paulo;Rodoviário
+19;1026;Requalificação SP-330 (Divisa SP/MG - São Paulo/SP) (Rod. Anhanguera);R012 São Paulo;Rodoviário
+20;1028;Requalificação BR-153/GO/TO (Anápolis/GO - Aliança do Tocantins/TO);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+21;1030;Requalificação BR-101/AL (Div. AL/SE - Pilar/AL);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+22;1031;Requalificação BR-101/AL/PE (Pilar/AL -Recife/PE);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+23;1034;Requalificação BR-101/BA/ES (BR-324/BA -Vitória/ES);A004 Cabotagem / R004 Rodoviario_MG_SP_RJ_ES_BA / R011 BR040_BR262_DF_MG_ES;Rodoviário
+24;1035;Requalificação BR-101/BA/SE (BR-324/BA -Aracaju/SE);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+25;1036;Requalificação BR-101/ES/RJ (BR-262/ES - Campos dos Goytacazes/RJ);A004 Cabotagem / R004 Rodoviario_MG_SP_RJ_ES_BA / R011 BR040_BR262_DF_MG_ES;Rodoviário
+26;1037;Requalificação BR-101/PB/RN (João Pessoa/PB - Natal/RN);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+27;1038;Requalificação BR-101/PE/PB (Recife/PE - João Pessoa/PB);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+28;1039;Requalificação BR-101/RJ (Campos dos Goytacazes/RJ - Rio de Janeiro/RJ);A004 Cabotagem / R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+29;1040;Requalificação BR-101/RS/SC (Osorio/RS -Imbituba/SC);A004 Cabotagem / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Rodoviário
+30;1041;Requalificação BR-101/SC (Div. PR/SC - Imbituba/SC);A004 Cabotagem / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Rodoviário
+31;1042;Requalificação BR-101/SE (Aracaju/SE -Div. SE/AL);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+32;1043;Requalificação BR-116/BA (Div. MG/BA - Feira de Santana/BA);R004 Rodoviario_MG_SP_RJ_ES_BA / R009 BR_242_BA;Rodoviário
+33;1044;Requalificação BR-116/MG (Gov. Valadares/MG - Div. MG/BA);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+34;1045;Requalificação BR-116/MG/RJ (Gov. Valadares/MG - Rio de Janeiro/RJ);R002 Rodoviario_GO_DF_MG_RJ / R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+35;1046;Requalificação BR-116/CE (Icó/CE - Fortaleza/CE);R006 BR101_BR116_Nordeste;Rodoviário
+36;1050;Requalificação BR-116/PR/SC/RS (Curitiba/PR - Porto Alegre/RS);R001 Rodoviario_SP_Sul;Rodoviário
+37;1051;Requalificação BR-116/PR/SP (Curitiba/PR - São Paulo/SP);R001 Rodoviario_SP_Sul;Rodoviário
+38;1052;Requalificação BR-116/RJ/SP (Rio de Janeiro/RJ - São Paulo/SP);A004 Cabotagem / I007 Aeroviario_Macrometropole_SP / R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+39;1053;Requalificação BR-116/RS (Porto Alegre/RS - Pelotas/RS);R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Rodoviário
+40;1055;Requalificação BR-020/BR-135/BA/PI (Barreiras/BA - Corrente/PI);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+41;1056;Requalificação BR-135/MA (BR-230/MA - Miranda do Norte/MA);R010 Rodoviario_MA_PI;Rodoviário
+42;1057;Requalificação BR-135/MA (Miranda do Norte/MA - São Luís/MA);A004 Cabotagem / R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Rodoviário
+43;1058;Requalificação MG-135 (BR-040/MG - Montes Claros/MG);R002 Rodoviario_GO_DF_MG_RJ / R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+44;1059;Requalificação BR-153/BR-226/TO/PA (Aliança do Tocantins/TO - Marabá/PA - Estreito/MA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+45;1061;Requalificação BR-153/GO/MG (Goiânia/GO - São José do Rio Preto/SP);R003 Rodoviario_NorteSul_GO_TO_PA_MA / R012 São Paulo;Rodoviário
+46;1062;Requalificação RS-153 (Passo Fundo/RS -Tio Hugo/RS - Soledade/RS - BR-287/RS);R008 Rodoviario_RS_Portos;Rodoviário
+47;1063;Requalificação BR-156 (Laranjal do Jari/AP - Oiapoque/AP);I004 Integração da Região Norte;Rodoviário
+48;1064;Requalificação BR-158/MT (Água Boa/MT -MT-322/Bom Jesus do Araguaia/MT);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+49;1065;Requalificação BR-158/RS (Cruz Alta/RS - Santa Maria/RS);R008 Rodoviario_RS_Portos;Rodoviário
+50;1066;Requalificação BR-163/BR-230/MT/PA (Sinop/MT -Itaituba/PA);I003 Saída Rodoviária Miritituba;Rodoviário
+51;1067;Requalificação BR-174/AM/RR (Manaus/AM -Boa Vista/RR);I004 Integração da Região Norte;Rodoviário
+52;1069;Requalificação BR-222/MA (Açailândia/MA - Miranda do Norte/MA);R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Rodoviário
+53;1070;Requalificação BR-226/MA (Estreito/MA - Div. MA/PI);R010 Rodoviario_MA_PI;Rodoviário
+54;1071;Requalificação BR-232/BR-316/PE/PI (Salgueiro/PE - Vila Nova do Piauí/PI);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+55;1072;Requalificação BR-010/BR-230/MA (Estreito/MA -Balsas/MA);R010 Rodoviario_MA_PI;Rodoviário
+56;1073;Requalificação BR-230/BR-135/MA (Balsas/MA - Div. MA/PI);R005 Rodoviario_CE_PB_PE_PI_MA / R010 Rodoviario_MA_PI;Rodoviário
+57;1074;Requalificação BR-230/163/PA (BR-163/PA - Santarém/PA);A004 Cabotagem;Rodoviário
+58;1077;Requalificação BR-230/PB (João Pessoa/PB -Patos/PB);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+59;1078;Requalificação BR-230/PB/CE (Patos/PB - BR-116/CE);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+60;1079;Requalificação  BR-232/PE (Salgueiro/PE - Recife/PE);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+61;1080;Requalificação BR-242/BA (Luís Eduardo Magalhães/BA - BR-116/BA);R009 BR_242_BA;Rodoviário
+62;1081;Requalificação BR-251/MG (Montes Claros/MG - BR-116/MG);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+63;1083;Requalificação BR-262/MG (Betim/MG - Uberaba/MG);R002 Rodoviario_GO_DF_MG_RJ / R011 BR040_BR262_DF_MG_ES;Rodoviário
+64;1084;Requalificação BR-262/MG (BR-381/MG - Div. MG/ES);R011 BR040_BR262_DF_MG_ES;Rodoviário
+65;1085;Requalificação BR-262/MG/ES (Div. MG/ES - BR-101/ES);R011 BR040_BR262_DF_MG_ES;Rodoviário
+66;1086;Requalificação BR-267/MS (Rio Brilhante/MS - Porto Murtinho/MS);R012 São Paulo;Rodoviário
+67;1087;Requalificação BR-267/MS (Nova Alvorada do Sul/MS -Div. MS/SP);R012 São Paulo;Rodoviário
+68;1088;Requalificação BR-277/PR (Cascavel/PR - Curitiba/PR);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+69;1089;Requalificação BR-277/PR (Curitiba/PR - Paranaguá/PR);A004 Cabotagem / R001 Rodoviario_SP_Sul / R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+70;1090;Requalificação BR-285/RS/SC (Passo Fundo/RS -Timbó do Sul/SC);R008 Rodoviario_RS_Portos;Rodoviário
+71;1091;Requalificação BR-304/RN (Natal/RN -Mossoró/RN);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+72;1095;Requalificação BR-324/BA (Salvador/BA - Feira de Santana/BA);A004 Cabotagem / R004 Rodoviario_MG_SP_RJ_ES_BA / R006 BR101_BR116_Nordeste / R009 BR_242_BA;Rodoviário
+73;1096;Requalificação BR-343/BR-226/PI (Piripiri/PI - Teresina/PI);R010 Rodoviario_MA_PI;Rodoviário
+74;1097;Requalificação BR-364/AC/RO (Cruzeiro do Sul/AC - Porto Velho/RO);I004 Integração da Região Norte;Rodoviário
+75;1098;Requalificação BR-364/GO (Jataí/GO - São Simão/GO);R012 São Paulo;Rodoviário
+76;1099;Requalificação BR-364/GO/MG (São Simão/GO -Planura/MG);R012 São Paulo;Rodoviário
+77;1100;Requalificação BR-364/GO/MT (Jataí/GO - Alto Araguaia/MT);R012 São Paulo;Rodoviário
+78;1101;Requalificação BR-364/MT (Cuiabá/MT - Rondonópolis/MT);I004 Integração da Região Norte;Rodoviário
+79;1102;Requalificação BR-364/MT/RO (Cuiabá/MT - Vilhena/RO);I004 Integração da Região Norte;Rodoviário
+80;1103;Requalificação BR-364/RO (Vilhena/RO - Porto Velho/RO);I004 Integração da Região Norte;Rodoviário
+81;1104;Requalificação BR-365/MG (Montes Claros/MG - BR-364/MG);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+82;1105;Requalificação BR-369/BR-376/PR (Londrina/Maringá/PR - Curitiba/PR);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+83;1106;Requalificação BR-381/MG (Belo Horizonte/MG - Gov. Valadares/MG);R004 Rodoviario_MG_SP_RJ_ES_BA / R011 BR040_BR262_DF_MG_ES;Rodoviário
+84;1107;Requalificação BR-381/MG/SP (Belo Horizonte/MG - São Paulo/SP);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+85;1108;Requalificação BR-392/BR-471 (Santana da Boa Vista/RS - Rio Grande/RS);A004 Cabotagem / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Rodoviário
+86;1109;Requalificação BR-392/RS (Santa Maria/RS - Santana da Boa Vista/RS);R008 Rodoviario_RS_Portos;Rodoviário
+87;1110;Requalificação BR-401/RR (Boa Vista/RR - Fronteira Guiana/Bonfim-Lethem);I004 Integração da Região Norte;Rodoviário
+88;1111;Requalificação BR-406/RN (Natal/RN - Macau/RN);A004 Cabotagem;Rodoviário
+89;1116;Requalificação BR-452/GO (Rio Verde/GO - Itumbiara/GO);R012 São Paulo;Rodoviário
+90;1117;Requalificação BR-470/SC (Navegantes/SC - Campos Novos/SC);A004 Cabotagem / R007 BR282_BR470_SC;Rodoviário
+91;1120;Requalificação ES-297 (RJ-230 - BR-101/ES);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+92;1121;Requalificação ES-445/ES-010 (BR-101/ES - Barra do Riacho/Aracruz/ES);A004 Cabotagem / R011 BR040_BR262_DF_MG_ES;Rodoviário
+93;1122;Requalificação PA-150 (BR-222/PA - PA-252);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+94;1123;Requalificação PI-140 (Canto do Buriti/PI -Floriano/PI);R010 Rodoviario_MA_PI;Rodoviário
+95;1127;Requalificação BR-304/RN/CE (Mossoró/RN - Aracati/CE);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+96;1128;Requalificação CE-040 (Aracati/CE - Fortaleza/CE);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+97;1135;Requalificação BR-376/PR (Curitiba/PR - Div. PR/SC);R001 Rodoviario_SP_Sul;Rodoviário
+98;1136;Requalificação BR-290/RS (Osório/RS - Porto Alegre/RS);R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Rodoviário
+99;1137;Requalificação BR-393/RJ/MG (Volta Redonda/RJ - Além Paraíba/MG);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+100;1139;Requalificação BR-163/PR (Cascavel/PR - PR-182);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+101;1144;Requalificação  PA-483/PA-900/PA-150 (Barcarena/PA - Ananindeua/PA);A004 Cabotagem / R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+102;1145;Requalificação  BR-230/PI/CE (BR-343/PI - Div. PI/CE);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+103;1146;Requalificação  BR-282/BR-480/SC (Campos Novos/SC - Chapecó/SC - Paraíso/SC);R007 BR282_BR470_SC;Rodoviário
+104;1147;Requalificação  PA-252/PA-151/PA-483 (Mãe do Rio/PA - Abaetetuba/PA - PA-483/PA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+105;1148;Implantação BR-020/BA (Div. BA/PI - Santa Rita de Cássia/BA);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+106;1149;Requalificação  BA-451 (Santa Rita de Cássia/BA - BR-135/BA);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+107;1150;Requalificação BR-174/RR (Boa Vista/RR - Paracaima/RR);I004 Integração da Região Norte;Rodoviário
+108;1151;Requalificação  BR-116/BA/PE/PB/CE (Feira de Santana/BA - Icó/CE);R006 BR101_BR116_Nordeste;Rodoviário
+109;1152;Requalificação BA-026 (BR-116/BA - Sussuarana/BA);R009 BR_242_BA;Rodoviário
+110;1153;Requalificação  BR-030/BA (Sussuarana/BA - Caetité/BA);R009 BR_242_BA;Rodoviário
+111;1154;Requalificação  BR-349/BA (Bom Jesus da Lapa/BA - BR-020/BA);R009 BR_242_BA;Rodoviário
+112;1156;Requalificação BR-163/MS (Dourados/MS - BR-487/MS);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+113;1157;Requalificação  BR-316/BR-343/PI (Teresina/PI - Floriano/PI);R010 Rodoviario_MA_PI;Rodoviário
+114;1158;Requalificação BR-163/MS/PR (BR-487/MS - Cascavel/PR);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+115;1162;Requalificação BR-153/BR-386/RS (Tio Hugo/RS - Canoas/RS);R008 Rodoviario_RS_Portos;Rodoviário
+116;1163;Requalificação  BR-070/BR-174/MT (Cuiabá/MT - BR-364/MT);I004 Integração da Região Norte;Rodoviário
+117;1164;Requalificação BR-163/MS/MT (Campo Grande/MS - Rondonópolis/MT);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+118;1166;Requalificação BR-430/BA (Caetité/BA - Bom Jesus da Lapa/BA);R009 BR_242_BA;Rodoviário
+119;1169;Requalificação da SC-285 (Timbó do Sul/SC - BR-101/SC);R008 Rodoviario_RS_Portos;Rodoviário
+120;1170;Requalificação  BR-343/PI (Piripiri/PI - Luís Correia/PI);A004 Cabotagem / R010 Rodoviario_MA_PI;Rodoviário
+121;1172;Requalificação  MG-393 (Além Paraíba/MG - Pirapetinga/MG);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+122;1173;Requalificação  RJ-186/RJ-230 (Div. MG/RJ - Div. RJ/ES);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+123;1174;Requalificação  CE-292/CE-166 (Div. PI/CE - Faria Brito/CE);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+124;1175;Requalificação BR-230/CE (Faria Brito/CE - BR-116/CE);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+125;1176;Requalificação MG-356 (BR-040/MG - Mariana/MG);R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+126;1177;Implantação BR-356/MG (Mariana/MG - Porto Firme/MG);R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+127;1178;Requalificação MG-482/MG-120/MG-356 (Porto Firme/MG - Viçosa/MG - Ervália/MG);R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+128;1179;Requalificação BR-356/MG/RJ (Ervália/MG - RJ/240);R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+129;1180;Requalificação RJ-240 (BR-356/RJ - Porto do Açu/RJ);A004 Cabotagem / R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+130;1182;Requalificação BR-163/MT (Sinop/MT - BR-364/MT);I003 Saída Rodoviária Miritituba;Rodoviário
+131;1183;Requalificação BR-242/MT (Sorriso/MT - BR-158/MT);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+132;1184;Pavimentação BR-158/MT (Contorno da Terra Indígena Maraiwatsede/MT);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+133;1185;Requalificação BR-158/BR-155/MT/PA (Fim do Contorno da Terra Indígena Maraiwatsede/MT - Marabá/PA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+134;1187;Requalificação BR-285/RS (Passo Fundo/RS - São Borja/RS/Fronteira Brasil/Argentina);R008 Rodoviario_RS_Portos;Rodoviário
+135;1188;Requalificação BR-282/SC (Florianópolis/SC - Lages/SC);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+136;1189;Requalificação BR-163/MS (Campo Grande/MS - Dourados/MS);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+137;1191;Requalificação BR-020/PI (Trecho Estadual) (Div. PI/BA - Simplício Mendes/PI);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+138;1192;Implantação BR-020/PI (Simplício Mendes/PI - BR-230/PI);R005 Rodoviario_CE_PB_PE_PI_MA;Rodoviário
+139;1193;Requalificação MT-235 (Campo Novo do Parecis/MT - Sapezal/MT);I004 Integração da Região Norte;Rodoviário
+140;1194;Requalificação PA-287/PA-447 (Redenção/PA - Div. PA/TO);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+141;1195;Requalificação TO-336/TO-335 (Div. PA/TO - BR-153/TO);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+142;1200;Requalificação BR-277/PR (Cascavel/PR - Foz do Iguaçu/PR/Fronteira Brasil/Paraguai/Argentina);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+143;1201;Requalificação BR-280/SC (Jaraguá do Sul/SC - São Francisco do Sul/SC);A004 Cabotagem / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Rodoviário
+144;1202;Requalificação SC-417/SC-416 (Guaruva/SC - Itapoá/SC);A004 Cabotagem / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Rodoviário
+145;1203;Requalificação BR-280/SC (Jaraguá do Sul/SC - BR-153/SC);A004 Cabotagem / R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+146;1204;Requalificação BR-280/BR-373/SC/PR (BR-153/SC - Barracão/PR/Fronteira Brasil/Argentina);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+147;1207;Requalificação BR-290/RS (Porto Alegre/RS - Uruguaiana/RS);R008 Rodoviario_RS_Portos;Rodoviário
+148;1213;Requalificação BR-242/TO (Gurupi/TO - Peixe/TO);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+149;1214;Requalificação ES-162/ES-060 (BR-101/ES - Porto Central/Presidente Kennedy/ES);R011 BR040_BR262_DF_MG_ES;Rodoviário
+150;1217;Requalificação BR-222/MA/PI (BR-135/MA - Piripiri/PI);R010 Rodoviario_MA_PI;Rodoviário
+151;1220;Requalificação MA-014/MA-212/MA-106 (BR-222/MA - Alcântara/MA);A004 Cabotagem;Rodoviário
+152;1221;Requalificação BR-259/BR-367/MG (Curvelo/MG - Jequitinhonha/MG);R004 Rodoviario_MG_SP_RJ_ES_BA;Rodoviário
+153;1223;Requalificação RN-104 (Div. PB/RN - BR-226/RN);R006 BR101_BR116_Nordeste;Rodoviário
+154;1226;Requalificação BR-104/PB (Campina Grande/PB - Div. PB/RN);R006 BR101_BR116_Nordeste;Rodoviário
+155;1227;Requalificação BR-429/RO (BR-364/RO - São Francisco do Guaporé/RO);I004 Integração da Região Norte;Rodoviário
+156;1230;Requalificação SE-240/SE-100 (BR-101/SE - Barra dos Coqueiros/SE);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+157;1240;Requalificação BR-104/AL/PE (Messias/AL - Caruaru/PE);R006 BR101_BR116_Nordeste;Rodoviário
+158;1241;Requalificação BR-104/PE/PB (Caruaru/PE - Campina Grande/PB);R006 BR101_BR116_Nordeste;Rodoviário
+159;1242;Requalificação BR-259/MG (Gov. Valadares/MG - São Vítor/MG);R011 BR040_BR262_DF_MG_ES;Rodoviário
+160;1243;Requalificação RN-104 (BR-226/RN - BR-304/RN);R006 BR101_BR116_Nordeste;Rodoviário
+161;1244;Requalificação RN-104 (BR-304/RN - BR-406/RN);R006 BR101_BR116_Nordeste;Rodoviário
+162;1247;Requalificação BA-415 (Vitória da Conquista/BA - Barra do Choça/BA);R009 BR_242_BA;Rodoviário
+163;1248;Implantação BR-415/BA (Barra do Choça/BA - Floresta Azul/BA);R009 BR_242_BA;Rodoviário
+164;1249;Requalificação BA-415 (Floresta Azul/BA - BA-120);R009 BR_242_BA;Rodoviário
+165;1250;Requalificação BR-415/BA (BA-120 - BA-262);R009 BR_242_BA;Rodoviário
+166;1251;Requalificação BA-262/BA-001 (BR-415/BA - Porto Sul/Ilhéus/BA);R009 BR_242_BA;Rodoviário
+167;1252;Requalificação SP-310 (São José do Rio Preto/SP - SP-330);R012 São Paulo;Rodoviário
+168;1253;Requalificação SP-280 (SP-225 - São Paulo/SP);R012 São Paulo;Rodoviário
+169;1254;Requalificação SP-300/SP-209 (Araçatuba/SP - SP-280);R012 São Paulo;Rodoviário
+170;1255;Requalificação SP-270/SP-327/SP-225 (Div. MS/SP - SP-280);R012 São Paulo;Rodoviário
+171;1260;Requalificação BR-163/PR (PR-182 - Barracão/PR);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+172;1261;Requalificação BR-163/SC (Div. PR/SC - São Miguel do Oeste/SC);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+173;1281;Implantação Arco Rodoviário Metropolitano de Fortaleza - CE;A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+174;1290;Requalificação RN-221 (Areia Branca/RN - Macau/RN - São Bento do Norte/RN);A004 Cabotagem;Rodoviário
+175;1303;Implantação RJ-244 (Acesso ao Porto do Açu/RJ);A004 Cabotagem / R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+176;1304;Requalificação BR-101/RJ (Acesso ao Porto do Rio de Janeiro/RJ);A004 Cabotagem;Rodoviário
+177;1305;Implantação trecho rodoviário (Acesso complementar ao Porto do Açu/RJ);A004 Cabotagem / R002 Rodoviario_GO_DF_MG_RJ;Rodoviário
+178;1313;Requalificação do Lote Litoral Paulista (Miracatu/SP - Praia Grande/SP - Santos/SP - Bertioga/SP - Mogi das Cruzes/SP - Arujá/SP);A004 Cabotagem / R012 São Paulo;Rodoviário
+179;1314;Requalificação BR-104/AL (BR-101/AL - Maceió/AL);A004 Cabotagem / R006 BR101_BR116_Nordeste;Rodoviário
+180;1315;Requalificação BR-230/PB (BR-101/PB - Cabedelo/PB);A004 Cabotagem;Rodoviário
+181;1319;Requalificação PE-009/PE-036 (BR-101/PE - Ipojuca/PE);A004 Cabotagem;Rodoviário
+182;1320;Requalificação SP-099 (São José dos Campos/SP - Caraguatatuba/SP);A004 Cabotagem;Rodoviário
+183;1321;Requalificação BR-101/SP (Caraguatatuba/SP - São Sebastião/SP);A004 Cabotagem;Rodoviário
+184;1322;Requalificação SP-150 (São Paulo/SP - Santos/SP);A004 Cabotagem / R012 São Paulo;Rodoviário
+185;1323;Requalificação SP-055/SP-248 (Cubatão/SP - Guarujá/SP);A004 Cabotagem;Rodoviário
+186;1328;Requalificação BR-316/MA (Teresina/PI - Peritoró/MA);R010 Rodoviario_MA_PI;Rodoviário
+187;1329;Requalificação BR-135/PI/MA (Bom Jesus/PI - BR-230/MA);R010 Rodoviario_MA_PI;Rodoviário
+188;1330;Requalificação SP-300 (Três Lagoas/MS -Araçatuba/SP);R012 São Paulo;Rodoviário
+189;1331;Requalificação BR-259 (São Vítor/MG - BR-101/ES);R011 BR040_BR262_DF_MG_ES;Rodoviário
+190;1332;Requalificação BR-242 (Peixe/TO - Luis Eduardo Magalhães/BA);R003 Rodoviario_NorteSul_GO_TO_PA_MA;Rodoviário
+191;1333;Requalificação BR-282/SC (Lages/SC - BR-470);R007 BR_163_BR376_BR277_Paranagua;Rodoviário
+192;1334;Requalificação BR-153/RS (Erechim/RS - Passo Fundo/RS);R008 Rodoviario_RS_Portos;Rodoviário
+193;1335;Requalificação BR-429/RO (São Francisco do Guaporé/RO - Costa Marques/RO);I004 Integração da Região Norte;Rodoviário
+194;1336;Requalificação BR-364 (Rodrigues Alves/AC - Mâncio Lima/AC);I004 Integração da Região Norte;Rodoviário
+195;1337;Implantação BR-364 (Fronteira Peru);I004 Integração da Região Norte;Rodoviário
+196;2002;Ampliação da FCA (Belo Horizonte/MG - Salvador/BA);A004 Cabotagem / F005 Sudeste-Nordeste;Ferroviário
+197;2003;Ampliação da FCA (Goiânia/GO/Brasília/DF - Campinas/SP);F001 Centro-Sudeste;Ferroviário
+198;2004;Ampliação da FCA (Salvador/BA - Petrolina/PE);A004 Cabotagem / F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA);Ferroviário
+199;2006;Ampliação da FCA (Uberaba/Araguari/MG - Belo Horizonte/MG);F001 Centro-Sudeste;Ferroviário
+200;2007;Malha Norte;F001 Centro-Sudeste;Ferroviário
+201;2008;Ampliação da Malha Paulista;A004 Cabotagem / F001 Centro-Sudeste / I006 Hidrovia Tietê-Paraná (SP-GO);Ferroviário
+202;2009;Ampliação da Malha Sul (Corredor Interestadual);I005 Malha Sul;Ferroviário
+203;2010;Ampliação da Malha Sul (Corredor PR/SC);A004 Cabotagem / I005 Malha Sul;Ferroviário
+204;2011;Ampliação da Malha Sul (Malha Gaúcha);A004 Cabotagem / I005 Malha Sul;Ferroviário
+205;2012;Ampliação da MRS;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste;Ferroviário
+206;2013;Ampliação da Transnordestina (Fortaleza/CE - São Luís/MA);A004 Cabotagem / F008 FTL;Ferroviário
+207;2015;EFC;A004 Cabotagem / F002 Corredor Norte-Sul;Ferroviário
+208;2016;Ampliação da Ferrovia Minas-Rio;A004 Cabotagem / F001 Centro-Sudeste;Ferroviário
+211;2019;Implantação da Ferrovia Rumo MT (Rondonópolis/MT - Lucas do Rio Verde/MT);F001 Centro-Sudeste;Ferroviário
+212;2020;Implantação da EF-118 (Santa Leopoldina/ES - São João da Barra/RJ);A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste;Ferroviário
+213;2021;Implantação da EF-118 (São João da Barra/RJ - Nova Iguaçu/RJ);A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste;Ferroviário
+214;2022;Implantação da Ferrovia Açailândia/MA - Barcarena/PA;A004 Cabotagem / F002 Corredor Norte-Sul;Ferroviário
+216;2025;Implantação da Ferrogrão (Sinop/MT - Itaituba/PA);I001 Saída Ferroviária Miritituba;Ferroviário
+221;2031;Implantação da Ferrovia Malha Oeste (Corumbá/MS - Mairinque/SP);F001 Centro-Sudeste / F007 Bioceânica Saída Mato Grosso do Sul;Ferroviário
+224;2038;Implantação da Ferrovia Salgueiro/PE - Suape/PE;A004 Cabotagem / F003 Nordeste Interior;Ferroviário
+226;2041;Implantação da Ferrovia Transnordestina (Eliseu Martins/PI - Porto de Pecém/CE);A004 Cabotagem / F003 Nordeste Interior;Ferroviário
+227;2042;Implantação da FICO I (Mara Rosa/GO - Água Boa/MT);F004 Corredor Leste-Oeste;Ferroviário
+228;2043;Implantação da FICO II (Água Boa/MT - Lucas do Rio Verde/MT);F004 Corredor Leste-Oeste;Ferroviário
+229;2044;Implantação da FIOL I (Caetité/BA - Ilhéus/BA);F004 Corredor Leste-Oeste;Ferroviário
+230;2045;Implantação da FIOL II (São Desidério/Correntina/BA - Caetité/BA);F004 Corredor Leste-Oeste;Ferroviário
+231;2046;Implantação da FIOL III (Correntina/BA - Mara Rosa/GO);F004 Corredor Leste-Oeste;Ferroviário
+233;2050;Implantação da Ferrovia Três Lagoas/MS - Aparecida do Taboado/MS;F001 Centro-Sudeste;Ferroviário
+234;2051;Implantação da Ferrovia Natal/RN - Macau/RN;A004 Cabotagem / F006 Transnordestina Capitais;Ferroviário
+242;2075;Implantação do Ferroanel Norte - Trecho II (São Paulo/SP - Itaquaquecetuba/SP);F001 Centro-Sudeste;Ferroviário
+244;2087;FNS (Tramo Norte);F002 Corredor Norte-Sul;Ferroviário
+245;2088;FNS (Tramo Central);F001 Centro-Sudeste / F002 Corredor Norte-Sul;Ferroviário
+246;2089;Conexão Malha Paulista Trecho Bitola Mista;A004 Cabotagem / F007 Bioceânica Saída Mato Grosso do Sul;Ferroviário
+248;2091;Conexão MRS - Porto de Santos;A004 Cabotagem;Ferroviário
+249;2093;Implantação da Integração FCA - Transnordestina (Petrolina/PE - Salgueiro/PE);F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA);Ferroviário
+250;2094;Implantação da Ferrovia Bioceânica Malha Oeste (Saída Corumbá - Trecho Bolívia e Chile);F007 Bioceânica Saída Mato Grosso do Sul;Ferroviário
+251;2095;Implantação da Transnordestina Capitais;A004 Cabotagem / F006 Transnordestina Capitais;Ferroviário
+252;2096;Implantação da Integração FNS - Transnordestina (Guaraí/TO - Eliseu Martins/PI);F003 Nordeste Interior;Ferroviário
+253;2097;Implantação da Extensão Ferrogrão (Sinop/MT - Lucas do Rio Verde/MT);I001 Saída Ferroviária Miritituba;Ferroviário
+255;2100;Implantação do TAV Rio-SP;I007 Aeroviario_Macrometropole_SP;Ferroviário
+256;2101;Implantação do TIC São Paulo - Campinas;I007 Aeroviario_Macrometropole_SP;Ferroviário
+257;2102;Implantação do TIC São Paulo - Santos;I007 Aeroviario_Macrometropole_SP;Ferroviário
+258;2103;Implantação do TIC São Paulo - São José dos Campos;I007 Aeroviario_Macrometropole_SP;Ferroviário
+259;3001;Melhoria da Hidrovia da Lagoa dos Patos (Porto Alegre/RS - Porto de Rio Grande/RS);I005 Malha Sul;Hidroviário
+260;3002;Consolidação da Hidrovia da Lagoa Mirim (Pelotas/RS - Uruguai);I005 Malha Sul;Hidroviário
+261;3003;Consolidação da Hidrovia do Paranaíba (São Simão/GO - Itumbiara/GO);I006 Hidrovia Tietê-Paraná (SP-GO);Hidroviário
+263;3005;Consolidação da Hidrovia do Rio Branco;I004 Integração da Região Norte;Hidroviário
+264;3007;Consolidação da Hidrovia do Rio Juruá;I004 Integração da Região Norte;Hidroviário
+265;3009;Consolidação da Hidrovia do Rio Negro;I004 Integração da Região Norte;Hidroviário
+266;3010;Consolidação da Hidrovia do Rio Parnaíba (PI);A003 Hidrovia do Parnaíba (PI);Hidroviário
+267;3011;Consolidação da Hidrovia do São Francisco (Pirapora/MG - Juazeiro/BA/Petrolina/PE);I002 Hidrovia São Francisco (MG-BA);Hidroviário
+268;3012;Consolidação da Hidrovia do Solimões;I004 Integração da Região Norte;Hidroviário
+269;3013;Consolidação da Hidrovia do Tocantins (Uruaçu/GO - Marabá/PA);A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Hidroviário
+270;3014;Consolidação da Hidrovia do Tocantins (Marabá/PA - Belém/PA) (Pedral do Lourenço);A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Hidroviário
+271;3015;Consolidação da Hidrovia do Tietê - Trecho II;I006 Hidrovia Tietê-Paraná (SP-GO);Hidroviário
+273;3019;Melhoria da Hidrovia do Rio Amazonas;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Hidroviário
+274;3020;Melhoria da Hidrovia do Rio Madeira;I004 Integração da Região Norte;Hidroviário
+275;3021;Melhoria da Hidrovia do Rio Paraná (Três Lagoas/MS - São Simão/GO);I006 Hidrovia Tietê-Paraná (SP-GO);Hidroviário
+276;3022;Melhoria da Hidrovia do Rio Tapajós (Itaituba/PA - Santarém/PA);I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba;Hidroviário
+277;3023;Melhoria da Hidrovia do Rio Tietê (Ampliação do Sistema de Eclusas no Tietê - Modernização);I006 Hidrovia Tietê-Paraná (SP-GO);Hidroviário
+278;3024;Melhoria na Hidrovia do Rio Paraguai;A002 Hidrovia do Paraguai (MT-MS);Hidroviário
+279;3025;Melhoria da Hidrovia do Rio Amazonas - Estreito de Breves (Almeirim/PA - Belém/PA);A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Hidroviário
+280;3033;Cabotagem - Sul - Sudeste;A004 Cabotagem;Hidroviário
+281;3034;Cabotagem - Sudeste - Nordeste - Pará;A004 Cabotagem;Hidroviário
+282;3035;Cabotagem - Amazonas;A004 Cabotagem;Hidroviário
+283;3037;Consolidação do Rio Mamoré;I004 Integração da Região Norte;Hidroviário
+284;3038;Consolidação do Rio Guaporé;I004 Integração da Região Norte;Hidroviário
+285;4001;Aumento de capacidade do Complexo Portuário de Areia Branca/Macau em GL;A004 Cabotagem;Portuário
+286;4002;Aumento de capacidade do Complexo Portuário de Barra do Riacho em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+287;4003;Implantação de capacidade do Complexo Portuário de Barra do Riacho em GSA;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+288;4004;Aumento de capacidade do Complexo Portuário de Belém/Vila do Conde em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA) / A004 Cabotagem / F002 Corredor Norte-Sul / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte / R003 Rodoviario_NorteSul_GO_TO_PA_MA;Portuário
+289;4005;Aumento de capacidade do Complexo Portuário de Belém/Vila do Conde em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA) / F002 Corredor Norte-Sul / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte / R003 Rodoviario_NorteSul_GO_TO_PA_MA;Portuário
+290;4006;Implantação de capacidade do Complexo Portuário de Cabedelo em CGC/CGNC;A004 Cabotagem / R005 Rodoviario_CE_PB_PE_PI_MA;Portuário
+291;4007;Aumento de capacidade do Complexo Portuário de Fortaleza/Pecém em CGC/CGNC;A004 Cabotagem / F003 Nordeste Interior / F008 FTL / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+292;4008;Aumento de capacidade do Complexo Portuário de Fortaleza/Pecém em GSA;F003 Nordeste Interior / F008 FTL / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+293;4009;Aumento de capacidade do Complexo Portuário de Imbituba em CGC/CGNC;R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC / R008 Rodoviario_RS_Portos;Portuário
+294;4010;Aumento de capacidade do Complexo Portuário de Imbituba em GSA;R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC / R008 Rodoviario_RS_Portos;Portuário
+295;4011;Aumento de capacidade do Complexo Portuário de Itaguaí em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+296;4012;Implantação de capacidade do Complexo Portuário de Itaguaí em GSA;F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+297;4013;Aumento de capacidade do Complexo Portuário de Itajaí/Navegantes em CGC/CGNC;A004 Cabotagem / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Portuário
+298;4015;Aumento de capacidade do Complexo Portuário de Itaqui em OGSM;F002 Corredor Norte-Sul / F008 FTL / R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Portuário
+299;4016;Aumento de capacidade do Complexo Portuário de Itaqui em CGC/CGNC;A004 Cabotagem / F002 Corredor Norte-Sul / F008 FTL / R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Portuário
+300;4017;Aumento de capacidade do Complexo Portuário de Itaqui em GSA;F002 Corredor Norte-Sul / F008 FTL / R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Portuário
+301;4018;Implantação de capacidade do Complexo Portuário de Maceió em CGC/CGNC;A004 Cabotagem / R006 BR101_BR116_Nordeste;Portuário
+302;4019;Aumento de capacidade do Complexo Portuário de Maceió em GSA;R006 BR101_BR116_Nordeste;Portuário
+303;4020;Aumento de capacidade do Complexo Portuário de Manaus em CGC/CGNC;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+304;4021;Aumento de capacidade do Complexo Portuário de Natal em CGC/CGNC;A004 Cabotagem;Portuário
+305;4022;Aumento de capacidade do Complexo Portuário de Paranaguá/Antonina em CGC/CGNC;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR_163_BR376_BR277_Paranagua;Portuário
+306;4023;Aumento de capacidade do Complexo Portuário de Paranaguá/Antonina em GSA;I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR_163_BR376_BR277_Paranagua;Portuário
+307;4024;Aumento de capacidade do Complexo Portuário de Porto Velho em CGC/CGNC;I004 Integração da Região Norte;Portuário
+308;4025;Aumento de capacidade do Complexo Portuário de Porto Velho em GSA;I004 Integração da Região Norte;Portuário
+309;4026;Aumento de capacidade do Complexo Portuário de Recife/Suape em CGC/CGNC;A004 Cabotagem / F003 Nordeste Interior / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+310;4027;Aumento de capacidade do Complexo Portuário de Rio Grande em CGC/CGNC;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+311;4028;Aumento de capacidade do Complexo Portuário de Rio Grande em GSA;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+312;4029;Aumento de capacidade do Complexo Portuário de Salvador/Aratu em OGSM;F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA) / R006 BR101_BR116_Nordeste / R009 BR_242_BA;Portuário
+313;4030;Aumento de capacidade do Complexo Portuário de Salvador/Aratu em CGC/CGNC;A004 Cabotagem / F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA) / R006 BR101_BR116_Nordeste / R009 BR_242_BA;Portuário
+314;4031;Aumento de capacidade do Complexo Portuário de Salvador/Aratu em GSA;F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA) / R006 BR101_BR116_Nordeste / R009 BR_242_BA;Portuário
+315;4032;Aumento de capacidade do Complexo Portuário de Macapá/Santana em CGC/CGNC;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+316;4033;Aumento de capacidade do Complexo Portuário de Santos em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste / F007 Bioceânica Saída Mato Grosso do Sul / R012 São Paulo;Portuário
+317;4034;Aumento de capacidade do Complexo Portuário de Santos em GSA;F001 Centro-Sudeste / F007 Bioceânica Saída Mato Grosso do Sul / R012 São Paulo;Portuário
+318;4036;Aumento de capacidade do Complexo Portuário de Santos em OGSM;F001 Centro-Sudeste / F007 Bioceânica Saída Mato Grosso do Sul / R012 São Paulo;Portuário
+319;4037;Aumento de capacidade do Complexo Portuário de São Francisco do Sul/Itapoá em CGC/CGNC;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Portuário
+320;4038;Aumento de capacidade do Complexo Portuário de São Francisco do Sul/Itapoá em GSA;I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Portuário
+321;4039;Aumento de capacidade do Complexo Portuário de Vitória em GSA;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+322;4041;Aumento de capacidade do Complexo Portuário de São Sebastião em CGC/CGNC;A004 Cabotagem;Portuário
+323;4042;Aumento de capacidade do Complexo Portuário de Vitória em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste / R011 BR040_BR262_DF_MG_ES;Portuário
+324;4043;Aumento de capacidade do Complexo Portuário de Vitória em OGSM;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+325;4044;Aumento de capacidade do Complexo Portuário do Rio de Janeiro/Niterói em cargas em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+326;4045;Aumento de capacidade do Complexo Portuário do Rio de Janeiro/Niterói em OGSM;F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+328;4049;Implantação de Terminais Portuários em Luís Correia em GSA;A003 Hidrovia do Parnaíba (PI) / R010 Rodoviario_MA_PI;Portuário
+329;4050;Implantação de Terminais Portuários no Porto Sul em GSA;F004 Corredor Leste-Oeste / R009 BR_242_BA;Portuário
+330;4051;Implantação de Terminais Portuários no Porto Sul em CGC/CGNC;F004 Corredor Leste-Oeste / R009 BR_242_BA;Portuário
+333;4054;Implantação de capacidade do Complexo Portuário de Aracaju/Barra dos Coqueiros em CGC/CGNC;A004 Cabotagem;Portuário
+334;4056;Implantação de capacidade do Complexo Portuário de Itaituba/Miritituba em CGC/CGNC;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba;Portuário
+335;4057;Aumento de capacidade do Complexo Portuário de Itaituba/Miritituba em GSA;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba;Portuário
+336;4058;Implantação de capacidade do Complexo Portuário de Barra do Riacho em OGSM;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+337;4059;Aumento de capacidade do Complexo Portuário de Recife/Suape em GSA;F003 Nordeste Interior / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+338;4060;Aumento de capacidade do Complexo Portuário de São João da Barra/Açu em CGC/CGNC;A004 Cabotagem / F001 Centro-Sudeste / F005 Sudeste-Nordeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+339;4061;Implantação de capacidade do Complexo Portuário de São João da Barra/Açu em GSA;F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+340;4062;Implantação de capacidade do Complexo Portuário de São João da Barra/Açu em OGSM;F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+341;4064;Implantação de Terminais Portuários no Porto Central em CGC/CGNC;F001 Centro-Sudeste / F005 Sudeste-Nordeste / R011 BR040_BR262_DF_MG_ES;Portuário
+342;4065;Implantação de Terminais Portuários no Porto Central em GSA;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+343;4066;Implantação de Terminais Portuários no Porto Central em OGSM;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+344;4068;Aumento de capacidade do Complexo Portuário de Areia Branca/Macau em OGSM;A004 Cabotagem;Portuário
+345;4070;Aumento de capacidade do Complexo Portuário de Corumbá em GSM;A002 Hidrovia do Paraguai (MT-MS);Portuário
+346;4071;Implantação de capacidade do Complexo Portuário de Corumbá em CGC/CGNC;A002 Hidrovia do Paraguai (MT-MS);Portuário
+347;4072;Aumento de capacidade do Complexo Portuário de Porto Murtinho em GSA;A002 Hidrovia do Paraguai (MT-MS);Portuário
+348;4073;Aumento de capacidade do Complexo Portuário de Itaguaí em OGSM;F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+349;4074;Implantação de Terminais Portuários em Luís Correia em CGC/CGNC;A003 Hidrovia do Parnaíba (PI) / A004 Cabotagem / R010 Rodoviario_MA_PI;Portuário
+351;4076;Aumento de capacidade do Complexo Portuário de Santos em GSM;F001 Centro-Sudeste / F007 Bioceânica Saída Mato Grosso do Sul / R012 São Paulo;Portuário
+352;4078;Aumento de capacidade do Complexo Portuário de Santarém em GSA;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+354;4082;Ampliação do Porto de Antofagasta;F007 Bioceânica Saída Mato Grosso do Sul;Portuário
+355;4083;Aumento de capacidade dos Terminais Portuários de Itacoatiara/Novo Remanso em GSA;I004 Integração da Região Norte;Portuário
+356;4084;Aumento de capacidade do Complexo Portuário de Porto Alegre em GSA;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+357;4085;Aumento de capacidade do Complexo Portuário de Porto Alegre em CGC/CGNC;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+358;4086;Aumento de capacidade do Complexo Portuário de Santos em GL;A004 Cabotagem / F001 Centro-Sudeste / F007 Bioceânica Saída Mato Grosso do Sul / R012 São Paulo;Portuário
+359;4087;Aumento de capacidade do Complexo Portuário de Itaqui em GL;A004 Cabotagem / F008 FTL / R003 Rodoviario_NorteSul_GO_TO_PA_MA / R010 Rodoviario_MA_PI;Portuário
+360;4088;Aumento de capacidade do Complexo Portuário de Recife/Suape em GL;A004 Cabotagem / F003 Nordeste Interior / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+361;4089;Aumento de capacidade do Complexo Portuário de Salvador/Aratu em GL;A004 Cabotagem / F003 Nordeste Interior / F005 Sudeste-Nordeste / I002 Hidrovia São Francisco (MG-BA) / R006 BR101_BR116_Nordeste / R009 BR_242_BA;Portuário
+362;4090;Aumento de capacidade do Complexo Portuário de Rio Grande em GL;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+363;4091;Aumento de capacidade do Complexo Portuário de Paranaguá/Antonina em GL;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR_163_BR376_BR277_Paranagua;Portuário
+364;4092;Aumento de capacidade do Complexo Portuário de Manaus em GL;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+365;4093;Aumento de capacidade do Complexo Portuário de Santarém em GL;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+366;4094;Aumento de capacidade do Complexo Portuário de Belém/Vila do Conde em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA) / A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte / R003 Rodoviario_NorteSul_GO_TO_PA_MA;Portuário
+367;4095;Implantação de Terminais Portuários no Porto Central em GL;F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+368;4096;Aumento de capacidade do Complexo Portuário de Itaituba/Miritituba em GL;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba;Portuário
+369;4097;Aumento de capacidade do Complexo Portuário de Fortaleza/Pecém em GL;A004 Cabotagem / F003 Nordeste Interior / F008 FTL / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+370;4098;Implantação de Terminais Portuários em Luís Correia em GL;A003 Hidrovia do Parnaíba (PI) / A004 Cabotagem / R010 Rodoviario_MA_PI;Portuário
+371;4099;Aumento de capacidade do Complexo Portuário de São João da Barra/Açu em GL;A004 Cabotagem / F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+372;4104;Implantação de capacidade do Complexo Portuário de Corumbá em GSA;A002 Hidrovia do Paraguai (MT-MS);Portuário
+373;4105;Implantação de capacidade do Complexo Portuário de Porto Murtinho em CGC/CGNC;A002 Hidrovia do Paraguai (MT-MS);Portuário
+374;4106;Implantação de capacidade do Complexo Portuário de Porto Murtinho em GL;A002 Hidrovia do Paraguai (MT-MS);Portuário
+375;4107;Aumento de capacidade do Complexo Portuário de Barra do Riacho em GL;A004 Cabotagem / F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+376;4108;Aumento de capacidade do Complexo Portuário de Belém/Vila do Conde em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA) / F002 Corredor Norte-Sul / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte / R003 Rodoviario_NorteSul_GO_TO_PA_MA;Portuário
+377;4109;Implantação de capacidade do Complexo Portuário de Porto Murtinho em OGSM;A002 Hidrovia do Paraguai (MT-MS);Portuário
+378;4110;Aumento de capacidade do Complexo Portuário de Cabedelo em GL;A004 Cabotagem / R005 Rodoviario_CE_PB_PE_PI_MA;Portuário
+379;4111;Implantação de capacidade do Complexo Portuário de Fortaleza/Pecém em OGSM;F003 Nordeste Interior / F008 FTL / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+380;4112;Implantação de capacidade do Complexo Portuário de Itaguaí em GL;A004 Cabotagem / F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+381;4113;Aumento de capacidade do Complexo Portuário de Imbituba em OGSM;R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC / R008 Rodoviario_RS_Portos;Portuário
+382;4114;Aumento de capacidade do Complexo Portuário de Paranaguá/Antonina em OGSM;I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR_163_BR376_BR277_Paranagua;Portuário
+383;4115;Aumento de capacidade do Complexo Portuário de Porto Alegre em GL;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+384;4116;Aumento de capacidade do Complexo Portuário de Porto Alegre em OGSM;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+385;4117;Aumento de capacidade do Complexo Portuário de Porto Velho em GL;I004 Integração da Região Norte;Portuário
+386;4118;Aumento de capacidade do Complexo Portuário de Porto Velho em OGSM;I004 Integração da Região Norte;Portuário
+387;4119;Aumento de capacidade do Complexo Portuário de Recife/Suape em OGSM;F003 Nordeste Interior / R005 Rodoviario_CE_PB_PE_PI_MA / R006 BR101_BR116_Nordeste;Portuário
+388;4120;Aumento de capacidade do Complexo Portuário de Rio Grande em OGSM;I005 Malha Sul / R001 Rodoviario_SP_Sul / R008 Rodoviario_RS_Portos;Portuário
+389;4121;Aumento de capacidade do Complexo Portuário de Santarém em OGSM;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+390;4122;Aumento de capacidade do Complexo Portuário de Santarém em CGC/CGNC;A004 Cabotagem / I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba / I004 Integração da Região Norte;Portuário
+391;4123;Aumento de capacidade do Complexo Portuário de São Sebastião em GL;A004 Cabotagem;Portuário
+392;4124;Aumento de capacidade do Complexo Portuário de São Francisco do Sul/Itapoá em OGSM;I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Portuário
+393;4125;Implantação de capacidade do Complexo Portuário de São Francisco do Sul/Itapoá em GL;A004 Cabotagem / I005 Malha Sul / R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC;Portuário
+394;4126;Aumento de capacidade do Complexo Portuário do Rio de Janeiro/Niterói em GL;A004 Cabotagem / F001 Centro-Sudeste / R002 Rodoviario_GO_DF_MG_RJ;Portuário
+396;4128;Implantação de Terminais Portuários em Luís Correia em OGSM;A003 Hidrovia do Parnaíba (PI) / R010 Rodoviario_MA_PI;Portuário
+397;4129;Implantação de Terminais Portuários no Porto Sul em OGSM;F004 Corredor Leste-Oeste / R009 BR_242_BA;Portuário
+400;4132;Aumento de capacidade dos Terminais Portuários de Itacoatiara/Novo Remanso em OGSM;I004 Integração da Região Norte;Portuário
+401;4135;Aumento de capacidade do Terminal Portuário de São Simão em GSA;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+402;4137;Implantação de capacidade do Terminal Portuário de São Simão em OGSM;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+403;4138;Implantação do Terminal Portuário em Três Lagoas em CGC/CGNC;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+404;4141;Implantação de capacidade do Terminal Portuário de Pereira Barreto em CGC/CGNC;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+405;4142;Ampliação de capacidade do Terminal Portuário de Pereira Barreto em GSA;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+406;4143;Implantação de capacidade do Terminal Portuário de Pereira Barreto em OGSM;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+407;4144;Implantação de Terminal Portuário em Salto em CGC/CGNC;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+408;4145;Implantação de Terminal Portuário em Pirapora em CGC/CGNC;I002 Hidrovia São Francisco (MG-BA);Portuário
+409;4146;Implantação de Terminal Portuário em Pirapora em GSA;I002 Hidrovia São Francisco (MG-BA);Portuário
+410;4147;Implantação de Terminal Portuário em Petrolina em CGC/CGNC;I002 Hidrovia São Francisco (MG-BA);Portuário
+411;4148;Implantação de Terminal Portuário em Petrolina em GSA;I002 Hidrovia São Francisco (MG-BA);Portuário
+424;4161;Implantação de Terminal Portuário em Marabá em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+425;4162;Implantação de Terminal Portuário em Marabá em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+426;4163;Implantação de Terminal Portuário em Marabá em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+427;4164;Implantação de Terminal Portuário em Marabá em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+428;4165;Implantação de Terminal Portuário em Imperatriz em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+429;4166;Implantação de Terminal Portuário em Imperatriz em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+430;4167;Implantação de Terminal Portuário em Imperatriz em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+431;4168;Implantação de Terminal Portuário em Imperatriz em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+432;4169;Implantação de Terminal Portuário em Aguiarnópolis em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+433;4170;Implantação de Terminal Portuário em Aguiarnópolis em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+434;4171;Implantação de Terminal Portuário em Aguiarnópolis em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+435;4172;Implantação de Terminal Portuário em Aguiarnópolis em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+436;4173;Implantação de Terminal Portuário em Miracema do Tocantins em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+437;4174;Implantação de Terminal Portuário em Miracema do Tocantins em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+438;4175;Implantação de Terminal Portuário em Miracema do Tocantins em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+439;4176;Implantação de Terminal Portuário em Miracema do Tocantins em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+440;4177;Implantação de Terminal Portuário em Peixe em GSA;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+441;4178;Implantação de Terminal Portuário em Peixe em CGC/CGNC;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+442;4179;Implantação de Terminal Portuário em Peixe em GL;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+443;4180;Implantação de Terminal Portuário em Peixe em OGSM;A001 Hidrovia Tocantins/Araguaia (GO-TO-PA);Portuário
+444;4181;Implantação de Terminal Portuário em Guadalupe;A003 Hidrovia do Parnaíba (PI);Portuário
+445;4182;Implantação de Terminal Portuário em Guadalupe em CGC/CGNC;A003 Hidrovia do Parnaíba (PI);Portuário
+446;4183;Implantação de Terminal Portuário em Guadalupe em GL;A003 Hidrovia do Parnaíba (PI);Portuário
+447;4184;Implantação de Terminal Portuário em Guadalupe em OGSM;A003 Hidrovia do Parnaíba (PI);Portuário
+448;4185;Implantação de Terminal Portuário em Teresina em GSA;A003 Hidrovia do Parnaíba (PI);Portuário
+449;4186;Implantação de Terminal Portuário em Teresina em CGC/CGNC;A003 Hidrovia do Parnaíba (PI);Portuário
+450;4187;Implantação de Terminal Portuário em Teresina em GL;A003 Hidrovia do Parnaíba (PI);Portuário
+451;4188;Implantação de Terminal Portuário em Teresina em OGSM;A003 Hidrovia do Parnaíba (PI);Portuário
+452;4189;Implantação de Terminal Portuário em Ibotirama em GSA;I002 Hidrovia São Francisco (MG-BA);Portuário
+453;4190;Implantação de Terminal Portuário em Ibotirama em CGC/CGNC;I002 Hidrovia São Francisco (MG-BA);Portuário
+454;4191;Implantação de Terminal Portuário em Ibotirama em GL;I002 Hidrovia São Francisco (MG-BA);Portuário
+455;4193;Aumento de capacidade do Terminal Portuário de Pederneiras em GSA;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+456;4194;Implantação de capacidade do Terminal Portuário de Pederneiras em CGC/CGNC;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+457;4196;Implantação de capacidade do Terminal Portuário de Pederneiras em OGSM;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+458;4198;Implantação de Terminal Portuário em Anhembi em CGC/CGNC;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+459;4199;Implantação de Terminal Portuário em Anhembi em GL;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+460;4205;Implantação de Terminal Portuário em Cáceres em GSA;A002 Hidrovia do Paraguai (MT-MS);Portuário
+461;4206;Implantação de Terminal Portuário em Cáceres em CGC/CGNC;A002 Hidrovia do Paraguai (MT-MS);Portuário
+462;4207;Implantação de Terminal Portuário em Cáceres em GL;A002 Hidrovia do Paraguai (MT-MS);Portuário
+463;4208;Implantação de Terminal Portuário em Cáceres em OGSM;A002 Hidrovia do Paraguai (MT-MS);Portuário
+472;4262;Aumento de capacidade do Complexo Portuário de Angra dos Reis em GL;A004 Cabotagem;Portuário
+473;4263;Implantação de capacidade do Complexo Portuário de Angra dos Reis em CGC/CGNC;F001 Centro-Sudeste;Portuário
+474;4264;Aumento de capacidade do Complexo Portuário de Itaituba/Miritituba em OGSM;I001 Saída Ferroviária Miritituba / I003 Saída Rodoviária Miritituba;Portuário
+475;4268;Aumento de capacidade do Complexo Portuário de Imbituba em GL;R001 Rodoviario_SP_Sul / R007 BR282_BR470_SC / R008 Rodoviario_RS_Portos;Portuário
+476;4270;Aumento de capacidade do Complexo Portuário de Vitória em GL;A004 Cabotagem / F001 Centro-Sudeste / R011 BR040_BR262_DF_MG_ES;Portuário
+477;4272;Implantação de Terminal Portuário em Salto em GL;I006 Hidrovia Tietê-Paraná (SP-GO);Portuário
+478;4273;Implantação de Terminal Portuário em Pirapora em GL;I002 Hidrovia São Francisco (MG-BA);Portuário
+479;4275;Implantação de Terminal Portuário em Petrolina em GL;I002 Hidrovia São Francisco (MG-BA);Portuário
+486;3039;Consolidação da Hidrovia do Rio Paraguai (Corumbá - Barra de Bugres);A002 Hidrovia do Paraguai (MT-MS);Hidroviário

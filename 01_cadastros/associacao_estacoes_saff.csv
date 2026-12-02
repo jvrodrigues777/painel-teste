@@ -1,0 +1,329 @@
+﻿associacao_id;ferrovia_planilha;uf_planilha;municipio_planilha;estacao_planilha;codigo_estacao;codigo_ferrovia;estacao_cadastro;municipio_cadastro;uf_cadastro;longitude;latitude;status;metodo;revisar_municipio
+es_2dc5453e2fab2c425a55;FCA;BA;Campo Formoso;Campo Formoso;3151;8;Campo Formoso;Campo Formoso;BA;-40.327041;-10.511643;Associada;Nome, município e UF;False
+es_dbde1aff180951673457;FCA;BA;Pojuca;Irapui;3174;8;Irapui;Pojuca;BA;-38.331827;-12.409227;Associada;Nome, município e UF;False
+es_041792e688613079491c;FCA;BA;Candeias;Candeias;3154;8;Candeias;Candeias;BA;-38.541893;-12.667074;Associada;Nome, município e UF;False
+es_322bce15dfae2c12b740;FCA;MG;Montes Claros;Montes Claros;3329;8;Montes Claros;Montes Claros;MG;-43.86396;-16.728666;Associada;Nome, município e UF;False
+es_3ef25326fe9d621d7b8a;FCA;BA;Brumado;Catiboaba;3182;8;Catiboaba;Brumado;BA;-41.725624;-14.241577;Associada;Nome, município e UF;False
+es_b7e0d65316a44383b494;FCA;BA;Candeias;Porto de Aratu;3199;8;Porto de Aratu;Candeias;BA;-38.485437;-12.709045;Associada;Nome, município e UF;False
+es_edbb54bd320942288d9e;FCA;MG;Contagem;Parque Industrial;2659;8;Parque Industrial;Contagem;MG;-44.019915;-19.946691;Associada;Nome, município e UF;False
+es_6b03c179038778379c96;FCA;BA;Camacari;Copec;3153;8;Copec;Camacari;BA;-38.308589;-12.646077;Associada;Nome, município e UF;False
+es_c4682e2557ba09827365;FCA;MG;Vespasiano;Vespasiano;2673;8;Vespasiano;Vespasiano;MG;-43.922404;-19.692161;Associada;Nome, município e UF;False
+es_989967644d7f9048513d;FCA;BA;Rio Real;Itiuba;3167;8;Itiuba;Rio Real;BA;-39.851497;-10.696607;Associada;Nome, município e UF;False
+es_ed63472d2046277e9d21;FCA;BA;Licinio de Almeida;Licínio de Almeida;3185;8;Licínio de Almeida;Licinio de Almeida;BA;-42.510013;-14.681363;Associada;Nome, município e UF;False
+es_678587e66774b325fd8c;FCA;BA;Castro Alves;Minério Bahia;4244;8;Minério Bahia;Castro Alves;BA;-39.259746;-12.682572;Associada;Nome, município e UF;False
+es_12cf0db4a688f0eaf9b8;FCA;MG;Sete Lagoas;Prudente de Morais;3345;8;Prudente de Morais;Sete Lagoas;MG;-44.154264;-19.481402;Associada;Nome, município e UF;False
+es_9512c4cfaab09f9a4133;FTL;CE;Maracanau;Aracapé;2109;2;Aracapé;Maracanau;CE;-38.591864;-3.82685;Associada;Nome, município e UF;False
+es_cf081b83d5023858fcd9;FTL;CE;Carire;Cariré;2152;2;Cariré;Carire;CE;-40.470934;-3.948192;Associada;Nome, município e UF;False
+es_2a06644f4e7ab9050479;FTL;CE;Crateus;Crateus;2119;2;Crateus;Crateus;CE;-40.664694;-5.176734;Associada;Nome, município e UF;False
+es_87b9a274dfd499f01e2d;FTL;CE;Sao Goncalo do Amarante;Croatá;2185;2;Croatá;Sao Goncalo do Amarante;CE;-39.117688;-3.675658;Associada;Nome, município e UF;False
+es_01c0e35918883b88428a;FTL;CE;Crateus;Ibiapaba;2137;2;Ibiapaba;Crateus;CE;-40.924536;-5.050386;Associada;Nome, município e UF;False
+es_cd9354203d16958a1ee5;FTL;CE;Itapipoca;Itapipoca;2141;2;Itapipoca;Itapipoca;CE;-39.583352;-3.496865;Associada;Nome, município e UF;False
+es_b5eff1d541870bc66511;FTL;CE;Itapipoca;Itapipoca Novo;3785;2;Itapipoca Novo;Itapipoca;CE;-39.608233;-3.501717;Associada;Nome, município e UF;False
+es_b5940e8cb5c777aa970c;FTL;CE;Miraima;Miraíma;2192;2;Miraíma;Miraima;CE;-39.968494;-3.571174;Associada;Nome, município e UF;False
+es_b38b3c133fdf03a13548;FTL;CE;Nova Russas;Nova Russas;2167;2;Nova Russas;Nova Russas;CE;-40.56661;-4.707512;Associada;Nome, município e UF;False
+es_c7906b21903297b2c0d8;FTL;CE;Fortaleza;Oficina Demostenes Rockert;4075;2;Oficina Demostenes Rockert;Fortaleza;CE;-38.566227;-3.720624;Associada;Nome, município e UF;False
+es_ddc1abf81bcf37afc396;FTL;CE;Reriutaba;Reriutaba;2207;2;Reriutaba;Reriutaba;CE;-40.580639;-4.139091;Associada;Nome, município e UF;False
+es_52e4fc7aa7525e8feb9d;FTL;CE;Sobral;Sobral;2194;2;Sobral;Sobral;CE;-40.358111;-3.688531;Associada;Nome, município e UF;False
+es_82a9093ceb68c065d974;FTL;MA;Caxias;Caxias Nova;3538;2;Caxias Nova;Caxias;MA;-43.329691;-4.853604;Associada;Nome, município e UF;False
+es_1a7986591756ed5bc798;FTL;MA;Coroata;Coroatá;2087;2;Coroatá;Coroata;MA;-44.125907;-4.129563;Associada;Nome, município e UF;False
+es_747a1f30bb1a29f4b920;FTL;MA;Caxias;Cristino Cruz Novo;2072;2;Cristino Cruz Novo;Caxias;MA;-43.093852;-4.876677;Associada;Nome, município e UF;False
+es_777508e8b528836c949a;FTL;MA;Sao Luis;São Luis - Tirirical;2094;2;São Luis - Tirirical;Sao Luis;MA;-44.245674;-2.586436;Associada;Nome, município e UF;False
+es_ed0ed95c3faf2c6b2318;FTL;PI;Buriti dos Montes;Água Branca;2105;2;Água Branca;Buriti dos Montes;PI;-41.283844;-5.174598;Associada;Nome, município e UF;False
+es_631d4f326a50b7f4ec10;FTL;PI;Altos;Altos;2084;2;Altos;Altos;PI;-42.457903;-5.03133;Associada;Nome, município e UF;False
+es_2a116a2c963abad27a42;FTL;PI;Castelo do Piaui;Castelo;2154;2;Castelo;Castelo do Piaui;PI;-41.554775;-5.317219;Associada;Nome, município e UF;False
+es_18a25e1b2c627151a662;FTL;PI;Novo Santo Antonio;Sombra;2173;2;Sombra;Novo Santo Antonio;PI;-41.988731;-5.175471;Associada;Nome, município e UF;False
+es_137fcf361c03f9757ec1;FTL;PI;Teresina;Teresina;2097;2;Teresina;Teresina;PI;-42.768808;-5.098884;Associada;Nome, município e UF;False
+es_3e51f58f0b02058d5608;FTL;CE;Ipueiras;Ipueiras;2139;2;Ipueiras;Ipueiras;CE;-40.723424;-4.539423;Associada;Nome, município e UF;False
+es_cf0f435967e833304e2e;FTL;CE;Sao Goncalo do Amarante;Fábrica Votorantim Pecém;4073;2;Fábrica Votorantim Pecém;Sao Goncalo do Amarante;CE;-38.855685;-3.653047;Associada;Nome, município e UF;False
+es_cccd84e8a927b8c59895;FTL;CE;Fortaleza;Mucuripe;2163;2;Mucuripe;Fortaleza;CE;-38.472373;-3.714625;Associada;Nome, município e UF;False
+es_319595e12ac632eaa0c7;FTL;CE;Ipu;Ipu;2140;2;Ipu;Ipu;CE;-40.706637;-4.323998;Associada;Nome, município e UF;False
+es_35430f1e8dda283a4bad;FTL;CE;Sobral;Poty;4173;2;Poty;Sobral;CE;-40.372964;-3.688131;Associada;Nome, município e UF;False
+es_09f7c30b8f80843970fe;FTL;MA;Sao Luis;AMV km 26 Itaqui;2067;2;AMV km 26 Itaqui;Sao Luis;MA;-44.301374;-2.678883;Associada;Nome, município e UF;False
+es_8a44a4b4457850a69227;FTL;CE;Crateus;Oiticica;2171;2;Oiticica;Crateus;CE;-41.082275;-5.04707;Associada;Nome, município e UF;False
+es_50c5da9d736f5da0dc50;FTL;CE;Sao Goncalo do Amarante;Pecem;2178;2;Pecem;Sao Goncalo do Amarante;CE;-38.812102;-3.552605;Associada;Nome, município e UF;False
+es_f3b985bca4edcbaf0409;FTL;MA;Sao Luis;Pátio ABL;4193;2;Pátio ABL;Sao Luis;MA;-44.35109;-2.577871;Associada;Nome, município e UF;False
+es_c33c87b1b1f965e2d420;FCA;DF;Brasilia;Brasília;3267;8;Brasília;Brasilia;DF;-47.941622;-15.776946;Associada;Nome, município e UF;False
+es_f8ba96e96f49e2c859a1;FCA;SP;Aluminio;Alumínio;3069;9;Alumínio;Aluminio;SP;-47.258995;-23.536671;Associada;Nome, município e UF;False
+es_32cbf718d4f118cb809a;EFVM;ES;Aracruz;Aracruz;3118;4;Aracruz;Aracruz;ES;-40.067966;-19.82525;Associada;Nome, município e UF;False
+es_294a11efcac9e9537470;EFVM;MG;Belo Oriente;Frederico Selow;2371;4;Frederico Selow;Belo Oriente;MG;-42.364036;-19.317099;Associada;Nome, município e UF;False
+es_7cc885c88da4c92575bf;EFVM;ES;Fundao;Aroaba;2359;4;Aroaba;Fundao;ES;-40.409003;-20.151046;Associada;Nome, município e UF;False
+es_adf85a4e5a3b31140765;EFVM;ES;Cariacica;Pedro Nolasco;2384;4;Pedro Nolasco;Cariacica;ES;-40.355345;-20.327886;Associada;Nome, município e UF;False
+es_d8cd648d9b51a2c1e93f;EFVM;MG;Ipatinga;Intendente Câmara;2375;4;Intendente Câmara;Ipatinga;MG;-42.55271;-19.485059;Associada;Nome, município e UF;False
+es_749ebabfc3b19aec1ed1;EFVM;ES;Serra;Tubarão;3133;4;Tubarão;Serra;ES;-40.269024;-20.227977;Associada;Nome, município e UF;False
+es_987a350d392327cb6443;EFVM;MG;Joao Monlevade;João Monlevade;2379;4;João Monlevade;Joao Monlevade;MG;-43.128444;-19.842134;Associada;Nome, município e UF;False
+es_b3f2bdcdb22eca87bf78;EFVM;MG;Sabara;Pedreira Rio das Velhas;3108;4;Pedreira Rio das Velhas;Sabara;MG;-43.858746;-19.871122;Associada;Nome, município e UF;False
+es_f812bb003f0ae1b1d7f4;EFVM;ES;Joao Neiva;Piraqueaçu;2382;4;Piraqueaçu;Joao Neiva;ES;-40.366438;-19.748594;Associada;Nome, município e UF;False
+es_40b21a668bc319f956bf;EFVM;MG;Joao Monlevade;Bela Vista de Minas;3122;4;Bela Vista de Minas;Joao Monlevade;MG;-43.120393;-19.825772;Associada;Nome, município e UF;False
+es_40a7ee3826b00bc92b64;EFVM;MG;Araguari;Brejo Alegre;3259;8;Brejo Alegre;Araguari;MG;-48.154544;-18.686957;Associada;Nome, município e UF;False
+es_463e22a48b93fb426519;EFVM;MG;Divinopolis;Divinopolis;2626;8;Divinopolis;Divinopolis;MG;-44.885134;-20.144097;Associada;Nome, município e UF;False
+es_ff3231bdddbb1279b131;EFVM;MG;Iguatama;Eng. Adelmar;2624;8;Eng. Adelmar;Iguatama;MG;-45.739709;-20.125573;Associada;Nome, município e UF;False
+es_71f50e7352e96db3fa3a;EFVM;MG;Governador Valadares;Governador Valadares;2373;4;Governador Valadares;Governador Valadares;MG;-41.951429;-18.851894;Associada;Nome, município e UF;False
+es_42a76365908fed30e139;EFVM;MG;Ouro Preto;Lafaiete Bandeira;3107;8;Lafaiete Bandeira;Ouro Preto;MG;-43.747216;-20.436445;Associada;Nome, município e UF;False
+es_21c24fa32745dc5ab1c9;EFVM;MG;Timoteo;Mário Carvalho;2380;4;Mário Carvalho;Timoteo;MG;-42.644594;-19.525731;Associada;Nome, município e UF;False
+es_3556a207bb8dfa84a0db;EFVM;MG;Sao Jose da Lapa;Nova Granja;2655;8;Nova Granja;Sao Jose da Lapa;MG;-43.961406;-19.677071;Associada;Nome, município e UF;False
+es_cf2b565e0b72587e3f4e;EFVM;MG;Congonhas;Ouro Branco;3109;4;Ouro Branco;Congonhas;MG;-43.781966;-20.513477;Associada;Nome, município e UF;False
+es_aff91abd0e4b334fd02c;EFVM;MG;Contagem;Parque Industrial;2659;8;Parque Industrial;Contagem;MG;-44.019915;-19.946691;Associada;Nome, município e UF;False
+es_aa08d5a2a0c59eb3e63a;EFVM;MG;Sete Lagoas;Prudente de Morais;3345;8;Prudente de Morais;Sete Lagoas;MG;-44.154264;-19.481402;Associada;Nome, município e UF;False
+es_ed10f563ff0cc33f7ffd;RMC;GO;Anapolis;Anápolis;4164;13;Anápolis;Anapolis;GO;-48.920783;-16.400555;Associada;"Nome, município e UF; código ferroviário predominante nos vínculos únicos";False
+es_5f2520417933ac11db9c;RMC;SP;Cubatao;Cubatão;2995;11;Cubatão;Cubatao;SP;-46.419592;-23.891079;Associada;Nome, município e UF;False
+es_92690dbf584cdd7d8ef2;FCA;GO;Catalao;Catalão;3322;8;Catalão;Catalao;GO;-47.946025;-18.169956;Associada;Nome, município e UF;False
+es_026eb9eaddb4e979da42;FCA;MG;Uberaba;Valefertil;3503;8;Valefertil;Uberaba;MG;-47.902211;-19.992968;Associada;Nome, município e UF;False
+es_142f18fa10512e21d3b6;FCA;GO;Catalao;Fosfago;3380;8;Fosfago;Catalao;GO;-47.881316;-18.166379;Associada;Nome, município e UF;False
+es_cfb3412737705cd06e45;FCA;SP;Cubatao;Final Ramal das Fábricas;4116;11;Final Ramal das Fábricas;Cubatao;SP;-46.37497;-23.838579;Associada;Nome, município e UF;False
+es_c45be00586df6b9e792c;FCA;GO;Silvania;General Curado;3297;8;General Curado;Silvania;GO;-48.877988;-16.444443;Associada;Nome, município e UF;False
+es_b75a7c3a23a80023f062;FCA;ES;Serra;Tubarão;3133;4;Tubarão;Serra;ES;-40.269024;-20.227977;Associada;Nome, município e UF;False
+es_f5950bf26202964b3bf6;FCA;GO;Ipameri;Ipameri;3346;8;Ipameri;Ipameri;GO;-48.172015;-17.74393;Associada;Nome, município e UF;False
+es_8fe9b7ed0fe444a07dc1;FCA;SP;Santos;Santos;3016;11;Santos;Santos;SP;-46.336146;-23.929286;Associada;Nome, município e UF;False
+es_d9aa5c913dbad95ea499;RMC;GO;Rio Verde;Rio Verde;4243;13;Rio Verde;Rio Verde;GO;-50.688531;-17.862548;Associada;Nome, município e UF;False
+es_27fa4bcf4200f55a280b;RMC;SP;Guaruja;Conceiçãozinha;2998;11;Conceiçãozinha;Guaruja;SP;-46.2816;-23.978356;Associada;Nome, município e UF;False
+es_cca15e7a5e7ce44ac1eb;RMC;SP;Cubatao;Estação TUF;4145;11;Estação TUF;Cubatao;SP;-46.361658;-23.859099;Associada;Nome, município e UF;False
+es_845668925fca970a3f54;RMC;SP;Santos;Santos;3016;11;Santos;Santos;SP;-46.336146;-23.929286;Associada;Nome, município e UF;False
+es_1382b546132c2ecd756b;FCA;GO;Pires do Rio;Roncador Novo;3350;8;Roncador Novo;Pires do Rio;GO;-48.24511;-17.351562;Associada;Nome, município e UF;False
+es_d0a367c65e59dfa2b8ae;RMC;GO;Sao Simao;São Simão;4237;13;São Simão;Sao Simao;GO;-50.519079;-19.039854;Associada;Nome, município e UF;False
+es_4cd7c482bb7cd7a368f6;EFC;MA;Acailandia;Açailândia;2352;3;Açailândia;Acailandia;MA;-47.41566;-4.91691;Associada;Nome, município e UF;False
+es_53051f743658803306e5;EFC;MA;Sao Luis;Ponta da Madeira;4117;3;Ponta da Madeira;Sao Luis;MA;-44.310503;-2.621653;Associada;Nome, município e UF;False
+es_823a9858b542e2dca1bf;EFC;MA;Sao Luis;Ponta da Madeira Pêra do Píer;4084;3;Ponta da Madeira Pêra do Píer;Sao Luis;MA;-44.375721;-2.566198;Associada;Nome, município e UF;False
+es_787d7879ed86b4400e26;FTL;MA;Uberaba;Babaçu;2068;2;Babaçu;Codo;MA;-43.622015;-4.632621;Associada;"Nome e UF; município original preservado";True
+es_1c032f2e012730841200;FTL;MA;Bacabeira;Carga Ferro Gusa e Cruz;2095;2;Carga Ferro Gusa e Cruz;Bacabeira;MA;-44.339363;-2.923683;Associada;Nome, município e UF;False
+es_502910024ad993f24c54;FTL;MA;Codo;Codó;2071;2;Codó;Codo;MA;-43.888406;-4.450954;Associada;Nome, município e UF;False
+es_4792ac74ec32ed864e06;FTL;MA;Itapecuru Mirim;Itapecuru Mirim;2076;2;Itapecuru Mirim;Itapecuru Mirim;MA;-44.365986;-3.386312;Associada;Nome, município e UF;False
+es_0f7ca125902e3141a976;FTL;MA;Sao Luis;Itaqui;2096;2;Itaqui;Sao Luis;MA;-44.366956;-2.573683;Associada;Nome, município e UF;False
+es_04e5f8a67020349c7378;FTL;MA;Coroata;Ajugaiaba;2079;2;Ajugaiaba;Coroata;MA;-44.187851;-3.958728;Associada;Nome, município e UF;False
+es_d0ef3d3d922c9c903036;FTL;MA;Santa Rita;Carema Novo;2075;2;Carema Novo;Santa Rita;MA;-44.301544;-3.139486;Associada;Nome, município e UF;False
+es_ea34edb8f7bc284b5940;FTL;MA;Pirapemas;Pirapemas;4214;2;Pirapemas;Pirapemas;MA;-44.230405;-3.72499;Associada;Nome, município e UF;False
+es_e883a1c002bef8435d52;FTL;MA;Pirapemas;Pirapemas Novo;2099;2;Pirapemas Novo;Pirapemas;MA;-44.207262;-3.739496;Associada;Nome, município e UF;False
+es_e864ada62d1a2c2cf5fa;FTL;MA;Bacabeira;Rosário;3958;3;Rosário;Bacabeira;MA;-44.349837;-2.928402;Associada;Nome, município e UF;False
+es_caec199ed99a40beb648;FTL;PI;Buriti dos Montes;Cana Brava;2115;2;Cana Brava;Buriti dos Montes;PI;-41.151373;-5.147027;Associada;Nome, município e UF;False
+es_b6adb3af87617ee7f3a0;FTL;MA;Caxias;Caxias;2073;2;Caxias;Caxias;MA;-43.365143;-4.858501;Associada;Nome, município e UF;False
+es_9c3ba77a830faad0b58d;FTL;PI;Teresina;Itarare;2078;2;Itarare;Teresina;PI;-42.754394;-5.093025;Associada;Nome, município e UF;False
+es_57ee1de9e0dff1a5b8ad;EFC;MA;Sao Luis;Itaqui Base Combustível;4016;2;Itaqui Base Combustível;Sao Luis;MA;-44.366468;-2.577804;Associada;Nome, município e UF;False
+es_ebfce25810c58aaa6b92;EFC;PA;Maraba;Marabá;2354;3;Marabá;Maraba;PA;-49.098308;-5.396947;Associada;Nome, município e UF;False
+es_dd0377c8b340920b3de2;FNSTN;MA;Sao Luis;Itaqui Base Combustível;4016;2;Itaqui Base Combustível;Sao Luis;MA;-44.366468;-2.577804;Associada;Nome, município e UF;False
+es_0c502dfa38751f4b5f2a;FNSTN;TO;Porto Nacional;Porto Nacional;4102;13;Porto Nacional;Porto Nacional;TO;-48.556838;-10.206488;Associada;Nome, município e UF;False
+es_65579e3a15a77c97591b;FTL;MA;Sao Luis;Pátio Esso;4215;2;Pátio Esso;Sao Luis;MA;-44.366921;-2.573139;Associada;Nome, município e UF;False
+es_d1ff36de530d6f15fe34;FNSTN;MA;Sao Luis;Ponta da Madeira;4117;3;Ponta da Madeira;Sao Luis;MA;-44.310503;-2.621653;Associada;Nome, município e UF;False
+es_67c2108449605b1fe93c;FNSTN;MA;Imperatriz;Suzano;4142;12;Suzano;Imperatriz;MA;-47.561536;-5.420939;Associada;Nome, município e UF;False
+es_61c21135b709d273f265;EFC;PA;Parauapebas;Paraupebas;2356;3;Paraupebas;Parauapebas;PA;-49.882188;-5.975219;Associada;Nome, município e UF;False
+es_ca4c700791b0ad006487;FNSTN;TO;Palmeirante;Palmeirante;4067;12;Palmeirante;Palmeirante;TO;-48.228078;-8.073422;Associada;Nome, município e UF;False
+es_890616778b9cf4f934a1;FNSTN;MA;Sao Luis;Ponta da Madeira Pêra do Píer;4084;3;Ponta da Madeira Pêra do Píer;Sao Luis;MA;-44.375721;-2.566198;Associada;Nome, município e UF;False
+es_8f92a102dff425125b2b;FNSTN;GO;Campinorte;Campinorte;;;;;;;;Pendente;Estação não encontrada;False
+es_14969f7a2137d1fe09fc;FNSTN;MA;Porto Franco;Porto Franco;3114;12;Porto Franco;Porto Franco;MA;-47.406755;-6.458161;Associada;Nome, município e UF;False
+es_575394a65b5ea61adac2;FNSTN;MA;Sao Luis;Pátio Esso;4215;2;Pátio Esso;Sao Luis;MA;-44.366921;-2.573139;Associada;Nome, município e UF;False
+es_3990662043678d1c2e6d;FCA;MG;Arcos;Arcos;2611;8;Arcos;Arcos;MG;-45.547532;-20.285466;Associada;Nome, município e UF;False
+es_d86b0fb15cdd5ba3b760;FCA;RJ;Barra Mansa;Barra Mansa;2614;8;Barra Mansa;Barra Mansa;RJ;-44.171645;-22.544155;Associada;"Nome, município e UF; código ferroviário predominante nos vínculos únicos";False
+es_b4ebbfc9153e3df9960c;MRS;MG;Laguna;Barbacena;2813;11;Barbacena;Barbacena;MG;-43.769312;-21.224988;Associada;"Nome e UF; município original preservado";True
+es_5c8d7cc7902e9ccdedb3;MRS;SP;Santo Andre;Santo André;3014;11;Santo André;Santo Andre;SP;-46.52804;-23.652091;Associada;Nome, município e UF;False
+es_5b189c3e9ec3a96b4a9c;MRS;MG;Contagem;Barreiro;2819;11;Barreiro;Contagem;MG;-44.022064;-19.973457;Associada;Nome, município e UF;False
+es_79bffb9537d97f0d3b95;MRS;MG;Sao Bras do Suacui;Cel. João Carlos Guedes;2884;11;Cel. João Carlos Guedes;Sao Bras do Suacui;MG;-43.975796;-20.592844;Associada;Nome, município e UF;False
+es_12369d900d3181da82db;MRS;RJ;Rio de Janeiro;Arará;2806;11;Arará;Rio de Janeiro;RJ;-43.218105;-22.886047;Associada;Nome, município e UF;False
+es_40fa4b01ec7ceee8fc30;MRS;RJ;Itaguai;Brisamar;2811;11;Brisamar;Itaguai;RJ;-43.813767;-22.882206;Associada;Nome, município e UF;False
+es_72743b11cab7efee7b93;MRS;SP;Cacapava;Edmar Alves;3525;11;Edmar Alves;Cacapava;SP;-45.771667;-23.131944;Associada;Nome, município e UF;False
+es_86d8c5a85bb5e97d284f;FCA;MG;Arcos;Batista Almeida;4202;8;Batista Almeida;Arcos;MG;-45.63364;-20.249209;Associada;Nome, município e UF;False
+es_b54f59ff95128a8b9652;FCA;RJ;Barra Mansa;Calcario;3316;8;Calcario;Barra Mansa;RJ;-44.132026;-22.525292;Associada;Nome, município e UF;False
+es_09bfea01a9c8c717bdd8;FCA;MG;Pocos de Caldas;Bauxita;3469;8;Bauxita;Pocos de Caldas;MG;-46.633822;-21.822023;Associada;Nome, município e UF;False
+es_f83f969506749d4df4bc;FCA;MG;Araguari;Brejo Alegre;3259;8;Brejo Alegre;Araguari;MG;-48.154544;-18.686957;Associada;Nome, município e UF;False
+es_ead4a0d9f747b55a9fd8;FCA;SP;Cubatao;Estação TUF;4145;11;Estação TUF;Cubatao;SP;-46.361658;-23.859099;Associada;Nome, município e UF;False
+es_7dceb0b581e8a4340195;EFVM;MG;Barao de Cocais;Brucutu;3120;4;Brucutu;Barao de Cocais;MG;-43.420964;-19.891053;Associada;Nome, município e UF;False
+es_a399e4d437f80d82be91;EFVM;MG;Santa Luzia;Capitão Eduardo;2618;4;Capitão Eduardo;Santa Luzia;MG;-43.879211;-19.804557;Associada;Nome, município e UF;False
+es_93e0aa3a2bd84a573ae1;FCA;MG;Santa Luzia;Capitão Eduardo;2618;4;Capitão Eduardo;Santa Luzia;MG;-43.879211;-19.804557;Associada;Nome, município e UF;False
+es_bc61019ff2a1c6368c3a;FCA;MG;Santa Luzia;Carreira Comprida;2617;8;Carreira Comprida;Santa Luzia;MG;-43.876623;-19.738604;Associada;Nome, município e UF;False
+es_8d2ee4abdbedf1dbbfe8;MRS;MG;Brumadinho;Carlos Newlands;2958;11;Carlos Newlands;Brumadinho;MG;-44.209691;-20.111267;Associada;Nome, município e UF;False
+es_0a66c27ad4776fc0b57c;MRS;RJ;Itaguai;Baia Sepetiba;3522;11;Baia Sepetiba;Itaguai;RJ;-43.822135;-22.899486;Associada;Nome, município e UF;False
+es_4253eae86cf0d03d47ab;MRS;RJ;Mangaratiba;Guaiba;2870;11;Guaiba;Mangaratiba;RJ;-44.029528;-22.997864;Associada;Nome, município e UF;False
+es_f5fdbe5fb9c6bebe9a14;MRS;RJ;Itaguai;Porto Sudeste;4186;11;Porto Sudeste;Itaguai;RJ;-43.834468;-22.912047;Associada;Nome, município e UF;False
+es_28e2dfe4cee73d584fd3;MRS;RJ;Itaguai;Siderúrgica do Atlântico;4072;11;Siderúrgica do Atlântico;Itaguai;RJ;-43.751093;-22.924175;Associada;Nome, município e UF;False
+es_8931595a19d0f7ab30c9;MRS;MG;Congonhas;Casa de Pedra;2838;11;Casa de Pedra;Congonhas;MG;-43.910587;-20.51383;Associada;Nome, município e UF;False
+es_942e27fd8eb374df16b1;MRS;RJ;Volta Redonda;Volta Redonda;2971;11;Volta Redonda;Volta Redonda;RJ;-44.099914;-22.513285;Associada;Nome, município e UF;False
+es_1f988e0fd7ef4a359a25;MRS;MG;Juiz de Fora;Dias Tavares;2851;11;Dias Tavares;Juiz de Fora;MG;-43.456795;-21.640806;Associada;Nome, município e UF;False
+es_220af308a11b3fd5841c;MRS;MG;Ouro Preto;Lafaiete Bandeira;3107;8;Lafaiete Bandeira;Ouro Preto;MG;-43.747216;-20.436445;Associada;Nome, município e UF;False
+es_23eafc0ed36a759f647d;EFVM;MG;Itabira;Conceição;2365;4;Conceição;Itabira;MG;-43.265849;-19.65123;Associada;Nome, município e UF;False
+es_db11945314ed9e86efb9;MRS;MG;Betim;Couto e Silva;2675;8;Couto e Silva;Betim;MG;-44.144054;-19.953728;Associada;Nome, município e UF;False
+es_d8511cf2e6a862af7902;EFVM;MG;Nova Era;Desembargador Drumond;2368;4;Desembargador Drumond;Nova Era;MG;-43.018132;-19.73901;Associada;Nome, município e UF;False
+es_c49894caea67396b3678;MRS;MG;Contagem;Eldorado;2632;8;Eldorado;Contagem;MG;-44.028724;-19.939435;Associada;Nome, município e UF;False
+es_03d5bba5f4efaa5f1be7;MRS;MG;Contagem;Parque Industrial;2659;8;Parque Industrial;Contagem;MG;-44.019915;-19.946691;Associada;Nome, município e UF;False
+es_7cbfd07f83a75eb06991;MRS;MG;Sete Lagoas;Prudente de Morais;3345;8;Prudente de Morais;Sete Lagoas;MG;-44.154264;-19.481402;Associada;Nome, município e UF;False
+es_a7cacbce6fcef3befb8e;MRS;SP;Santos;Barnabé;2994;11;Barnabé;Santos;SP;-46.312377;-23.922201;Associada;Nome, município e UF;False
+es_0e1e4e47cf547fe3b95e;MRS;SP;Cacapava;Caçapava;2826;11;Caçapava;Cacapava;SP;-45.705224;-23.099206;Associada;Nome, município e UF;False
+es_c09a7faebb079f8c1d42;MRS;SP;Guaruja;Conceiçãozinha;2998;11;Conceiçãozinha;Guaruja;SP;-46.2816;-23.978356;Associada;Nome, município e UF;False
+es_4effb53943735a5eab39;MRS;SP;Cubatao;Final Ramal das Fábricas;4116;11;Final Ramal das Fábricas;Cubatao;SP;-46.37497;-23.838579;Associada;Nome, município e UF;False
+es_237754ec1dd6e60150a3;MRS;SP;Itaquaquecetuba;Manoel Feio;2999;11;Manoel Feio;Itaquaquecetuba;SP;-46.365719;-23.478577;Associada;Nome, município e UF;False
+es_64ec01a5a011a8b070cf;MRS;SP;Itaquaquecetuba;Pinheirinho;2922;11;Pinheirinho;Itaquaquecetuba;SP;-46.311054;-23.444804;Associada;Nome, município e UF;False
+es_b500f41916c0692d68db;FCA;MG;Divinopolis;Divinopolis;2626;8;Divinopolis;Divinopolis;MG;-44.885134;-20.144097;Associada;Nome, município e UF;False
+es_bfc06b8c97c276c601f2;MRS;MG;Conselheiro Lafaiete;Dr. Joaquim Murtinho;2847;11;Dr. Joaquim Murtinho;Conselheiro Lafaiete;MG;-43.812393;-20.555903;Associada;Nome, município e UF;False
+es_1f87829bc4bbd0075ca7;FCA;MG;Contagem;Eldorado;2632;8;Eldorado;Contagem;MG;-44.028724;-19.939435;Associada;Nome, município e UF;False
+es_ca36042a2442c4563cf9;FCA;MG;Ipatinga;Intendente Câmara;2375;4;Intendente Câmara;Ipatinga;MG;-42.55271;-19.485059;Associada;Nome, município e UF;False
+es_fff20932922b6efc037e;FCA;MG;Joao Monlevade;João Monlevade;2379;4;João Monlevade;Joao Monlevade;MG;-43.128444;-19.842134;Associada;Nome, município e UF;False
+es_fe58d7c5d83a4ed713f3;MRS;RJ;Itaguai;Itaguai;2985;11;Itaguai;Itaguai;RJ;-43.748184;-22.892465;Associada;Nome, município e UF;False
+es_ea04ac1e188ecf8473ba;MRS;SP;Sao Paulo;Ipiranga;3001;11;Ipiranga;Sao Paulo;SP;-46.596551;-23.582459;Associada;Nome, município e UF;False
+es_bda33df49add14836ca8;MRS;SP;Cubatao;Piaçaguera;3009;11;Piaçaguera;Cubatao;SP;-46.373753;-23.851475;Associada;Nome, município e UF;False
+es_4002674a9298a5dec4c0;MRS;SP;Taubate;Usiminas;4192;11;Usiminas;Taubate;SP;-45.616749;-23.05345;Associada;Nome, município e UF;False
+es_a59c82edf744becb9748;FCA;MG;Betim;Embiruçu;2677;8;Embiruçu;Betim;MG;-44.11324;-19.94662;Associada;Nome, município e UF;False
+es_db03b0c0e6b8379b97a0;MRS;MG;Betim;Embiruçu;2677;8;Embiruçu;Betim;MG;-44.11324;-19.94662;Associada;Nome, município e UF;False
+es_70afa3296c286b2550ee;FCA;MG;Nova Era;Desembargador Drumond;2368;4;Desembargador Drumond;Nova Era;MG;-43.018132;-19.73901;Associada;Nome, município e UF;False
+es_d3e155b775b7ee4777cf;FCA;MG;Governador Valadares;Governador Valadares;2373;4;Governador Valadares;Governador Valadares;MG;-41.951429;-18.851894;Associada;Nome, município e UF;False
+es_1aef4639e5a8168e3cb7;EFVM;MG;Catas Altas;Eng. Costa Lacerda;3124;4;Eng. Costa Lacerda;Catas Altas;MG;-43.348277;-19.996639;Associada;Nome, município e UF;False
+es_0325d6a7d9614ef75bf0;EFVM;MG;Arcos;Batista Almeida;4202;8;Batista Almeida;Arcos;MG;-45.63364;-20.249209;Associada;Nome, município e UF;False
+es_89008d241b24779084b9;EFVM;MG;Mariana;Fazendão;2372;4;Fazendão;Mariana;MG;-43.414469;-20.148912;Associada;Nome, município e UF;False
+es_8f8726cc41effb880660;EFVM;MG;Ouro Preto;Funil;3115;4;Funil;Ouro Preto;MG;-43.624992;-20.369007;Associada;Nome, município e UF;False
+es_ebd45952d1f29ce5a631;EFVM;MG;Santa Luzia;Carreira Comprida;2617;8;Carreira Comprida;Santa Luzia;MG;-43.876623;-19.738604;Associada;Nome, município e UF;False
+es_52ef4827b393275ee7b1;EFVM;MG;Betim;Couto e Silva;2675;8;Couto e Silva;Betim;MG;-44.144054;-19.953728;Associada;Nome, município e UF;False
+es_3eed0e74aebab11df613;EFVM;MG;Contagem;Eldorado;2632;8;Eldorado;Contagem;MG;-44.028724;-19.939435;Associada;Nome, município e UF;False
+es_cd62525f9a7f4326376f;EFVM;MG;Betim;Embiruçu;2677;8;Embiruçu;Betim;MG;-44.11324;-19.94662;Associada;Nome, município e UF;False
+es_d365e071b6a4b088cbbd;RMC;MG;Iturama;Iturama;4239;13;Iturama;Iturama;MG;-50.345745;-19.638269;Associada;Nome, município e UF;False
+es_2dd53114a8b7327e64db;MRS;MG;Sao Joao Del Rei;Itutinga;2872;11;Itutinga;Sao Joao Del Rei;MG;-44.473062;-21.241619;Associada;Nome, município e UF;False
+es_4630fad61697403fdda8;MRS;MG;Congonhas;Ouro Branco;3109;4;Ouro Branco;Congonhas;MG;-43.781966;-20.513477;Associada;Nome, município e UF;False
+es_bc781f8201a15e5c896b;EFVM;MG;Itabira;João Paulo;3128;4;João Paulo;Itabira;MG;-43.222764;-19.608971;Associada;Nome, município e UF;False
+es_9851958920655398313e;MRS;RJ;Barra Mansa;Barbará;2812;11;Barbará;Barra Mansa;RJ;-44.140818;-22.535289;Associada;Nome, município e UF;False
+es_4bd2d24d8f534dc4e4c8;MRS;RJ;Barra Mansa;Floriano;2862;11;Floriano;Barra Mansa;RJ;-44.298474;-22.452366;Associada;Nome, município e UF;False
+es_d731b024224c36c64f60;MRS;SP;Campinas;Boa Vista Velha;2408;5;Boa Vista Velha;Campinas;SP;-47.142709;-22.886679;Associada;Nome, município e UF;False
+es_d8b7ec4b7a366e39f4a4;MRS;SP;Cruzeiro;Cruzeiro;2842;11;Cruzeiro;Cruzeiro;SP;-44.960131;-22.586171;Associada;Nome, município e UF;False
+es_6fd84ccd924e5800a428;MRS;SP;Pindamonhangaba;Curuputuba;2840;11;Curuputuba;Pindamonhangaba;SP;-45.400005;-22.921889;Associada;Nome, município e UF;False
+es_dc959069d4acf7257750;MRS;SP;Sao Caetano do Sul;São Caetano do Sul;3015;11;São Caetano do Sul;Sao Caetano do Sul;SP;-46.570329;-23.609931;Associada;Nome, município e UF;False
+es_2d5bce8be34151730a7a;MRS;SP;Santo Andre;Utinga;3018;11;Utinga;Santo Andre;SP;-46.544077;-23.626157;Associada;Nome, município e UF;False
+es_f963f7430bb4c561f674;FCA;MG;Indianopolis;LD Celulose;4450;8;LD Celulose;Indianopolis;MG;-47.890987;-18.830069;Associada;Nome, município e UF;False
+es_bc7b5312755320655a1d;FCA;ES;Aracruz;Aracruz;3118;4;Aracruz;Aracruz;ES;-40.067966;-19.82525;Associada;Nome, município e UF;False
+es_088da86238b8dbfad5af;FCA;MG;Matozinhos;Matozinhos;2654;8;Matozinhos;Matozinhos;MG;-44.093839;-19.557763;Associada;Nome, município e UF;False
+es_586315413f7f6ff3eeba;FCA;MG;Sao Jose da Lapa;Nova Granja;2655;8;Nova Granja;Sao Jose da Lapa;MG;-43.961406;-19.677071;Associada;Nome, município e UF;False
+es_b4d095072cd161fb2d05;MRS;MG;Sao Jose da Lapa;Nova Granja;2655;8;Nova Granja;Sao Jose da Lapa;MG;-43.961406;-19.677071;Associada;Nome, município e UF;False
+es_6140bc3ebf78d7e4843f;MRS;MG;Belo Horizonte;Olhos D Água;2893;11;Olhos D Água;Belo Horizonte;MG;-43.971103;-19.99893;Associada;Nome, município e UF;False
+es_98a412e78c4bde4db534;MRS;MG;Sarzedo;Sarzedo;2959;11;Sarzedo;Sarzedo;MG;-44.142481;-20.034221;Associada;Nome, município e UF;False
+es_dad001948434645a2b00;MRS;MG;Rio Acima;Otavio Dapieve;2915;11;Otavio Dapieve;Rio Acima;MG;-43.828835;-20.192965;Associada;Nome, município e UF;False
+es_4b9d567e939d6bd61709;MRS;MG;Ouro Preto;Pires;2929;11;Pires;Ouro Preto;MG;-43.829911;-20.406658;Associada;Nome, município e UF;False
+es_4453ebb56f7bea202907;MRS;MG;Matozinhos;Wilson Lobato;3376;8;Wilson Lobato;Matozinhos;MG;-44.07228;-19.59054;Associada;Nome, município e UF;False
+es_18c01b899620373ecefe;MRS;SP;Mogi das Cruzes;Eng. Cesar de Souza;2829;11;Eng. Cesar de Souza;Mogi das Cruzes;SP;-46.149159;-23.504013;Associada;Nome, município e UF;False
+es_d40ba91735b1c72ab115;MRS;SP;Roseira;Roseira;2938;11;Roseira;Roseira;SP;-45.306334;-22.897835;Associada;Nome, município e UF;False
+es_b0d38508b9e082006346;MRS;SP;Santos;Santos;3016;11;Santos;Santos;SP;-46.336146;-23.929286;Associada;Nome, município e UF;False
+es_499b39f1c84b2ef8a701;MRS;SP;Mogi das Cruzes;São Bento;2962;11;São Bento;Mogi das Cruzes;SP;-46.255792;-23.434794;Associada;Nome, município e UF;False
+es_ae60c06a17b93b29aecb;EFVM;MG;Barao de Cocais;Pátio 206;4175;4;Pátio 206;Barao de Cocais;MG;-43.519726;-19.934247;Associada;Nome, município e UF;False
+es_0f2f1a265d3bb02b60b0;FCA;MG;Sao Sebastiao do Oeste;Paulo Menicucci;2674;8;Paulo Menicucci;Sao Sebastiao do Oeste;MG;-44.91653;-20.232904;Associada;Nome, município e UF;False
+es_9fe7c40eaf2de9e42288;FCA;ES;Cariacica;Pedro Nolasco;2384;4;Pedro Nolasco;Cariacica;ES;-40.355345;-20.327886;Associada;Nome, município e UF;False
+es_1658056a2a9796db65ae;MRS;MG;Carandai;Pedra do Sino;2920;11;Pedra do Sino;Carandai;MG;-43.815634;-20.895295;Associada;Nome, município e UF;False
+es_f1f3bf3903c2bd58919f;FCA;MG;Pirapora;Pirapora;3347;8;Pirapora;Pirapora;MG;-44.946437;-17.353373;Associada;Nome, município e UF;False
+es_6f88c8619afde7035d5a;MRS;MG;Juiz de Fora;Terminal Paraibuna de Metais;4132;11;Terminal Paraibuna de Metais;Juiz de Fora;MG;-43.475678;-21.70546;Associada;Nome, município e UF;False
+es_35dc31ca9500d24df230;MRS;MG;Ibirite;Sarzedo Novo;4074;11;Sarzedo Novo;Ibirite;MG;-44.175835;-20.032223;Associada;Nome, município e UF;False
+es_2df14c9091a55b83a03d;FCA;MG;Itauna;Silva Oliveira;2665;8;Silva Oliveira;Itauna;MG;-44.513217;-20.028319;Associada;Nome, município e UF;False
+es_d92bc08c70342388372f;FCA;MG;Sabara;Pedreira Rio das Velhas;3108;4;Pedreira Rio das Velhas;Sabara;MG;-43.858746;-19.871122;Associada;Nome, município e UF;False
+es_317e9f51c60957fd5797;FCA;MG;Patrocinio;Terminal de Patrocínio;4195;8;Terminal de Patrocínio;Patrocinio;MG;-46.826567;-19.027694;Associada;Nome, município e UF;False
+es_660a54aa879aaa63ac93;FCA;MG;Araxa;Terminal de Fosfatados;4194;8;Terminal de Fosfatados;Araxa;MG;-46.992832;-19.61208;Associada;Nome, município e UF;False
+es_597b2f55e3a141ca98ba;FCA;MG;Uberaba;Terminal Integrador Uberaba;4170;8;Terminal Integrador Uberaba;Uberaba;MG;-48.109098;-19.287937;Associada;Nome, município e UF;False
+es_7f40a0bf4c104d20db82;FCA;SP;Guaruja;Conceiçãozinha;2998;11;Conceiçãozinha;Guaruja;SP;-46.2816;-23.978356;Associada;Nome, município e UF;False
+es_670477510bf16c18a093;EFVM;MG;Ouro Preto;Timbopeba;2389;4;Timbopeba;Ouro Preto;MG;-43.505998;-20.234661;Associada;Nome, município e UF;False
+es_a15e4ede3ce2dc970672;MRS;MG;Vespasiano;Vespasiano;2673;8;Vespasiano;Vespasiano;MG;-43.922404;-19.692161;Associada;Nome, município e UF;False
+es_36ed121d86a58647484c;MRS;MG;Congonhas;Viga;4110;11;Viga;Congonhas;MG;-43.934879;-20.522196;Associada;Nome, município e UF;False
+es_75850b2a83e15d02074e;MRS;SP;Buriti dos Montes;Água Branca;2993;11;Água Branca;Sao Paulo;SP;-46.7019;-23.518482;Associada;"Nome e UF; município original preservado";True
+es_04e1cdb8221a245a791b;MRS;SP;Maua;Capuava;2997;11;Capuava;Maua;SP;-46.489948999641854;-23.658264000092288;Associada;Nome, município e UF;False
+es_d8ac3fa5ac3d5f3d0854;MRS;SP;Sao Paulo;Eng. São Paulo;3000;11;Eng. São Paulo;Sao Paulo;SP;-46.599054;-23.544565;Associada;Nome, município e UF;False
+es_be489d4d0dba7c3ac5df;MRS;SP;Sao Jose dos Campos;São José dos Campos;2955;11;São José dos Campos;Sao Jose dos Campos;SP;-45.885552;-23.173783;Associada;Nome, município e UF;False
+es_d9c44c25561bca168c48;RMO;MS;Corumba;Antônio Maria Coelho;2684;9;Antônio Maria Coelho;Corumba;MS;-57.590547;-19.300718;Associada;Nome, município e UF;False
+es_f97e164441868c786cdb;RMO;MS;Corumba;Porto Esperança;2751;9;Porto Esperança;Corumba;MS;-57.456218;-19.610342;Associada;Nome, município e UF;False
+es_045d188e4ad2667967ff;RMN;MS;Aparecida do Taboado;Aparecida do Taboado;2594;7;Aparecida do Taboado;Aparecida do Taboado;MS;-51.215125;-20.011276;Associada;Nome, município e UF;False
+es_a850bb9c13a9a62b40ba;RMN;SP;Santos;Barnabé;2994;11;Barnabé;Santos;SP;-46.312377;-23.922201;Associada;Nome, município e UF;False
+es_3980c616ee05d8ba1a37;RMN;SP;Santos;Santos;3016;11;Santos;Santos;SP;-46.336146;-23.929286;Associada;Nome, município e UF;False
+es_fb1747745937c4ade3e1;RMN;MS;Chapadao do Sul;Chapadao do Sul;2596;7;Chapadao do Sul;Chapadao do Sul;MS;-52.713008;-18.757567;Associada;Nome, município e UF;False
+es_cb90772f9e49db59e3c0;RMN;SP;Guaruja;Conceiçãozinha;2998;11;Conceiçãozinha;Guaruja;SP;-46.2816;-23.978356;Associada;Nome, município e UF;False
+es_c75431e862f385e91a63;RMN;SP;Cubatao;Estação TUF;4145;11;Estação TUF;Cubatao;SP;-46.361658;-23.859099;Associada;Nome, município e UF;False
+es_fa277b5b519a33f1f6e9;RMN;SP;Paulinia;Replan;2579;5;Replan;Paulinia;SP;-47.14402;-22.712491;Associada;Nome, município e UF;False
+es_94034711c1fc46e3e315;RMN;MS;Costa Rica;T. Olacyr F. Morais;2604;7;T. Olacyr F. Morais;Costa Rica;MS;-53.200928;-17.965849;Associada;Nome, município e UF;False
+es_81cec3a38c83b7c93851;RMN;MT;Rondonopolis;Rondonópolis;4129;7;Rondonópolis;Rondonopolis;MT;-54.697902;-16.710545;Associada;Nome, município e UF;False
+es_2c739ef027b94c0d0a12;RMN;MT;Alto Araguaia;Alto Araguaia;2593;7;Alto Araguaia;Alto Araguaia;MT;-53.297273;-17.271667;Associada;Nome, município e UF;False
+es_4c1ca05ee15eb1f22567;RMN;MT;Itiquira;Itiquira;4105;7;Itiquira;Itiquira;MT;-54.229167;-17.308889;Associada;Nome, município e UF;False
+es_fa643f13e774c9fa2709;RMN;SP;Campinas;Boa Vista Nova;3064;8;Boa Vista Nova;Campinas;SP;-47.139936;-22.877123;Associada;Nome, município e UF;False
+es_89e3d8dd5fecc1e94d3e;RMN;SP;Campinas;Boa Vista Velha;2408;5;Boa Vista Velha;Campinas;SP;-47.142709;-22.886679;Associada;Nome, município e UF;False
+es_de874f789529a2ca3b6f;RMN;SP;Cubatao;Cubatão;2995;11;Cubatão;Cubatao;SP;-46.419592;-23.891079;Associada;Nome, município e UF;False
+es_cce9c8df8943660ccaca;RMN;SP;Araraquara;Tutóia;2536;5;Tutóia;Araraquara;SP;-48.133807;-21.752288;Associada;Nome, município e UF;False
+es_fe3c127f5232223870aa;EFC;PA;Parauapebas;Carajás;2353;3;Carajás;Parauapebas;PA;-50.143146;-6.036209;Associada;Nome, município e UF;False
+es_857c7c9ee6cbff939bea;EFC;MA;Sao Luis;Ponta da Madeira Cobre;4083;3;Ponta da Madeira Cobre;Sao Luis;MA;-44.366661;-2.570741;Associada;Nome, município e UF;False
+es_30e2ef30945c38ffd427;EFC;PA;Maraba;Serra Leste;4133;3;Serra Leste;Maraba;PA;-49.775838;-5.812693;Associada;Nome, município e UF;False
+es_47a2135b62a4800feaa7;EFC;PA;Canaa dos Carajas;Serra Sul;4135;3;Serra Sul;Canaa dos Carajas;PA;-50.206667;-6.465556;Associada;Nome, município e UF;False
+es_6eaa30f8b191044d65c2;EFPO;PR;Guarapuava;Agrária;3556;6;Agrária;Guarapuava;PR;-51.544958;-25.400135;Associada;Nome, município e UF;False
+es_be9b3f23db34162073f2;EFPO;PR;Cascavel;Cascavel;2581;6;Cascavel;Cascavel;PR;-53.319583;-24.991332;Associada;Nome, município e UF;False
+es_14ad2d7698bda6c72f69;RMS;PR;Araucaria;Araucária Terminal;1556;1;Araucária Terminal;Araucaria;PR;-49.356332;-25.551168;Associada;Nome, município e UF;False
+es_8f0c372fee227a6c1d2e;RMS;PR;Maringa;Eng. Vicente Montanha;1678;1;Eng. Vicente Montanha;Maringa;PR;-51.896481;-23.431907;Associada;Nome, município e UF;False
+es_ac3bceb34cc9eaab1b69;RMS;PR;Londrina;Londrina;1654;1;Londrina;Londrina;PR;-51.210218;-23.279961;Associada;Nome, município e UF;False
+es_721fcee565bef7ac6323;RMS;PR;Sarandi;Sarandi;1736;1;Sarandi;Sarandi;PR;-51.864739;-23.460196;Associada;Nome, município e UF;False
+es_34ca0349aea77b163226;RMS;RS;Ijui;Ijuí;1861;1;Ijuí;Ijui;RS;-53.923796;-28.388418;Associada;Nome, município e UF;False
+es_06379b1d4fd325a1bb50;RMS;RS;Passo Fundo;Passo Fundo;1899;1;Passo Fundo;Passo Fundo;RS;-52.398391;-28.240004;Associada;Nome, município e UF;False
+es_0f3bbbca21931578da64;RMS;RS;Canoas;Pátio Industrial;1912;1;Pátio Industrial;Canoas;RS;-51.181112;-29.872052;Associada;Nome, município e UF;False
+es_ed46cf8db89cc336b9db;RMS;SC;Lajes;Lages;1662;1;Lages;Lages;SC;-50.297121;-27.823462;Associada;"Nome e UF; município original preservado";True
+es_0b895641296c6ba5d531;RMS;SP;Ourinhos;Ourinhos;2026;1;Ourinhos;Ourinhos;SP;-49.870274;-22.975918;Associada;Nome, município e UF;False
+es_e67576f1c627e6eec410;RMS;PR;Cambe;Cambe;1686;1;Cambe;Cambe;PR;-51.278345;-23.27599;Associada;Nome, município e UF;False
+es_e16a7d28284c1ecf7780;RMS;PR;Paranagua;D Pedro II;1588;1;D Pedro II;Paranagua;PR;-48.523324;-25.510307;Associada;Nome, município e UF;False
+es_e64f63dcd3d8cb7aef99;RMS;PR;Cascavel;Cascavel;2581;6;Cascavel;Cascavel;PR;-53.319583;-24.991332;Associada;Nome, município e UF;False
+es_8717df861d36efac4822;RMS;SC;Sao Francisco do Sul;São Francisco do Sul;1599;1;São Francisco do Sul;Sao Francisco do Sul;SC;-48.633869;-26.234853;Associada;Nome, município e UF;False
+es_32a759c26072730bbc25;RMS;PR;Ponta Grossa;Cará-Cará;1573;1;Cará-Cará;Ponta Grossa;PR;-50.135566;-25.181615;Associada;Nome, município e UF;False
+es_614dad2aabd20b1d2c61;RMS;PR;Ponta Grossa;Desvio Ribas;1591;1;Desvio Ribas;Ponta Grossa;PR;-50.066982;-25.215278;Associada;Nome, município e UF;False
+es_e393e4546289868735e5;RMS;PR;Maringa;Maringa;1673;1;Maringa;Maringa;PR;-51.9917549998829;-23.4357040003028;Associada;Nome, município e UF;False
+es_9f81ca225786713fce26;RMS;PR;Ortigueira;Ortigueira;1698;1;Ortigueira;Ortigueira;PR;-50.957739;-24.244388;Associada;Nome, município e UF;False
+es_21cacddb63be35a04ddb;RMS;PR;Santos;km 5;3812;1;km 5;Paranagua;PR;-48.542566;-25.542124;Associada;"Nome e UF; município original preservado";True
+es_28a52c75fab1eff2b8c1;RMS;PR;Marialva;Marialva;1668;1;Marialva;Marialva;PR;-51.793235;-23.490166;Associada;Nome, município e UF;False
+es_10c9c23660be0745ec5f;RMS;RS;Rio Grande;Rio Grande;1920;1;Rio Grande;Rio Grande;RS;-52.078819;-32.034989;Associada;Nome, município e UF;False
+es_03a4d83f373a5636bf12;RMS;PR;Rio Branco do Sul;Rio Branco do Sul;1568;1;Rio Branco do Sul;Rio Branco do Sul;PR;-49.322281;-25.193471;Associada;Nome, município e UF;False
+es_e784f140db95e798ce0e;RMS;PR;Rolandia;Rolandia;1724;1;Rolandia;Rolandia;PR;-51.340287;-23.299936;Associada;Nome, município e UF;False
+es_cbd4250a206adbc07a73;RMS;RS;Triunfo;General Luz;1849;1;General Luz;Triunfo;RS;-51.39080399991258;-29.90180300036485;Associada;Nome, município e UF;False
+es_c08bb52ddaae9bbfce0b;RMS;PR;Almirante Tamandare;Tranqueira;1749;1;Tranqueira;Almirante Tamandare;PR;-49.303368;-25.26569;Associada;Nome, município e UF;False
+es_f0632c4d12f5cb677bd2;RMS;PR;Ponta Grossa;Uvaranas;1756;1;Uvaranas;Ponta Grossa;PR;-50.10972999986211;-25.086141999907;Associada;Nome, município e UF;False
+es_d797611c8b37ba9e6b33;RMS;SP;Apiai;Apiai;2062;1;Apiai;Apiai;SP;-48.84765;-24.502256;Associada;Nome, município e UF;False
+es_a6d0e43b8c50563cad76;MRS;RJ;Itatiaia;Itatiaia;2876;11;Itatiaia;Itatiaia;RJ;-44.567824;-22.483712;Associada;Nome, município e UF;False
+es_83ba4372c96b73e63448;MRS;RJ;Itatiaia;MultiTerminais;4190;11;MultiTerminais;Itatiaia;RJ;-44.532343;-22.480968;Associada;Nome, município e UF;False
+es_aef1cd53368207fc628a;MRS;SP;Jundiai;Jundiaí;2463;5;Jundiaí;Jundiai;SP;-46.870547;-23.196756;Associada;Nome, município e UF;False
+es_193767d14df6a3f32e30;MRS;RJ;Paraiba do Sul;Barão de Angra;2818;11;Barão de Angra;Paraiba do Sul;RJ;-43.249561;-22.135968;Associada;Nome, município e UF;False
+es_3f20571ebb978194ff0f;MRS;SP;Aluminio;Alumínio;3069;9;Alumínio;Aluminio;SP;-47.258995;-23.536671;Associada;Nome, município e UF;False
+es_1081a539c8620cb596f7;MRS;RJ;Barra Mansa;Saudade;2951;11;Saudade;Barra Mansa;RJ;-44.189525;-22.530332;Associada;Nome, município e UF;False
+es_4c8e84d32fd1eac9f80f;MRS;RJ;Barra do Pirai;Pulverizacao;2928;11;Pulverizacao;Barra do Pirai;RJ;-43.843391;-22.483589;Associada;Nome, município e UF;False
+es_f568c6b97268a54ddc81;MRS;SP;Mogi das Cruzes;Mogi das Cruzes;3041;11;Mogi das Cruzes;Mogi das Cruzes;SP;-46.198307;-23.52174;Associada;Nome, município e UF;False
+es_3c1f2216f837d7684913;MRS;SP;Paulinia;Paulínia;3099;8;Paulínia;Paulinia;SP;-47.12862;-22.790313;Associada;Nome, município e UF;False
+es_0cd6a8e513fb7164c15b;MRS;SP;Roseira;Pedrasil;4191;11;Pedrasil;Roseira;SP;-45.342832;-22.911389;Associada;Nome, município e UF;False
+es_ab7acab2f8c6d2d0c5eb;RMS;RS;Cacequi;Cacequi;1814;1;Cacequi;Cacequi;RS;-54.825235;-29.888516;Associada;Nome, município e UF;False
+es_415423f2749b295f80ab;RMS;RS;Campos dos Goytacazes;Santa Maria;1938;1;Santa Maria;Santa Maria;RS;-53.800643;-29.678802;Associada;"Nome e UF; município original preservado";True
+es_3fd1920495279e72e682;RMS;RS;Cruz Alta;Cruz Alta;1815;1;Cruz Alta;Cruz Alta;RS;-53.600877;-28.646454;Associada;Nome, município e UF;False
+es_4f20a1a42c63c3e4f177;RMS;RS;Julio de Castilhos;J.De Castilhos;1866;1;J.De Castilhos;Julio de Castilhos;RS;-53.682379000220294;-29.22481700009888;Associada;Nome, município e UF;False
+es_3ccb32fbc57f0ea5b0c1;RMS;RS;Santo Angelo;Santo Ângelo;1939;1;Santo Ângelo;Santo Angelo;RS;-54.250686;-28.267157;Associada;Nome, município e UF;False
+es_4c56c1f7c3c44ed43557;RMS;RS;Corrego Danta;Tigre;1951;1;Tigre;Alegrete;RS;-55.410657;-29.658691;Associada;"Nome e UF; município original preservado";True
+es_eec58e775e8c052337c7;RMS;RS;Tupancireta;Tupancireta;1955;1;Tupancireta;Tupancireta;RS;-53.8355359996572;-29.0799450003603;Associada;Nome, município e UF;False
+es_4e99843e6d0d20a46a9f;FTC;SC;Criciuma;Eng. Paz Ferreira;2791;10;Eng. Paz Ferreira;Criciuma;SC;-49.395842;-28.696021000000002;Associada;Nome, município e UF;False
+es_899b625109865c3fc229;FTC;SC;Imbituba;Imbituba;2786;10;Imbituba;Imbituba;SC;-48.655269;-28.237944;Associada;Nome, município e UF;False
+es_e1aab075c80d027cc916;FTC;SC;Criciuma;Mina Novo Horizonte;4077;10;Mina Novo Horizonte;Criciuma;SC;-49.347423;-28.71121;Associada;Nome, município e UF;False
+es_764d0591eac8bdd4ad00;FTC;SC;Capivari de Baixo;Capivari;2781;10;Capivari;Capivari de Baixo;SC;-48.966657;-28.452892;Associada;Nome, município e UF;False
+es_0ffb7e97bc6ac752ac98;FTC;SC;Sideropolis;Rio Fiorita;2792;10;Rio Fiorita;Sideropolis;SC;-49.441003;-28.575467;Associada;Nome, município e UF;False
+es_044ad406e92fadd2a9c3;FTC;SC;Forquilhinha;Sangão;2793;10;Sangão;Forquilhinha;SC;-49.435755;-28.740091;Associada;Nome, município e UF;False
+es_76a7e954f97789b51fb7;FTC;SC;Urussanga;Urussanga;2795;10;Urussanga;Urussanga;SC;-49.318707;-28.532164;Associada;Nome, município e UF;False
+es_0b093fa3edd9a91e02d3;MRS;SP;Jau;Airosa Galvão;2563;5;Airosa Galvão;Jau;SP;-48.685521;-22.366668;Associada;Nome, município e UF;False
+es_3d86b9ba04faf24af1e3;RMO;SP;Bauru;Bauru;3540;9;Bauru;Bauru;SP;-49.082401;-22.324825;Associada;Nome, município e UF;False
+es_0d10cd0d3d291c399133;RMO;MS;Ladario;Ladário;2735;9;Ladário;Ladario;MS;-57.59177;-19.004455;Associada;Nome, município e UF;False
+es_254159f36214a6e50dbe;RMP;SP;Campinas;Boa Vista Nova;3064;8;Boa Vista Nova;Campinas;SP;-47.139936;-22.877123;Associada;Nome, município e UF;False
+es_3f725e8ea69b79a48f5b;RMP;MT;Rondonopolis;Rondonópolis;4129;7;Rondonópolis;Rondonopolis;MT;-54.697902;-16.710545;Associada;Nome, município e UF;False
+es_7bd6b8cffb5875b63786;RMP;SP;Guaruja;Conceiçãozinha;2998;11;Conceiçãozinha;Guaruja;SP;-46.2816;-23.978356;Associada;Nome, município e UF;False
+es_5cfb390c96ac1cecdc95;RMP;SP;Santos;Santos;3016;11;Santos;Santos;SP;-46.336146;-23.929286;Associada;Nome, município e UF;False
+es_0aea1a9b283176473ca3;RMP;TO;Porto Nacional;Porto Nacional;4102;13;Porto Nacional;Porto Nacional;TO;-48.556838;-10.206488;Associada;Nome, município e UF;False
+es_83b547b149cf03f38e31;RMP;SP;Campinas;Boa Vista Velha;2408;5;Boa Vista Velha;Campinas;SP;-47.142709;-22.886679;Associada;Nome, município e UF;False
+es_3a9c7bb3a246cf5d6c7c;RMP;SP;Cubatao;Cubatão;2995;11;Cubatão;Cubatao;SP;-46.419592;-23.891079;Associada;Nome, município e UF;False
+es_a7f94197c2e40a7486a9;RMP;GO;Rio Verde;Rio Verde;4243;13;Rio Verde;Rio Verde;GO;-50.688531;-17.862548;Associada;Nome, município e UF;False
+es_7eba48ead3ab400a256f;MRS;SP;Guaratingueta;Eng. Neiva;2856;11;Eng. Neiva;Guaratingueta;SP;-45.16385;-22.78186;Associada;Nome, município e UF;False
+es_814c1abd31e3511fa294;MRS;SP;Paulinia;Replan;2579;5;Replan;Paulinia;SP;-47.14402;-22.712491;Associada;Nome, município e UF;False
+es_dfdc28e189e24cb6a3e6;MRS;SP;Varzea Paulista;Várzea Paulista;3051;11;Várzea Paulista;Varzea Paulista;SP;-46.829143;-23.20889;Associada;Nome, município e UF;False
+es_3cd586e1927cb7d43586;MRS;SP;Suzano;Cragea;4189;11;Cragea;Suzano;SP;-46.324093;-23.640484;Associada;Nome, município e UF;False
+es_de211d651432f4c23c50;MRS;SP;Sao Paulo;Mooca;3005;11;Mooca;Sao Paulo;SP;-46.600031;-23.574978;Associada;Nome, município e UF;False
+es_0237e7524512cc0ba821;RMP;SP;Cubatao;Estação TUF;4145;11;Estação TUF;Cubatao;SP;-46.361658;-23.859099;Associada;Nome, município e UF;False
+es_a1315d7f4e88d50bacd2;RMP;SP;Fernandopolis;Fernandopolis;2440;5;Fernandopolis;Fernandopolis;SP;-50.248482;-20.304366;Associada;Nome, município e UF;False
+es_87404d718dd7143f9168;FCA;SP;Guara;Guará;3475;8;Guará;Guara;SP;-47.83729;-20.443079;Associada;Nome, município e UF;False
+es_e4a5e72f828536240813;RMP;SP;Hortolandia;Hortolândia;2452;5;Hortolândia;Hortolandia;SP;-47.221176;-22.860453;Associada;Nome, município e UF;False
+es_a51dc6f301448f2647d4;MRS;SP;Itirapina;Itirapina;2455;5;Itirapina;Itirapina;SP;-47.8174;-22.257408;Associada;Nome, município e UF;False
+es_f777e2a5eee8f3e5635e;FCA;SP;Mogi Guacu;Mato Seco;3492;8;Mato Seco;Mogi Guacu;SP;-46.936697;-22.146654;Associada;Nome, município e UF;False
+es_8087bf846d4184b0b92f;MRS;SP;Pederneiras;Pederneiras;2488;5;Pederneiras;Pederneiras;SP;-48.774259;-22.358548;Associada;Nome, município e UF;False
+es_906fe6591240f010fbe8;MRS;SP;Pradopolis;Pradopolis;2564;5;Pradopolis;Pradopolis;SP;-48.127834;-21.347136;Associada;Nome, município e UF;False
+es_f3a1a406d1f3678db661;RMP;SP;Pradopolis;Pradopolis;2564;5;Pradopolis;Pradopolis;SP;-48.127834;-21.347136;Associada;Nome, município e UF;False
+es_0f28014e0c0d09ce07bb;FCA;SP;Paulinia;Replan;2579;5;Replan;Paulinia;SP;-47.14402;-22.712491;Associada;Nome, município e UF;False
+es_d40ced634167e268c614;FCA;GO;Goiania;Estação Pool;3339;8;Estação Pool;Goiania;GO;-49.204273;-16.666679;Associada;Nome, município e UF;False
+es_7abce1b30e0039ff8253;RMP;SP;Paulinia;Replan;2579;5;Replan;Paulinia;SP;-47.14402;-22.712491;Associada;Nome, município e UF;False
+es_c1ca135cc64eec1a7554;RMP;MS;Costa Rica;T. Olacyr F. Morais;2604;7;T. Olacyr F. Morais;Costa Rica;MS;-53.200928;-17.965849;Associada;Nome, município e UF;False
+es_c063736888a4d40368ff;RMP;SP;Sao Jose do Rio Preto;Rio Preto Paulista;2512;5;Rio Preto Paulista;Sao Jose do Rio Preto;SP;-49.40995400036252;-20.806064999852424;Associada;Nome, município e UF;False
+es_544cc63f991dfd22be52;FCA;SP;Ribeirao Preto;Ribeirão Preto;3497;8;Ribeirão Preto;Ribeirao Preto;SP;-47.783354;-21.149481;Associada;Nome, município e UF;False
+es_21b7d5095300322f4ba6;MRS;SP;Sao Jose do Rio Preto;Rio Preto Paulista;2512;5;Rio Preto Paulista;Sao Jose do Rio Preto;SP;-49.40995400036252;-20.806064999852424;Associada;Nome, município e UF;False
+es_efab41d97a7bed53ceed;RMP;SP;Santa Adelia;Santa Adélia;2516;5;Santa Adélia;Santa Adelia;SP;-48.80387200039229;-21.234571999851255;Associada;Nome, município e UF;False
+es_2a753d6228c212ac0ec7;MRS;SP;Jacarei;São Silvestre;2963;11;São Silvestre;Jacarei;SP;-46.022156;-23.370907;Associada;Nome, município e UF;False
+es_a1ab7c94f571aa11c561;MRS;SP;Santo Andre;Campo Grande;2996;11;Campo Grande;Santo Andre;SP;-46.341686;-23.768088;Associada;Nome, município e UF;False
+es_cc5b148565ac2840ec9f;MRS;SP;Suzano;Suzano Novo;3017;11;Suzano Novo;Suzano;SP;-46.288892;-23.555444;Associada;Nome, município e UF;False
+es_46ce5d559a62e3e503e6;MRS;SP;Taubate;Taubaté;2964;11;Taubaté;Taubate;SP;-45.55559;-23.019872;Associada;Nome, município e UF;False
+es_fb846eafc3fb606e48ce;RMP;SP;Araraquara;Tutóia;2536;5;Tutóia;Araraquara;SP;-48.133807;-21.752288;Associada;Nome, município e UF;False
+es_04e4b7427205a5542e46;RMP;SP;Votuporanga;Votuporanga;2551;5;Votuporanga;Votuporanga;SP;-49.9832790003087;-20.440472999706458;Associada;Nome, município e UF;False
+es_b3f2377fb900b2a622b1;FNSTN;PA;Maraba;Marabá;2354;3;Marabá;Maraba;PA;-49.098308;-5.396947;Associada;Nome, município e UF;False

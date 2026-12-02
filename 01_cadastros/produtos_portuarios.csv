@@ -1,0 +1,43 @@
+﻿produto_id;produto;perfil
+601;Adubos e Fertilizantes;OGSM
+101;Alimentos industrializados;CGC
+201;Animais Vivos;CGNC
+402;Arroz;GSA
+401;Açúcar;GSA
+102;Bebidas;CGC
+301;Biocombustíveis;GL
+103;Café, chá, mate e especiarias;CGC
+202;Cargas Especiais;CGNC
+104;Carnes;CGC
+105;Cimento;CGC
+302;Combustíveis derivados do petróleo;GL
+106;Eletrônicos;CGC
+107;Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro;CGC
+403;Farelo de Soja;GSA
+108;Frutas e verduras;CGC
+303;GLP;GL
+109;Inseticidas, fungicidas e herbicidas;CGC
+110;Laticínios;CGC
+111;Madeira e Carvão;CGC
+113;Medicamentos;CGC
+404;Milho;GSA
+501;Minério de Ferro;GSM
+112;Máquinas, aparelhos e materiais elétricos;CGC
+114;Obras de ferro fundido;CGC
+115;Outros CGC;CGC
+203;Outros CGNC;CGNC
+602;Outros granéis sólidos minerais;OGSM
+116;Papel e celulose;CGC
+603;Petroquímicos Sólidos;OGSM
+117;Plásticos e suas obras;CGC
+118;Pneus, componentes e acessórios de automóveis;CGC
+204;Produtos Siderúrgicos;CGNC
+119;Produtos de higiene e limpeza;CGC
+120;Produtos químicos;CGC
+121;Ração animal;CGC
+604;Sal;OGSM
+405;Soja;GSA
+406;Trigo;GSA
+122;Vestuário;CGC
+205;Veículos automotivos;CGNC
+304;Óleo Bruto;GL

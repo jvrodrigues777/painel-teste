@@ -1,0 +1,71 @@
+﻿Mercadoria_ANTT;Codigo_PNL;Produto_PNL;Grupo_PNL
+Adubo Fert em Geral a Granel  - Perigoso;601;Adubos e Fertilizantes;OGSM
+Adubo Orgânico a Granel;601;Adubos e Fertilizantes;OGSM
+Adubo Orgânico acondicionado;601;Adubos e Fertilizantes;OGSM
+Antracito;111;Madeira e Carvão;CGC
+Areia;602;Outros Granéis Sólidos Minerais;OGSM
+Açúcar;401;Açúcar;GSA
+Bauxita;602;Outros Granéis Sólidos Minerais;OGSM
+Cal;105;Cimento;CGC
+Calcário Britado;602;Outros Granéis Sólidos Minerais;OGSM
+Calcário Corretivo;602;Outros Granéis Sólidos Minerais;OGSM
+Calcário Siderúrgico;602;Outros Granéis Sólidos Minerais;OGSM
+Carvão Mineral;111;Madeira e Carvão;CGC
+Celulose;116;Papel e Celulose;CGC
+Cimento a Granel;105;Cimento;CGC
+Cimento acondicionado;105;Cimento;CGC
+Cloreto de Potássio;601;Adubos e Fertilizantes;OGSM
+Clínquer;105;Cimento;CGC
+Cobre;602;Outros Granéis Sólidos Minerais;OGSM
+Contêiner Cheio de 20 Pés;115;Outros CGC;CGC
+Contêiner Cheio de 20 Pés - Perigoso;115;Outros CGC;CGC
+Contêiner Cheio de 40 Pés;115;Outros CGC;CGC
+Contêiner Cheio de 40 Pés - Perigoso;115;Outros CGC;CGC
+Contêiner Vazio de 20 Pés;115;Outros CGC;CGC
+Contêiner Vazio de 40 Pés;115;Outros CGC;CGC
+Contêiner cheio 53 pés;115;Outros CGC;CGC
+Contêiner vazio 53 pés;115;Outros CGC;CGC
+Coque;603;Petroquímicos Sólidos;OGSM
+Coque Metalúrgico;603;Petroquímicos Sólidos;OGSM
+Cromita;602;Outros Granéis Sólidos Minerais;OGSM
+Demais Produtos;;;
+Dolomita;602;Outros Granéis Sólidos Minerais;OGSM
+Dormentes de Madeira;111;Madeira e Carvão;CGC
+Enxofre;602;Outros Granéis Sólidos Minerais;OGSM
+Escória;602;Outros Granéis Sólidos Minerais;OGSM
+Farelo de Soja;403;Farelo de Soja;GSA
+Ferro Gusa;204;Produtos Siderúrgicos;CGNC
+Fosfato;601;Adubos e Fertilizantes;OGSM
+Gasolina;302;Combustíveis Derivados do Petróleo;GL
+Grãos - Milho;404;Milho;GSA
+Grãos - Trigo;406;Trigo;GSA
+LAB - Sulfonato de alquilbenzeno linear;120;Produtos Químicos;CGC
+Magnesita;602;Outros Granéis Sólidos Minerais;OGSM
+Manganês;602;Outros Granéis Sólidos Minerais;OGSM
+Minério de Ferro;501;Minério de Ferro;GSM
+Minério de Ferro Especial - MRS distancia menor 100 km;501;Minério de Ferro;GSM
+Máquinas, Motores, Peças e acessórios;112;Máquinas, Aparelhos e Materiais Elétricos;CGC
+Outras - Carga Geral Não Conteinerizada;203;Outros CGNC;CGNC
+Outros - Comb e derivado -  Perigoso;302;Combustíveis Derivados do Petróleo;GL
+Outros - Indústria Cimenteira e Construção;105;Cimento;CGC
+Outros - adubos e Fertiliz - Perigoso;601;Adubos e Fertilizantes;OGSM
+Outros - adubos e Fertilizantes;601;Adubos e Fertilizantes;OGSM
+Outros Graneis Minerais;602;Outros Granéis Sólidos Minerais;OGSM
+Pallets de Madeira;107;Embalagens plásticas, botijões para gás, pallets de madeira e garrafas de vidro;CGC
+Prd. Siderúrgicos - Bobina - BF;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Bobina - BQ;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Fio Máquina;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Outros;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Placa;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Tarugo;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Tubos;204;Produtos Siderúrgicos;CGNC
+Prd. Siderúrgicos - Vergalhões;204;Produtos Siderúrgicos;CGNC
+Produtos Químicos;120;Produtos Químicos;CGC
+Pó de Pedra;602;Outros Granéis Sólidos Minerais;OGSM
+Soja;405;Soja;GSA
+Sucata;203;Outros CGNC;CGNC
+Toras de Madeira;111;Madeira e Carvão;CGC
+Ureia;601;Adubos e Fertilizantes;OGSM
+Veículos;205;Veículos Automotivos;CGNC
+Álcool;301;Biocombustíveis;GL
+Óleo Diesel;302;Combustíveis Derivados do Petróleo;GL
