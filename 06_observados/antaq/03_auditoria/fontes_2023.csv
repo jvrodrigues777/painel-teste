@@ -1,0 +1,8 @@
+﻿campo,valor
+Ano observado,"2023, confirmado na aba Resumo do comparativo fornecido"
+Fonte dos volumes,"04_ANTAQ_2023_por_grupo_carga.csv, consolidado por Município, UF, GrupoCarga e Sentido"
+Fonte dos pontos,Comparativo fornecido em 17/09/2026; NO/FROMNODENO/TONODENO conferidos com a prévia Base-13A
+Regra de ponto,"Ponto escolhido no comparativo anterior, de maior valor Base-13A por município, perfil e sentido; mesmo ponto nas demais versões"
+Correspondências aproximadas,Nenhuma aplicada
+Complexos,Informação recebida no agregado municipal; não divide um município entre seus complexos
+Ano das matrizes,Não inferido; informar no cadastro de cada cenário

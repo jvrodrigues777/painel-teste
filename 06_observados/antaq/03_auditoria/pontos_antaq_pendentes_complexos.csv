@@ -1,0 +1,15 @@
+﻿municipio_id,perfil,sentido,no,fromno,tono,porto_nome_previa,fonte_associacao,motivo
+caracarai_rr,GL,Desembarcando,3438490,2726056,2726040,Caracaraí,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município sem complexo cadastrado na fonte
+humaita_am,GSA,Embarcando,3438478,2726038,2726050,Humaitá,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município sem complexo cadastrado na fonte
+rio_de_janeiro_rj,GSA,Embarcando,1070322,777125,802247,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,GSA,Desembarcando,1070322,802247,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,GSM,Embarcando,1070322,777125,802247,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,GSM,Desembarcando,1070322,802247,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,CGC,Embarcando,1070322,777125,802247,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,CGC,Desembarcando,1070322,802247,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,CGNC,Embarcando,1070324,777125,802248,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,CGNC,Desembarcando,1070324,802248,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,GL,Embarcando,1070326,777125,802249,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,GL,Desembarcando,1070326,802249,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,OGSM,Embarcando,1070332,777125,802252,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos
+rio_de_janeiro_rj,OGSM,Desembarcando,1070332,802252,777125,Rio de Janeiro,Comparativo fornecido em 17/09/2026; ponto de maior Base 13A por município/perfil/sentido,Município com múltiplos complexos

@@ -1,0 +1,12 @@
+﻿campo,valor
+Fonte produtos,03_ANTAQ_2023_por_produto_grupo(2).csv recebido anteriormente
+Ano de movimentação,2023
+Cobertura produtos,42 códigos e 1659 componentes por complexo/município/grupo/sentido/produto
+Conferência de volume,416/416 componentes de grupo iguais ao processamento anterior; total 1243797437.996 t
+Produtos do modelo,Arquivos originais da prévia têm somente totais por grupo; nenhuma distribuição por produto foi estimada
+Coordenadas,https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/MapServer/0
+Data de consulta geográfica,2026-10-01
+Sistema de coordenadas,Camada original SIRGAS2000 EPSG:4674; consulta outSR=4326; graus decimais
+Critério do ponto,39 portos/terminais de referência fixos por complexo; cadastro localizacao_complexos.csv identifica cada ponto; não é centroide
+Fundo dos mapas,"Base world do pacote R maps 3.4.2, regiões da América do Sul; arquivo CSV local"
+Escala de bolinhas,Área proporcional ao volume com diâmetro máximo de 52px; escala comum aos dois/três mapas visíveis; zero e ausência com símbolo próprio

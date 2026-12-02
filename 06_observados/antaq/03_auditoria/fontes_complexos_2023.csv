@@ -1,0 +1,10 @@
+campo,valor
+Ano observado,2023 confirmado na aba Resumo da planilha fornecida
+Fonte observada,04_ANTAQ_2023_por_grupo_carga(2).csv fornecido anteriormente
+Campo de agrupamento,ComplexoPortuario do CSV de origem
+Identificação municipal dos links,Modelo todos links da planilha comparativo_portos_INFRA_ANTAQ_13A(1).xlsx
+Associação dos pontos,Chave exata NO/FROMNODENO/TONODENO/perfil/sentido e município com um único complexo na fonte
+Comparação ANTAQ,Ponto de referência escolhido no comparativo anterior da Base-13A e mesma chave nas outras versões
+Municípios com múltiplos complexos,Volumes observados separados na fonte e pontos do modelo pendentes de associação específica
+Ano das matrizes,Não inferido e a informar no cadastro de cenários
+Origem dos resultados do modelo,Prévia painel_pnl_base13a_meta_v0.zip com Base-13A e coluna V1 exibida como Meta v01
