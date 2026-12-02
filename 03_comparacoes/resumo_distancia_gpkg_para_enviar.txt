@@ -1,0 +1,14 @@
+PNL2050 - conferência dos GPKG para distância média
+
+TKU = soma(toneladas por link x comprimento em km).
+Comprimento médio ponderado dos links = TKU / soma(toneladas nos links).
+Classificação: 1 rodoviário; 2 ferroviário; 4 cabotagem; 15/17/18 navegação interior.
+
+ cenario_id    status  ano                                                                                                 arquivo camada
+   meta_v13 Preparado 2050 S:/CGIP/Atividades_modelo/11a_painel_PNL2050/02_cenarios/meta_v13/01_brutos/02_rede/meta_v13_final.gpkg  links
+ campo_comprimento unidade_comprimento        origem_unidade links_arquivo links_considerados produtos_encontrados produtos_esperados
+            LENGTH                  km Declarada no cadastro        385398             370286                   42                 42
+     tku_gpkg tku_anterior diferenca_tku_pct status_distancia                                                          observacao
+ 1.952642e+12           NA                NA         Completo Comprimento médio dos links = TKU / soma do carregamento dos links.
+
+Enviar este TXT e campos_distancia_gpkg.csv. Não precisa enviar os GPKG completos.
