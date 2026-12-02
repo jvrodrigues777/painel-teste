@@ -1,0 +1,5 @@
+"cenario_id","matriz","rede_gpkg","links_export","tku","emissoes","custos"
+"base_13a","OK","OK","OK","OK","OK","OK"
+"meta_v01","Ausente","OK","OK","OK","OK","OK"
+"meta_v02","Ausente","OK","OK","OK","Ausente","OK"
+"meta_v03","Ausente","OK","OK","OK","Ausente","OK"
